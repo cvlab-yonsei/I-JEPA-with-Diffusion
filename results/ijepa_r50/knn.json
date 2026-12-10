@@ -1,0 +1,13 @@
+{
+ "ckpt": "logs/ijepa_r50/last.pth",
+ "backbone": "logs/ijepa_r50/last.pth[target_encoder] (epoch 99)",
+ "n_train": 126689,
+ "n_val": 5000,
+ "T": 0.07,
+ "knn10_top1": 50.14,
+ "knn10_top5": 73.7,
+ "knn20_top1": 50.04,
+ "knn20_top5": 75.76,
+ "knn100_top1": 47.94,
+ "knn100_top5": 77.38
+}

@@ -1,0 +1,20 @@
+{
+ "mode": "linear",
+ "ckpt": "logs/ijepa_r50/last.pth",
+ "key": "target_encoder",
+ "arch": "resnet50",
+ "train_root": "/dataset/imagenet/train",
+ "val_root": "/dataset/imagenet/val",
+ "out": "results/ijepa_r50/linear",
+ "epochs": 50,
+ "bs": 256,
+ "lr": 0.1,
+ "wd": 0.0,
+ "warmup": 0,
+ "label_smoothing": 0.0,
+ "workers": 12,
+ "eval_every": 5,
+ "print_freq": 50,
+ "seed": 0,
+ "max_steps": 0
+}

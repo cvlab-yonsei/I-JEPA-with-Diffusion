@@ -1,0 +1,67 @@
+{
+ "mode": "scratch",
+ "ckpt": "scratch",
+ "backbone": "random-init",
+ "epochs": 50,
+ "total_bs": 256,
+ "peak_lr": 0.1,
+ "final_top1": 84.04,
+ "final_top5": 95.8,
+ "best_top1": 84.04,
+ "best_top5": 95.8,
+ "best_epoch": 49,
+ "history": [
+  {
+   "epoch": 4,
+   "top1": 44.92,
+   "top5": 75.4
+  },
+  {
+   "epoch": 9,
+   "top1": 61.4,
+   "top5": 86.22
+  },
+  {
+   "epoch": 14,
+   "top1": 67.58,
+   "top5": 89.6
+  },
+  {
+   "epoch": 19,
+   "top1": 72.48,
+   "top5": 90.98
+  },
+  {
+   "epoch": 24,
+   "top1": 75.94,
+   "top5": 93.18
+  },
+  {
+   "epoch": 29,
+   "top1": 78.8,
+   "top5": 94.26
+  },
+  {
+   "epoch": 34,
+   "top1": 81.36,
+   "top5": 94.48
+  },
+  {
+   "epoch": 39,
+   "top1": 82.7,
+   "top5": 95.36
+  },
+  {
+   "epoch": 44,
+   "top1": 84.02,
+   "top5": 95.8
+  },
+  {
+   "epoch": 49,
+   "top1": 84.04,
+   "top5": 95.8
+  }
+ ],
+ "n_train": 126689,
+ "n_val": 5000
+}

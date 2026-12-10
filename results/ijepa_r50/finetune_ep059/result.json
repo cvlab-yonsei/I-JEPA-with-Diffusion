@@ -1,0 +1,69 @@
+{
+ "mode": "finetune",
+ "arch": "resnet50",
+ "ckpt": "logs/ijepa_r50/ep059.pth",
+ "backbone": "logs/ijepa_r50/ep059.pth[target_encoder] (epoch 59)",
+ "epochs": 50,
+ "total_bs": 256,
+ "peak_lr": 0.05,
+ "train_frac": 1.0,
+ "final_top1": 85.3,
+ "final_top5": 97.08,
+ "best_top1": 85.32,
+ "best_top5": 96.9,
+ "best_epoch": 39,
+ "history": [
+  {
+   "epoch": 4,
+   "top1": 71.18,
+   "top5": 92.98
+  },
+  {
+   "epoch": 9,
+   "top1": 77.14,
+   "top5": 94.6
+  },
+  {
+   "epoch": 14,
+   "top1": 78.36,
+   "top5": 95.24
+  },
+  {
+   "epoch": 19,
+   "top1": 82.32,
+   "top5": 95.56
+  },
+  {
+   "epoch": 24,
+   "top1": 82.6,
+   "top5": 96.06
+  },
+  {
+   "epoch": 29,
+   "top1": 84.54,
+   "top5": 96.88
+  },
+  {
+   "epoch": 34,
+   "top1": 84.76,
+   "top5": 96.98
+  },
+  {
+   "epoch": 39,
+   "top1": 85.32,
+   "top5": 96.9
+  },
+  {
+   "epoch": 44,
+   "top1": 85.32,
+   "top5": 97.0
+  },
+  {
+   "epoch": 49,
+   "top1": 85.3,
+   "top5": 97.08
+  }
+ ],
+ "n_train": 126689,
+ "n_val": 5000
+}

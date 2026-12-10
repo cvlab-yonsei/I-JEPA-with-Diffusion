@@ -1,0 +1,574 @@
+W0923 03:24:25.312000 2677326 site-packages/torch/distributed/run.py:774] 
+W0923 03:24:25.312000 2677326 site-packages/torch/distributed/run.py:774] *****************************************
+W0923 03:24:25.312000 2677326 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0923 03:24:25.312000 2677326 site-packages/torch/distributed/run.py:774] *****************************************
+[finetune] arch resnet50 | backbone: logs/ijepa_r50/ep039.pth[target_encoder] (epoch 39) | train 126689 val 5000 | epochs 50 | total bs 256 | sgd peak lr 0.05 wd 5e-05 ls 0.1 layer_decay 1.0 drop_path 0.0 | trainable params 23.71M
+ep 000 [   0/494] loss 4.7736 lr 3.37e-05 | 26 img/s
+ep 000 [  50/494] loss 4.5492 lr 0.00172 | 1106 img/s
+ep 000 [ 100/494] loss 4.2301 lr 0.00341 | 1889 img/s
+ep 000 [ 150/494] loss 3.6496 lr 0.00509 | 2488 img/s
+ep 000 [ 200/494] loss 3.6431 lr 0.00678 | 2955 img/s
+ep 000 [ 250/494] loss 3.2228 lr 0.00847 | 3335 img/s
+ep 000 [ 300/494] loss 3.1624 lr 0.0102 | 3645 img/s
+ep 000 [ 350/494] loss 3.0229 lr 0.0118 | 3909 img/s
+ep 000 [ 400/494] loss 2.7599 lr 0.0135 | 4132 img/s
+ep 000 [ 450/494] loss 2.9158 lr 0.0152 | 4326 img/s
+ep 000 done in 0.5 min | train loss 3.5053
+ep 001 [   0/494] loss 2.7564 lr 0.0167 | 529 img/s
+ep 001 [  50/494] loss 2.4626 lr 0.0184 | 5347 img/s
+ep 001 [ 100/494] loss 2.5834 lr 0.0201 | 6022 img/s
+ep 001 [ 150/494] loss 2.4529 lr 0.0218 | 6283 img/s
+ep 001 [ 200/494] loss 2.2715 lr 0.0234 | 6418 img/s
+ep 001 [ 250/494] loss 2.5561 lr 0.0251 | 6465 img/s
+ep 001 [ 300/494] loss 2.4165 lr 0.0268 | 6546 img/s
+ep 001 [ 350/494] loss 2.2129 lr 0.0285 | 6603 img/s
+ep 001 [ 400/494] loss 2.6155 lr 0.0302 | 6646 img/s
+ep 001 [ 450/494] loss 2.3902 lr 0.0319 | 6674 img/s
+ep 001 done in 0.3 min | train loss 2.4946
+ep 002 [   0/494] loss 2.2984 lr 0.0334 | 474 img/s
+ep 002 [  50/494] loss 2.4827 lr 0.0351 | 5323 img/s
+ep 002 [ 100/494] loss 2.0613 lr 0.0367 | 6018 img/s
+ep 002 [ 150/494] loss 2.0749 lr 0.0384 | 6275 img/s
+ep 002 [ 200/494] loss 2.2740 lr 0.0401 | 6374 img/s
+ep 002 [ 250/494] loss 2.2059 lr 0.0418 | 6483 img/s
+ep 002 [ 300/494] loss 2.2459 lr 0.0435 | 6546 img/s
+ep 002 [ 350/494] loss 2.2526 lr 0.0452 | 6596 img/s
+ep 002 [ 400/494] loss 2.2726 lr 0.0469 | 6634 img/s
+ep 002 [ 450/494] loss 2.6343 lr 0.0485 | 6655 img/s
+ep 002 done in 0.3 min | train loss 2.2948
+ep 003 [   0/494] loss 2.3274 lr 0.05 | 466 img/s
+ep 003 [  50/494] loss 2.2546 lr 0.05 | 5305 img/s
+ep 003 [ 100/494] loss 2.3795 lr 0.05 | 5973 img/s
+ep 003 [ 150/494] loss 2.1930 lr 0.05 | 6259 img/s
+ep 003 [ 200/494] loss 2.1850 lr 0.05 | 6396 img/s
+ep 003 [ 250/494] loss 2.0098 lr 0.05 | 6488 img/s
+ep 003 [ 300/494] loss 2.3350 lr 0.05 | 6546 img/s
+ep 003 [ 350/494] loss 2.0445 lr 0.05 | 6590 img/s
+ep 003 [ 400/494] loss 1.9300 lr 0.05 | 6632 img/s
+ep 003 [ 450/494] loss 1.9172 lr 0.05 | 6666 img/s
+ep 003 done in 0.3 min | train loss 2.1553
+ep 004 [   0/494] loss 2.0726 lr 0.0499 | 435 img/s
+ep 004 [  50/494] loss 2.1862 lr 0.0499 | 5326 img/s
+ep 004 [ 100/494] loss 2.0769 lr 0.0499 | 5953 img/s
+ep 004 [ 150/494] loss 1.8405 lr 0.0499 | 6244 img/s
+ep 004 [ 200/494] loss 2.1380 lr 0.0499 | 6382 img/s
+ep 004 [ 250/494] loss 2.1303 lr 0.0499 | 6465 img/s
+ep 004 [ 300/494] loss 2.0176 lr 0.0499 | 6527 img/s
+ep 004 [ 350/494] loss 2.1410 lr 0.0498 | 6584 img/s
+ep 004 [ 400/494] loss 2.3582 lr 0.0498 | 6632 img/s
+ep 004 [ 450/494] loss 2.1619 lr 0.0498 | 6654 img/s
+ep 004 done in 0.3 min | train loss 2.0340
+[eval] ep 004 | IN-100 val (5000 imgs) top1 68.04 top5 90.64 | best top1 68.04 (ep 4)
+ep 005 [   0/494] loss 1.7503 lr 0.0498 | 582 img/s
+ep 005 [  50/494] loss 1.9419 lr 0.0498 | 5456 img/s
+ep 005 [ 100/494] loss 2.0442 lr 0.0497 | 6071 img/s
+ep 005 [ 150/494] loss 2.0414 lr 0.0497 | 6339 img/s
+ep 005 [ 200/494] loss 1.8675 lr 0.0497 | 6459 img/s
+ep 005 [ 250/494] loss 2.0166 lr 0.0497 | 6524 img/s
+ep 005 [ 300/494] loss 1.7398 lr 0.0496 | 6576 img/s
+ep 005 [ 350/494] loss 2.1389 lr 0.0496 | 6613 img/s
+ep 005 [ 400/494] loss 2.0699 lr 0.0496 | 6636 img/s
+ep 005 [ 450/494] loss 2.0739 lr 0.0495 | 6649 img/s
+ep 005 done in 0.3 min | train loss 1.9598
+ep 006 [   0/494] loss 1.9620 lr 0.0495 | 460 img/s
+ep 006 [  50/494] loss 1.7095 lr 0.0495 | 5299 img/s
+ep 006 [ 100/494] loss 2.0316 lr 0.0494 | 5952 img/s
+ep 006 [ 150/494] loss 1.8024 lr 0.0494 | 6223 img/s
+ep 006 [ 200/494] loss 1.8759 lr 0.0494 | 6371 img/s
+ep 006 [ 250/494] loss 1.9045 lr 0.0493 | 6482 img/s
+ep 006 [ 300/494] loss 1.7781 lr 0.0493 | 6535 img/s
+ep 006 [ 350/494] loss 1.9239 lr 0.0492 | 6580 img/s
+ep 006 [ 400/494] loss 1.6939 lr 0.0492 | 6607 img/s
+ep 006 [ 450/494] loss 1.7105 lr 0.0492 | 6622 img/s
+ep 006 done in 0.3 min | train loss 1.8985
+ep 007 [   0/494] loss 1.9451 lr 0.0491 | 514 img/s
+ep 007 [  50/494] loss 1.8597 lr 0.0491 | 5339 img/s
+ep 007 [ 100/494] loss 1.7477 lr 0.049 | 5961 img/s
+ep 007 [ 150/494] loss 1.6897 lr 0.049 | 6184 img/s
+ep 007 [ 200/494] loss 1.6826 lr 0.0489 | 6321 img/s
+ep 007 [ 250/494] loss 1.7033 lr 0.0489 | 6400 img/s
+ep 007 [ 300/494] loss 1.9407 lr 0.0488 | 6461 img/s
+ep 007 [ 350/494] loss 1.6365 lr 0.0488 | 6502 img/s
+ep 007 [ 400/494] loss 1.8696 lr 0.0487 | 6539 img/s
+ep 007 [ 450/494] loss 1.8972 lr 0.0487 | 6575 img/s
+ep 007 done in 0.3 min | train loss 1.8562
+ep 008 [   0/494] loss 1.8288 lr 0.0486 | 527 img/s
+ep 008 [  50/494] loss 1.7874 lr 0.0486 | 5374 img/s
+ep 008 [ 100/494] loss 1.9254 lr 0.0485 | 6023 img/s
+ep 008 [ 150/494] loss 2.2214 lr 0.0484 | 6254 img/s
+ep 008 [ 200/494] loss 1.9123 lr 0.0484 | 6377 img/s
+ep 008 [ 250/494] loss 1.6186 lr 0.0483 | 6465 img/s
+ep 008 [ 300/494] loss 1.8043 lr 0.0483 | 6526 img/s
+ep 008 [ 350/494] loss 1.9653 lr 0.0482 | 6564 img/s
+ep 008 [ 400/494] loss 1.5818 lr 0.0481 | 6596 img/s
+ep 008 [ 450/494] loss 1.7786 lr 0.0481 | 6634 img/s
+ep 008 done in 0.3 min | train loss 1.8130
+ep 009 [   0/494] loss 1.6304 lr 0.048 | 474 img/s
+ep 009 [  50/494] loss 1.7963 lr 0.0479 | 5341 img/s
+ep 009 [ 100/494] loss 1.8435 lr 0.0479 | 6008 img/s
+ep 009 [ 150/494] loss 2.0155 lr 0.0478 | 6265 img/s
+ep 009 [ 200/494] loss 2.0509 lr 0.0477 | 6417 img/s
+ep 009 [ 250/494] loss 1.9485 lr 0.0477 | 6523 img/s
+ep 009 [ 300/494] loss 1.5724 lr 0.0476 | 6584 img/s
+ep 009 [ 350/494] loss 1.6935 lr 0.0475 | 6628 img/s
+ep 009 [ 400/494] loss 1.9818 lr 0.0475 | 6666 img/s
+ep 009 [ 450/494] loss 1.6495 lr 0.0474 | 6693 img/s
+ep 009 done in 0.3 min | train loss 1.7752
+[eval] ep 009 | IN-100 val (5000 imgs) top1 74.86 top5 93.10 | best top1 74.86 (ep 9)
+ep 010 [   0/494] loss 1.6571 lr 0.0473 | 620 img/s
+ep 010 [  50/494] loss 1.6304 lr 0.0472 | 5664 img/s
+ep 010 [ 100/494] loss 1.8048 lr 0.0472 | 6220 img/s
+ep 010 [ 150/494] loss 1.6840 lr 0.0471 | 6420 img/s
+ep 010 [ 200/494] loss 1.7313 lr 0.047 | 6532 img/s
+ep 010 [ 250/494] loss 1.9050 lr 0.0469 | 6611 img/s
+ep 010 [ 300/494] loss 1.6685 lr 0.0468 | 6655 img/s
+ep 010 [ 350/494] loss 1.9251 lr 0.0468 | 6681 img/s
+ep 010 [ 400/494] loss 1.6627 lr 0.0467 | 6712 img/s
+ep 010 [ 450/494] loss 1.6889 lr 0.0466 | 6729 img/s
+ep 010 done in 0.3 min | train loss 1.7554
+ep 011 [   0/494] loss 1.6373 lr 0.0465 | 491 img/s
+ep 011 [  50/494] loss 1.6043 lr 0.0464 | 5462 img/s
+ep 011 [ 100/494] loss 1.6595 lr 0.0463 | 6097 img/s
+ep 011 [ 150/494] loss 1.7051 lr 0.0462 | 6353 img/s
+ep 011 [ 200/494] loss 1.7411 lr 0.0462 | 6476 img/s
+ep 011 [ 250/494] loss 1.6472 lr 0.0461 | 6571 img/s
+ep 011 [ 300/494] loss 1.4868 lr 0.046 | 6622 img/s
+ep 011 [ 350/494] loss 1.7841 lr 0.0459 | 6653 img/s
+ep 011 [ 400/494] loss 1.6802 lr 0.0458 | 6684 img/s
+ep 011 [ 450/494] loss 1.7204 lr 0.0457 | 6697 img/s
+ep 011 done in 0.3 min | train loss 1.7282
+ep 012 [   0/494] loss 1.5541 lr 0.0456 | 582 img/s
+ep 012 [  50/494] loss 1.8518 lr 0.0455 | 5290 img/s
+ep 012 [ 100/494] loss 1.9280 lr 0.0454 | 6000 img/s
+ep 012 [ 150/494] loss 1.7102 lr 0.0453 | 6279 img/s
+ep 012 [ 200/494] loss 1.6287 lr 0.0452 | 6419 img/s
+ep 012 [ 250/494] loss 1.7613 lr 0.0451 | 6497 img/s
+ep 012 [ 300/494] loss 1.7529 lr 0.045 | 6572 img/s
+ep 012 [ 350/494] loss 1.5913 lr 0.0449 | 6635 img/s
+ep 012 [ 400/494] loss 1.6111 lr 0.0448 | 6668 img/s
+ep 012 [ 450/494] loss 1.6058 lr 0.0447 | 6709 img/s
+ep 012 done in 0.3 min | train loss 1.6900
+ep 013 [   0/494] loss 1.4913 lr 0.0446 | 438 img/s
+ep 013 [  50/494] loss 1.5820 lr 0.0445 | 5339 img/s
+ep 013 [ 100/494] loss 1.6644 lr 0.0444 | 6042 img/s
+ep 013 [ 150/494] loss 1.7303 lr 0.0443 | 6317 img/s
+ep 013 [ 200/494] loss 1.8764 lr 0.0442 | 6446 img/s
+ep 013 [ 250/494] loss 1.7837 lr 0.0441 | 6525 img/s
+ep 013 [ 300/494] loss 1.8730 lr 0.044 | 6592 img/s
+ep 013 [ 350/494] loss 1.6673 lr 0.0439 | 6640 img/s
+ep 013 [ 400/494] loss 1.6872 lr 0.0438 | 6685 img/s
+ep 013 [ 450/494] loss 1.7951 lr 0.0436 | 6713 img/s
+ep 013 done in 0.3 min | train loss 1.6749
+ep 014 [   0/494] loss 1.7752 lr 0.0435 | 480 img/s
+ep 014 [  50/494] loss 1.6940 lr 0.0434 | 5398 img/s
+ep 014 [ 100/494] loss 1.6256 lr 0.0433 | 6107 img/s
+ep 014 [ 150/494] loss 1.5038 lr 0.0432 | 6384 img/s
+ep 014 [ 200/494] loss 1.8435 lr 0.0431 | 6532 img/s
+ep 014 [ 250/494] loss 1.6768 lr 0.043 | 6620 img/s
+ep 014 [ 300/494] loss 1.5164 lr 0.0428 | 6677 img/s
+ep 014 [ 350/494] loss 1.6076 lr 0.0427 | 6720 img/s
+ep 014 [ 400/494] loss 1.5769 lr 0.0426 | 6744 img/s
+ep 014 [ 450/494] loss 1.6835 lr 0.0425 | 6764 img/s
+ep 014 done in 0.3 min | train loss 1.6620
+[eval] ep 014 | IN-100 val (5000 imgs) top1 78.46 top5 94.96 | best top1 78.46 (ep 14)
+ep 015 [   0/494] loss 1.5987 lr 0.0424 | 843 img/s
+ep 015 [  50/494] loss 1.5422 lr 0.0423 | 5824 img/s
+ep 015 [ 100/494] loss 1.3716 lr 0.0421 | 6358 img/s
+ep 015 [ 150/494] loss 1.6171 lr 0.042 | 6519 img/s
+ep 015 [ 200/494] loss 1.6661 lr 0.0419 | 6605 img/s
+ep 015 [ 250/494] loss 1.6971 lr 0.0418 | 6668 img/s
+ep 015 [ 300/494] loss 1.6670 lr 0.0416 | 6729 img/s
+ep 015 [ 350/494] loss 1.6684 lr 0.0415 | 6757 img/s
+ep 015 [ 400/494] loss 1.9809 lr 0.0414 | 6782 img/s
+ep 015 [ 450/494] loss 1.6981 lr 0.0413 | 6808 img/s
+ep 015 done in 0.3 min | train loss 1.6411
+ep 016 [   0/494] loss 1.6218 lr 0.0411 | 484 img/s
+ep 016 [  50/494] loss 1.8399 lr 0.041 | 5459 img/s
+ep 016 [ 100/494] loss 1.6647 lr 0.0409 | 6143 img/s
+ep 016 [ 150/494] loss 1.4224 lr 0.0407 | 6402 img/s
+ep 016 [ 200/494] loss 1.5748 lr 0.0406 | 6539 img/s
+ep 016 [ 250/494] loss 1.5063 lr 0.0405 | 6630 img/s
+ep 016 [ 300/494] loss 1.7923 lr 0.0404 | 6694 img/s
+ep 016 [ 350/494] loss 1.4964 lr 0.0402 | 6725 img/s
+ep 016 [ 400/494] loss 1.8163 lr 0.0401 | 6756 img/s
+ep 016 [ 450/494] loss 1.9577 lr 0.0399 | 6785 img/s
+ep 016 done in 0.3 min | train loss 1.6220
+ep 017 [   0/494] loss 1.5272 lr 0.0398 | 435 img/s
+ep 017 [  50/494] loss 1.6729 lr 0.0397 | 5402 img/s
+ep 017 [ 100/494] loss 1.7616 lr 0.0396 | 6087 img/s
+ep 017 [ 150/494] loss 1.8813 lr 0.0394 | 6362 img/s
+ep 017 [ 200/494] loss 1.5191 lr 0.0393 | 6512 img/s
+ep 017 [ 250/494] loss 1.4482 lr 0.0391 | 6612 img/s
+ep 017 [ 300/494] loss 1.4308 lr 0.039 | 6677 img/s
+ep 017 [ 350/494] loss 1.6672 lr 0.0389 | 6728 img/s
+ep 017 [ 400/494] loss 1.6529 lr 0.0387 | 6753 img/s
+ep 017 [ 450/494] loss 1.4075 lr 0.0386 | 6779 img/s
+ep 017 done in 0.3 min | train loss 1.6143
+ep 018 [   0/494] loss 1.2704 lr 0.0385 | 466 img/s
+ep 018 [  50/494] loss 1.5401 lr 0.0383 | 5449 img/s
+ep 018 [ 100/494] loss 1.6043 lr 0.0382 | 6096 img/s
+ep 018 [ 150/494] loss 1.7070 lr 0.038 | 6381 img/s
+ep 018 [ 200/494] loss 1.7699 lr 0.0379 | 6523 img/s
+ep 018 [ 250/494] loss 1.4949 lr 0.0377 | 6623 img/s
+ep 018 [ 300/494] loss 1.5960 lr 0.0376 | 6686 img/s
+ep 018 [ 350/494] loss 1.9329 lr 0.0374 | 6733 img/s
+ep 018 [ 400/494] loss 1.4142 lr 0.0373 | 6774 img/s
+ep 018 [ 450/494] loss 1.4543 lr 0.0371 | 6801 img/s
+ep 018 done in 0.3 min | train loss 1.5957
+ep 019 [   0/494] loss 1.5500 lr 0.037 | 444 img/s
+ep 019 [  50/494] loss 1.5331 lr 0.0369 | 5415 img/s
+ep 019 [ 100/494] loss 1.4996 lr 0.0367 | 6140 img/s
+ep 019 [ 150/494] loss 1.4021 lr 0.0366 | 6399 img/s
+ep 019 [ 200/494] loss 1.4744 lr 0.0364 | 6532 img/s
+ep 019 [ 250/494] loss 1.9722 lr 0.0363 | 6625 img/s
+ep 019 [ 300/494] loss 1.5134 lr 0.0361 | 6696 img/s
+ep 019 [ 350/494] loss 1.3727 lr 0.036 | 6736 img/s
+ep 019 [ 400/494] loss 1.4710 lr 0.0358 | 6762 img/s
+ep 019 [ 450/494] loss 1.4182 lr 0.0357 | 6785 img/s
+ep 019 done in 0.3 min | train loss 1.5739
+[eval] ep 019 | IN-100 val (5000 imgs) top1 80.62 top5 94.90 | best top1 80.62 (ep 19)
+ep 020 [   0/494] loss 1.3429 lr 0.0355 | 597 img/s
+ep 020 [  50/494] loss 1.7424 lr 0.0354 | 5845 img/s
+ep 020 [ 100/494] loss 1.5785 lr 0.0352 | 6322 img/s
+ep 020 [ 150/494] loss 1.5886 lr 0.0351 | 6511 img/s
+ep 020 [ 200/494] loss 1.4841 lr 0.0349 | 6639 img/s
+ep 020 [ 250/494] loss 1.6931 lr 0.0348 | 6703 img/s
+ep 020 [ 300/494] loss 1.4207 lr 0.0346 | 6759 img/s
+ep 020 [ 350/494] loss 1.3870 lr 0.0344 | 6799 img/s
+ep 020 [ 400/494] loss 1.5048 lr 0.0343 | 6828 img/s
+ep 020 [ 450/494] loss 1.4817 lr 0.0341 | 6851 img/s
+ep 020 done in 0.3 min | train loss 1.5670
+ep 021 [   0/494] loss 1.6146 lr 0.034 | 500 img/s
+ep 021 [  50/494] loss 1.5494 lr 0.0338 | 5475 img/s
+ep 021 [ 100/494] loss 1.8287 lr 0.0337 | 6116 img/s
+ep 021 [ 150/494] loss 1.4574 lr 0.0335 | 6370 img/s
+ep 021 [ 200/494] loss 1.7580 lr 0.0334 | 6524 img/s
+ep 021 [ 250/494] loss 1.5321 lr 0.0332 | 6618 img/s
+ep 021 [ 300/494] loss 1.5313 lr 0.033 | 6672 img/s
+ep 021 [ 350/494] loss 1.4991 lr 0.0329 | 6716 img/s
+ep 021 [ 400/494] loss 1.6368 lr 0.0327 | 6758 img/s
+ep 021 [ 450/494] loss 1.6130 lr 0.0325 | 6784 img/s
+ep 021 done in 0.3 min | train loss 1.5476
+ep 022 [   0/494] loss 1.3808 lr 0.0324 | 444 img/s
+ep 022 [  50/494] loss 1.6718 lr 0.0322 | 5491 img/s
+ep 022 [ 100/494] loss 1.4575 lr 0.0321 | 6163 img/s
+ep 022 [ 150/494] loss 1.3720 lr 0.0319 | 6447 img/s
+ep 022 [ 200/494] loss 1.5017 lr 0.0318 | 6578 img/s
+ep 022 [ 250/494] loss 1.5414 lr 0.0316 | 6645 img/s
+ep 022 [ 300/494] loss 1.3572 lr 0.0314 | 6696 img/s
+ep 022 [ 350/494] loss 1.4352 lr 0.0313 | 6747 img/s
+ep 022 [ 400/494] loss 1.5153 lr 0.0311 | 6775 img/s
+ep 022 [ 450/494] loss 1.4100 lr 0.0309 | 6806 img/s
+ep 022 done in 0.3 min | train loss 1.5380
+ep 023 [   0/494] loss 1.2627 lr 0.0308 | 382 img/s
+ep 023 [  50/494] loss 1.6451 lr 0.0306 | 5314 img/s
+ep 023 [ 100/494] loss 1.4641 lr 0.0305 | 6037 img/s
+ep 023 [ 150/494] loss 1.4269 lr 0.0303 | 6319 img/s
+ep 023 [ 200/494] loss 1.4790 lr 0.0301 | 6473 img/s
+ep 023 [ 250/494] loss 1.6056 lr 0.03 | 6577 img/s
+ep 023 [ 300/494] loss 1.4111 lr 0.0298 | 6640 img/s
+ep 023 [ 350/494] loss 1.4539 lr 0.0296 | 6697 img/s
+ep 023 [ 400/494] loss 1.5155 lr 0.0295 | 6737 img/s
+ep 023 [ 450/494] loss 1.6050 lr 0.0293 | 6773 img/s
+ep 023 done in 0.3 min | train loss 1.5223
+ep 024 [   0/494] loss 1.5787 lr 0.0292 | 530 img/s
+ep 024 [  50/494] loss 1.4869 lr 0.029 | 5467 img/s
+ep 024 [ 100/494] loss 1.5529 lr 0.0288 | 6125 img/s
+ep 024 [ 150/494] loss 1.5672 lr 0.0287 | 6388 img/s
+ep 024 [ 200/494] loss 1.5231 lr 0.0285 | 6541 img/s
+ep 024 [ 250/494] loss 1.3828 lr 0.0283 | 6626 img/s
+ep 024 [ 300/494] loss 1.3306 lr 0.0282 | 6676 img/s
+ep 024 [ 350/494] loss 1.4005 lr 0.028 | 6711 img/s
+ep 024 [ 400/494] loss 1.6324 lr 0.0278 | 6732 img/s
+ep 024 [ 450/494] loss 1.4959 lr 0.0277 | 6759 img/s
+ep 024 done in 0.3 min | train loss 1.5216
+[eval] ep 024 | IN-100 val (5000 imgs) top1 81.90 top5 95.52 | best top1 81.90 (ep 24)
+ep 025 [   0/494] loss 1.4911 lr 0.0275 | 942 img/s
+ep 025 [  50/494] loss 1.5128 lr 0.0273 | 5897 img/s
+ep 025 [ 100/494] loss 1.3826 lr 0.0272 | 6390 img/s
+ep 025 [ 150/494] loss 1.3614 lr 0.027 | 6584 img/s
+ep 025 [ 200/494] loss 1.4603 lr 0.0268 | 6672 img/s
+ep 025 [ 250/494] loss 1.6647 lr 0.0267 | 6732 img/s
+ep 025 [ 300/494] loss 1.2014 lr 0.0265 | 6794 img/s
+ep 025 [ 350/494] loss 1.5573 lr 0.0263 | 6819 img/s
+ep 025 [ 400/494] loss 1.7432 lr 0.0262 | 6845 img/s
+ep 025 [ 450/494] loss 1.4228 lr 0.026 | 6863 img/s
+ep 025 done in 0.3 min | train loss 1.5096
+ep 026 [   0/494] loss 1.6429 lr 0.0258 | 552 img/s
+ep 026 [  50/494] loss 1.6463 lr 0.0257 | 5518 img/s
+ep 026 [ 100/494] loss 1.4195 lr 0.0255 | 6150 img/s
+ep 026 [ 150/494] loss 1.4062 lr 0.0253 | 6422 img/s
+ep 026 [ 200/494] loss 1.2682 lr 0.0252 | 6547 img/s
+ep 026 [ 250/494] loss 1.5028 lr 0.025 | 6638 img/s
+ep 026 [ 300/494] loss 1.1916 lr 0.0248 | 6696 img/s
+ep 026 [ 350/494] loss 1.6247 lr 0.0247 | 6736 img/s
+ep 026 [ 400/494] loss 1.5749 lr 0.0245 | 6777 img/s
+ep 026 [ 450/494] loss 1.4812 lr 0.0243 | 6804 img/s
+ep 026 done in 0.3 min | train loss 1.5005
+ep 027 [   0/494] loss 1.2837 lr 0.0242 | 464 img/s
+ep 027 [  50/494] loss 1.5575 lr 0.024 | 5452 img/s
+ep 027 [ 100/494] loss 1.4194 lr 0.0238 | 6141 img/s
+ep 027 [ 150/494] loss 1.3089 lr 0.0237 | 6370 img/s
+ep 027 [ 200/494] loss 1.4146 lr 0.0235 | 6533 img/s
+ep 027 [ 250/494] loss 1.4722 lr 0.0233 | 6613 img/s
+ep 027 [ 300/494] loss 1.5463 lr 0.0232 | 6669 img/s
+ep 027 [ 350/494] loss 1.5236 lr 0.023 | 6715 img/s
+ep 027 [ 400/494] loss 1.2970 lr 0.0228 | 6744 img/s
+ep 027 [ 450/494] loss 1.5261 lr 0.0226 | 6770 img/s
+ep 027 done in 0.3 min | train loss 1.4918
+ep 028 [   0/494] loss 1.3206 lr 0.0225 | 511 img/s
+ep 028 [  50/494] loss 1.4325 lr 0.0223 | 5517 img/s
+ep 028 [ 100/494] loss 1.5460 lr 0.0222 | 6170 img/s
+ep 028 [ 150/494] loss 1.6118 lr 0.022 | 6425 img/s
+ep 028 [ 200/494] loss 1.4338 lr 0.0218 | 6579 img/s
+ep 028 [ 250/494] loss 1.3191 lr 0.0217 | 6649 img/s
+ep 028 [ 300/494] loss 1.5103 lr 0.0215 | 6712 img/s
+ep 028 [ 350/494] loss 1.3216 lr 0.0213 | 6756 img/s
+ep 028 [ 400/494] loss 1.5523 lr 0.0212 | 6791 img/s
+ep 028 [ 450/494] loss 1.6506 lr 0.021 | 6821 img/s
+ep 028 done in 0.3 min | train loss 1.4772
+ep 029 [   0/494] loss 1.4580 lr 0.0208 | 429 img/s
+ep 029 [  50/494] loss 1.3296 lr 0.0207 | 5338 img/s
+ep 029 [ 100/494] loss 1.4546 lr 0.0205 | 6050 img/s
+ep 029 [ 150/494] loss 1.5354 lr 0.0203 | 6337 img/s
+ep 029 [ 200/494] loss 1.5465 lr 0.0202 | 6489 img/s
+ep 029 [ 250/494] loss 1.5153 lr 0.02 | 6580 img/s
+ep 029 [ 300/494] loss 1.4212 lr 0.0198 | 6655 img/s
+ep 029 [ 350/494] loss 1.6709 lr 0.0197 | 6711 img/s
+ep 029 [ 400/494] loss 1.5991 lr 0.0195 | 6752 img/s
+ep 029 [ 450/494] loss 1.3746 lr 0.0193 | 6769 img/s
+ep 029 done in 0.3 min | train loss 1.4729
+[eval] ep 029 | IN-100 val (5000 imgs) top1 83.04 top5 96.16 | best top1 83.04 (ep 29)
+ep 030 [   0/494] loss 1.3479 lr 0.0192 | 504 img/s
+ep 030 [  50/494] loss 1.2826 lr 0.019 | 5644 img/s
+ep 030 [ 100/494] loss 1.6222 lr 0.0189 | 6238 img/s
+ep 030 [ 150/494] loss 1.3710 lr 0.0187 | 6433 img/s
+ep 030 [ 200/494] loss 1.4811 lr 0.0185 | 6566 img/s
+ep 030 [ 250/494] loss 1.5267 lr 0.0184 | 6638 img/s
+ep 030 [ 300/494] loss 1.2714 lr 0.0182 | 6685 img/s
+ep 030 [ 350/494] loss 1.2977 lr 0.0181 | 6724 img/s
+ep 030 [ 400/494] loss 1.4177 lr 0.0179 | 6753 img/s
+ep 030 [ 450/494] loss 1.8728 lr 0.0177 | 6772 img/s
+ep 030 done in 0.3 min | train loss 1.4589
+ep 031 [   0/494] loss 1.5364 lr 0.0176 | 537 img/s
+ep 031 [  50/494] loss 1.5218 lr 0.0174 | 5316 img/s
+ep 031 [ 100/494] loss 1.5641 lr 0.0173 | 6012 img/s
+ep 031 [ 150/494] loss 1.7898 lr 0.0171 | 6318 img/s
+ep 031 [ 200/494] loss 1.5278 lr 0.0169 | 6489 img/s
+ep 031 [ 250/494] loss 1.3889 lr 0.0168 | 6566 img/s
+ep 031 [ 300/494] loss 1.3617 lr 0.0166 | 6638 img/s
+ep 031 [ 350/494] loss 1.2285 lr 0.0165 | 6684 img/s
+ep 031 [ 400/494] loss 1.6235 lr 0.0163 | 6716 img/s
+ep 031 [ 450/494] loss 1.3073 lr 0.0162 | 6743 img/s
+ep 031 done in 0.3 min | train loss 1.4585
+ep 032 [   0/494] loss 1.4839 lr 0.016 | 420 img/s
+ep 032 [  50/494] loss 1.3971 lr 0.0159 | 5392 img/s
+ep 032 [ 100/494] loss 1.5058 lr 0.0157 | 6091 img/s
+ep 032 [ 150/494] loss 1.3441 lr 0.0155 | 6344 img/s
+ep 032 [ 200/494] loss 1.4204 lr 0.0154 | 6489 img/s
+ep 032 [ 250/494] loss 1.4498 lr 0.0152 | 6591 img/s
+ep 032 [ 300/494] loss 1.5245 lr 0.0151 | 6647 img/s
+ep 032 [ 350/494] loss 1.4656 lr 0.0149 | 6705 img/s
+ep 032 [ 400/494] loss 1.4630 lr 0.0148 | 6736 img/s
+ep 032 [ 450/494] loss 1.3610 lr 0.0146 | 6769 img/s
+ep 032 done in 0.3 min | train loss 1.4398
+ep 033 [   0/494] loss 1.3587 lr 0.0145 | 567 img/s
+ep 033 [  50/494] loss 1.4166 lr 0.0143 | 5552 img/s
+ep 033 [ 100/494] loss 1.5427 lr 0.0142 | 6212 img/s
+ep 033 [ 150/494] loss 1.3899 lr 0.014 | 6465 img/s
+ep 033 [ 200/494] loss 1.3783 lr 0.0139 | 6603 img/s
+ep 033 [ 250/494] loss 1.5492 lr 0.0137 | 6675 img/s
+ep 033 [ 300/494] loss 1.2485 lr 0.0136 | 6713 img/s
+ep 033 [ 350/494] loss 1.4708 lr 0.0134 | 6742 img/s
+ep 033 [ 400/494] loss 1.5586 lr 0.0133 | 6764 img/s
+ep 033 [ 450/494] loss 1.3952 lr 0.0131 | 6778 img/s
+ep 033 done in 0.3 min | train loss 1.4401
+ep 034 [   0/494] loss 1.6065 lr 0.013 | 508 img/s
+ep 034 [  50/494] loss 1.2549 lr 0.0128 | 5465 img/s
+ep 034 [ 100/494] loss 1.4337 lr 0.0127 | 6114 img/s
+ep 034 [ 150/494] loss 1.3167 lr 0.0125 | 6379 img/s
+ep 034 [ 200/494] loss 1.5651 lr 0.0124 | 6513 img/s
+ep 034 [ 250/494] loss 1.5561 lr 0.0123 | 6612 img/s
+ep 034 [ 300/494] loss 1.5589 lr 0.0121 | 6672 img/s
+ep 034 [ 350/494] loss 1.5147 lr 0.012 | 6725 img/s
+ep 034 [ 400/494] loss 1.5687 lr 0.0118 | 6758 img/s
+ep 034 [ 450/494] loss 1.3487 lr 0.0117 | 6790 img/s
+ep 034 done in 0.3 min | train loss 1.4304
+[eval] ep 034 | IN-100 val (5000 imgs) top1 83.84 top5 96.14 | best top1 83.84 (ep 34)
+ep 035 [   0/494] loss 1.4613 lr 0.0115 | 626 img/s
+ep 035 [  50/494] loss 1.3907 lr 0.0114 | 5906 img/s
+ep 035 [ 100/494] loss 1.3863 lr 0.0113 | 6414 img/s
+ep 035 [ 150/494] loss 1.2489 lr 0.0111 | 6575 img/s
+ep 035 [ 200/494] loss 1.4489 lr 0.011 | 6690 img/s
+ep 035 [ 250/494] loss 1.2958 lr 0.0108 | 6756 img/s
+ep 035 [ 300/494] loss 1.3047 lr 0.0107 | 6801 img/s
+ep 035 [ 350/494] loss 1.5125 lr 0.0106 | 6845 img/s
+ep 035 [ 400/494] loss 1.5324 lr 0.0104 | 6857 img/s
+ep 035 [ 450/494] loss 1.2406 lr 0.0103 | 6869 img/s
+ep 035 done in 0.3 min | train loss 1.4232
+ep 036 [   0/494] loss 1.2564 lr 0.0102 | 455 img/s
+ep 036 [  50/494] loss 1.5171 lr 0.01 | 5473 img/s
+ep 036 [ 100/494] loss 1.5137 lr 0.0099 | 6141 img/s
+ep 036 [ 150/494] loss 1.2660 lr 0.00977 | 6418 img/s
+ep 036 [ 200/494] loss 1.3337 lr 0.00963 | 6560 img/s
+ep 036 [ 250/494] loss 1.3385 lr 0.0095 | 6636 img/s
+ep 036 [ 300/494] loss 1.4887 lr 0.00937 | 6685 img/s
+ep 036 [ 350/494] loss 1.3762 lr 0.00923 | 6727 img/s
+ep 036 [ 400/494] loss 1.3669 lr 0.0091 | 6767 img/s
+ep 036 [ 450/494] loss 1.2244 lr 0.00897 | 6790 img/s
+ep 036 done in 0.3 min | train loss 1.4063
+ep 037 [   0/494] loss 1.4993 lr 0.00886 | 598 img/s
+ep 037 [  50/494] loss 1.3755 lr 0.00873 | 5444 img/s
+ep 037 [ 100/494] loss 1.6097 lr 0.0086 | 6154 img/s
+ep 037 [ 150/494] loss 1.3803 lr 0.00848 | 6418 img/s
+ep 037 [ 200/494] loss 1.4512 lr 0.00835 | 6542 img/s
+ep 037 [ 250/494] loss 1.3212 lr 0.00822 | 6618 img/s
+ep 037 [ 300/494] loss 1.3442 lr 0.0081 | 6679 img/s
+ep 037 [ 350/494] loss 1.6190 lr 0.00797 | 6736 img/s
+ep 037 [ 400/494] loss 1.4066 lr 0.00785 | 6772 img/s
+ep 037 [ 450/494] loss 1.3875 lr 0.00773 | 6802 img/s
+ep 037 done in 0.3 min | train loss 1.4127
+ep 038 [   0/494] loss 1.8594 lr 0.00762 | 523 img/s
+ep 038 [  50/494] loss 1.6018 lr 0.0075 | 5493 img/s
+ep 038 [ 100/494] loss 1.5535 lr 0.00738 | 6134 img/s
+ep 038 [ 150/494] loss 1.4450 lr 0.00726 | 6389 img/s
+ep 038 [ 200/494] loss 1.4510 lr 0.00714 | 6521 img/s
+ep 038 [ 250/494] loss 1.2987 lr 0.00702 | 6590 img/s
+ep 038 [ 300/494] loss 1.5721 lr 0.00691 | 6665 img/s
+ep 038 [ 350/494] loss 1.7267 lr 0.00679 | 6702 img/s
+ep 038 [ 400/494] loss 1.3817 lr 0.00667 | 6727 img/s
+ep 038 [ 450/494] loss 1.4724 lr 0.00656 | 6761 img/s
+ep 038 done in 0.3 min | train loss 1.4168
+ep 039 [   0/494] loss 1.3902 lr 0.00646 | 520 img/s
+ep 039 [  50/494] loss 1.2913 lr 0.00635 | 5521 img/s
+ep 039 [ 100/494] loss 1.7301 lr 0.00623 | 6183 img/s
+ep 039 [ 150/494] loss 1.2517 lr 0.00612 | 6417 img/s
+ep 039 [ 200/494] loss 1.3241 lr 0.00601 | 6558 img/s
+ep 039 [ 250/494] loss 1.3362 lr 0.0059 | 6637 img/s
+ep 039 [ 300/494] loss 1.4474 lr 0.00579 | 6699 img/s
+ep 039 [ 350/494] loss 1.2657 lr 0.00569 | 6749 img/s
+ep 039 [ 400/494] loss 1.3721 lr 0.00558 | 6783 img/s
+ep 039 [ 450/494] loss 1.5404 lr 0.00547 | 6812 img/s
+ep 039 done in 0.3 min | train loss 1.4048
+[eval] ep 039 | IN-100 val (5000 imgs) top1 84.38 top5 96.34 | best top1 84.38 (ep 39)
+ep 040 [   0/494] loss 1.3211 lr 0.00538 | 625 img/s
+ep 040 [  50/494] loss 1.6684 lr 0.00528 | 5882 img/s
+ep 040 [ 100/494] loss 1.5609 lr 0.00517 | 6384 img/s
+ep 040 [ 150/494] loss 1.2720 lr 0.00507 | 6561 img/s
+ep 040 [ 200/494] loss 1.4461 lr 0.00497 | 6670 img/s
+ep 040 [ 250/494] loss 1.4761 lr 0.00487 | 6730 img/s
+ep 040 [ 300/494] loss 1.2137 lr 0.00477 | 6773 img/s
+ep 040 [ 350/494] loss 1.5087 lr 0.00467 | 6811 img/s
+ep 040 [ 400/494] loss 1.6760 lr 0.00457 | 6823 img/s
+ep 040 [ 450/494] loss 1.4164 lr 0.00447 | 6850 img/s
+ep 040 done in 0.3 min | train loss 1.4117
+ep 041 [   0/494] loss 1.4150 lr 0.00439 | 491 img/s
+ep 041 [  50/494] loss 1.4903 lr 0.00429 | 5510 img/s
+ep 041 [ 100/494] loss 1.4599 lr 0.0042 | 6150 img/s
+ep 041 [ 150/494] loss 1.4240 lr 0.00411 | 6410 img/s
+ep 041 [ 200/494] loss 1.3973 lr 0.00401 | 6548 img/s
+ep 041 [ 250/494] loss 1.3279 lr 0.00392 | 6650 img/s
+ep 041 [ 300/494] loss 1.4973 lr 0.00383 | 6697 img/s
+ep 041 [ 350/494] loss 1.3626 lr 0.00374 | 6736 img/s
+ep 041 [ 400/494] loss 1.5064 lr 0.00365 | 6770 img/s
+ep 041 [ 450/494] loss 1.2918 lr 0.00357 | 6794 img/s
+ep 041 done in 0.3 min | train loss 1.4038
+ep 042 [   0/494] loss 1.3840 lr 0.00349 | 479 img/s
+ep 042 [  50/494] loss 1.3635 lr 0.0034 | 5474 img/s
+ep 042 [ 100/494] loss 1.2833 lr 0.00332 | 6147 img/s
+ep 042 [ 150/494] loss 1.3259 lr 0.00324 | 6426 img/s
+ep 042 [ 200/494] loss 1.2795 lr 0.00315 | 6555 img/s
+ep 042 [ 250/494] loss 1.2838 lr 0.00307 | 6631 img/s
+ep 042 [ 300/494] loss 1.3549 lr 0.00299 | 6696 img/s
+ep 042 [ 350/494] loss 1.3681 lr 0.00291 | 6741 img/s
+ep 042 [ 400/494] loss 1.4343 lr 0.00283 | 6779 img/s
+ep 042 [ 450/494] loss 1.2997 lr 0.00275 | 6800 img/s
+ep 042 done in 0.3 min | train loss 1.3973
+ep 043 [   0/494] loss 1.3577 lr 0.00269 | 511 img/s
+ep 043 [  50/494] loss 1.3386 lr 0.00261 | 5477 img/s
+ep 043 [ 100/494] loss 1.3736 lr 0.00254 | 6118 img/s
+ep 043 [ 150/494] loss 1.4976 lr 0.00246 | 6414 img/s
+ep 043 [ 200/494] loss 1.4663 lr 0.00239 | 6552 img/s
+ep 043 [ 250/494] loss 1.4431 lr 0.00232 | 6654 img/s
+ep 043 [ 300/494] loss 1.4448 lr 0.00225 | 6704 img/s
+ep 043 [ 350/494] loss 1.4007 lr 0.00218 | 6741 img/s
+ep 043 [ 400/494] loss 1.3746 lr 0.00211 | 6772 img/s
+ep 043 [ 450/494] loss 1.3807 lr 0.00204 | 6808 img/s
+ep 043 done in 0.3 min | train loss 1.4018
+ep 044 [   0/494] loss 1.4253 lr 0.00198 | 472 img/s
+ep 044 [  50/494] loss 1.4956 lr 0.00192 | 5362 img/s
+ep 044 [ 100/494] loss 1.3070 lr 0.00185 | 6058 img/s
+ep 044 [ 150/494] loss 1.2332 lr 0.00179 | 6320 img/s
+ep 044 [ 200/494] loss 1.4672 lr 0.00173 | 6481 img/s
+ep 044 [ 250/494] loss 1.4027 lr 0.00167 | 6578 img/s
+ep 044 [ 300/494] loss 1.4376 lr 0.00161 | 6653 img/s
+ep 044 [ 350/494] loss 1.3962 lr 0.00155 | 6701 img/s
+ep 044 [ 400/494] loss 1.3098 lr 0.00149 | 6738 img/s
+ep 044 [ 450/494] loss 1.5819 lr 0.00143 | 6775 img/s
+ep 044 done in 0.3 min | train loss 1.3938
+[eval] ep 044 | IN-100 val (5000 imgs) top1 84.62 top5 96.54 | best top1 84.62 (ep 44)
+ep 045 [   0/494] loss 1.6191 lr 0.00138 | 630 img/s
+ep 045 [  50/494] loss 1.3903 lr 0.00133 | 5920 img/s
+ep 045 [ 100/494] loss 1.3657 lr 0.00127 | 6369 img/s
+ep 045 [ 150/494] loss 1.2923 lr 0.00122 | 6546 img/s
+ep 045 [ 200/494] loss 1.2478 lr 0.00117 | 6651 img/s
+ep 045 [ 250/494] loss 1.4424 lr 0.00112 | 6700 img/s
+ep 045 [ 300/494] loss 1.5262 lr 0.00107 | 6747 img/s
+ep 045 [ 350/494] loss 1.5221 lr 0.00102 | 6786 img/s
+ep 045 [ 400/494] loss 1.5688 lr 0.000974 | 6812 img/s
+ep 045 [ 450/494] loss 1.4430 lr 0.000928 | 6839 img/s
+ep 045 done in 0.3 min | train loss 1.3909
+ep 046 [   0/494] loss 1.3276 lr 0.000888 | 529 img/s
+ep 046 [  50/494] loss 1.1466 lr 0.000844 | 5496 img/s
+ep 046 [ 100/494] loss 1.4383 lr 0.000801 | 6159 img/s
+ep 046 [ 150/494] loss 1.4025 lr 0.000759 | 6404 img/s
+ep 046 [ 200/494] loss 1.3055 lr 0.000718 | 6537 img/s
+ep 046 [ 250/494] loss 1.3970 lr 0.000679 | 6618 img/s
+ep 046 [ 300/494] loss 1.4105 lr 0.00064 | 6683 img/s
+ep 046 [ 350/494] loss 1.4211 lr 0.000603 | 6721 img/s
+ep 046 [ 400/494] loss 1.4094 lr 0.000566 | 6748 img/s
+ep 046 [ 450/494] loss 1.3486 lr 0.000531 | 6781 img/s
+ep 046 done in 0.3 min | train loss 1.3770
+ep 047 [   0/494] loss 1.3657 lr 0.000501 | 464 img/s
+ep 047 [  50/494] loss 1.5689 lr 0.000468 | 5344 img/s
+ep 047 [ 100/494] loss 1.4727 lr 0.000436 | 6049 img/s
+ep 047 [ 150/494] loss 1.2603 lr 0.000405 | 6339 img/s
+ep 047 [ 200/494] loss 1.5463 lr 0.000375 | 6490 img/s
+ep 047 [ 250/494] loss 1.3279 lr 0.000347 | 6582 img/s
+ep 047 [ 300/494] loss 1.4720 lr 0.000319 | 6643 img/s
+ep 047 [ 350/494] loss 1.3968 lr 0.000293 | 6700 img/s
+ep 047 [ 400/494] loss 1.3535 lr 0.000267 | 6729 img/s
+ep 047 [ 450/494] loss 1.2449 lr 0.000243 | 6762 img/s
+ep 047 done in 0.3 min | train loss 1.3826
+ep 048 [   0/494] loss 1.3461 lr 0.000223 | 497 img/s
+ep 048 [  50/494] loss 1.3238 lr 0.000201 | 5534 img/s
+ep 048 [ 100/494] loss 1.6383 lr 0.00018 | 6170 img/s
+ep 048 [ 150/494] loss 1.4883 lr 0.000161 | 6392 img/s
+ep 048 [ 200/494] loss 1.2758 lr 0.000142 | 6539 img/s
+ep 048 [ 250/494] loss 1.2672 lr 0.000125 | 6626 img/s
+ep 048 [ 300/494] loss 1.4317 lr 0.000108 | 6687 img/s
+ep 048 [ 350/494] loss 1.2164 lr 9.31e-05 | 6737 img/s
+ep 048 [ 400/494] loss 1.4799 lr 7.91e-05 | 6782 img/s
+ep 048 [ 450/494] loss 1.4182 lr 6.62e-05 | 6798 img/s
+ep 048 done in 0.3 min | train loss 1.3827
+ep 049 [   0/494] loss 1.4118 lr 5.58e-05 | 534 img/s
+ep 049 [  50/494] loss 1.4108 lr 4.51e-05 | 5521 img/s
+ep 049 [ 100/494] loss 1.5499 lr 3.55e-05 | 6158 img/s
+ep 049 [ 150/494] loss 1.1488 lr 2.71e-05 | 6421 img/s
+ep 049 [ 200/494] loss 1.4649 lr 1.98e-05 | 6553 img/s
+ep 049 [ 250/494] loss 1.3280 lr 1.36e-05 | 6643 img/s
+ep 049 [ 300/494] loss 1.4511 lr 8.61e-06 | 6709 img/s
+ep 049 [ 350/494] loss 1.2831 lr 4.75e-06 | 6737 img/s
+ep 049 [ 400/494] loss 1.4174 lr 2.02e-06 | 6755 img/s
+ep 049 [ 450/494] loss 1.2546 lr 4.43e-07 | 6774 img/s
+ep 049 done in 0.3 min | train loss 1.3805
+[eval] ep 049 | IN-100 val (5000 imgs) top1 84.50 top5 96.58 | best top1 84.62 (ep 44)
+[result] {"mode": "finetune", "arch": "resnet50", "ckpt": "logs/ijepa_r50/ep039.pth", "backbone": "logs/ijepa_r50/ep039.pth[target_encoder] (epoch 39)", "epochs": 50, "total_bs": 256, "peak_lr": 0.05, "train_frac": 1.0, "final_top1": 84.5, "final_top5": 96.58, "best_top1": 84.62, "best_top5": 96.54, "best_epoch": 44, "history": [{"epoch": 4, "top1": 68.04, "top5": 90.64}, {"epoch": 9, "top1": 74.86, "top5": 93.1}, {"epoch": 14, "top1": 78.46, "top5": 94.96}, {"epoch": 19, "top1": 80.62, "top5": 94.9}, {"epoch": 24, "top1": 81.9, "top5": 95.52}, {"epoch": 29, "top1": 83.04, "top5": 96.16}, {"epoch": 34, "top1": 83.84, "top5": 96.14}, {"epoch": 39, "top1": 84.38, "top5": 96.34}, {"epoch": 44, "top1": 84.62, "top5": 96.54}, {"epoch": 49, "top1": 84.5, "top5": 96.58}], "n_train": 126689, "n_val": 5000}
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once

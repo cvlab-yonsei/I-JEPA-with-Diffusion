@@ -1,0 +1,9 @@
+{
+ "ckpt": "logs/ijepa_r50/ep009.pth",
+ "backbone": "logs/ijepa_r50/ep009.pth[target_encoder] (epoch 9)",
+ "n_train": 126689,
+ "n_val": 5000,
+ "T": 0.07,
+ "knn20_top1": 29.04,
+ "knn20_top5": 53.34
+}
