@@ -1,0 +1,57 @@
+{
+ "variant": "w4",
+ "data": "/dataset/imagenet/train",
+ "out": "logs/jepa_v2_w4",
+ "arch": "vit_small_patch16_224",
+ "epochs": 40,
+ "bs": 512,
+ "lr": 0.001,
+ "min_lr": 1e-06,
+ "warmup": 6.0,
+ "wd": [
+  0.04,
+  0.4
+ ],
+ "ema": [
+  0.996,
+  1.0
+ ],
+ "pred_dim": 384,
+ "pred_depth": 6,
+ "pred_heads": 6,
+ "size": 224,
+ "crop_scale": [
+  0.3,
+  1.0
+ ],
+ "num_targets": 4,
+ "target_scale": [
+  0.15,
+  0.2
+ ],
+ "context_scale": [
+  0.85,
+  1.0
+ ],
+ "min_keep": 10,
+ "mask": "perbatch",
+ "pred": "independent",
+ "target": "last",
+ "target_layers": 4,
+ "reg": "none",
+ "reg_weight": 0.05,
+ "registers": 0,
+ "layerscale": 0.0,
+ "projector": 0,
+ "two_view": false,
+ "predictor": "self",
+ "pad_context": true,
+ "workers": 14,
+ "resume": "auto",
+ "save_every": 20,
+ "print_freq": 100,
+ "seed": 0,
+ "cache_dir": "logs/cache",
+ "max_steps": 0,
+ "limit_samples": 0
+}

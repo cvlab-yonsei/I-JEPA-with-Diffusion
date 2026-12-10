@@ -1,0 +1,73 @@
+W0930 08:40:18.213000 281000 site-packages/torch/distributed/run.py:774] 
+W0930 08:40:18.213000 281000 site-packages/torch/distributed/run.py:774] *****************************************
+W0930 08:40:18.213000 281000 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0930 08:40:18.213000 281000 site-packages/torch/distributed/run.py:774] *****************************************
+[variant] x3: mask=perbatch pred=independent target=last reg=sigreg@0.01 registers=0 layerscale=0.0 projector=0 two_view=False(gpu) predictor=self num_targets=4 context_scale=(0.85, 1.0) pad_context=True
+[model] vit_small_patch16_224 encoder 21.6M (dim 384, grid 14x14) | predictor 10.9M
+[data] 1281167 images, 1000 classes | steps/epoch 625 | total bs 2048 | peak lr 1.00e-03 | warmup 6.0 ep | wd 0.04->0.4
+/home/data_sb/starlab-selfsupervised/ijepa/train_jepa_v2.py:292: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  meters["loss"] += loss.item(); meters["reg"] += float(reg); meters["n"] += 1
+/home/data_sb/starlab-selfsupervised/ijepa/train_jepa_v2.py:292: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  meters["loss"] += loss.item(); meters["reg"] += float(reg); meters["n"] += 1
+/home/data_sb/starlab-selfsupervised/ijepa/train_jepa_v2.py:292: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  meters["loss"] += loss.item(); meters["reg"] += float(reg); meters["n"] += 1
+/home/data_sb/starlab-selfsupervised/ijepa/train_jepa_v2.py:292: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:835.)
+  meters["loss"] += loss.item(); meters["reg"] += float(reg); meters["n"] += 1
+ep 000 [    0/625] loss 0.4821 (avg 0.4821) reg 1.0753 lr 2.67e-07 wd 0.040 ema 0.99600 | z_std 0.0403 h_std 0.771 | ctx 101 tgt 140 tok | 149 img/s | mem 33.1G
+ep 000 [  100/625] loss 0.2788 (avg 0.3640) reg 0.7327 lr 2.69e-05 wd 0.040 ema 0.99600 | z_std 0.0438 h_std 0.792 | ctx 91 tgt 137 tok | 3576 img/s | mem 36.2G
+ep 000 [  200/625] loss 0.2043 (avg 0.3011) reg 0.5609 lr 5.36e-05 wd 0.040 ema 0.99600 | z_std 0.0460 h_std 0.828 | ctx 91 tgt 137 tok | 4142 img/s | mem 36.2G
+ep 000 [  300/625] loss 0.1780 (avg 0.2631) reg 0.4692 lr 8.03e-05 wd 0.040 ema 0.99600 | z_std 0.0464 h_std 0.854 | ctx 91 tgt 137 tok | 4381 img/s | mem 36.2G
+ep 000 [  400/625] loss 0.1486 (avg 0.2375) reg 0.4149 lr 1.07e-04 wd 0.040 ema 0.99600 | z_std 0.0472 h_std 0.861 | ctx 91 tgt 137 tok | 4516 img/s | mem 36.2G
+ep 000 [  500/625] loss 0.1392 (avg 0.2184) reg 0.3735 lr 1.34e-04 wd 0.040 ema 0.99600 | z_std 0.0472 h_std 0.866 | ctx 91 tgt 138 tok | 4598 img/s | mem 36.2G
+ep 000 [  600/625] loss 0.1299 (avg 0.2043) reg 0.3397 lr 1.60e-04 wd 0.041 ema 0.99601 | z_std 0.0480 h_std 0.868 | ctx 90 tgt 138 tok | 4652 img/s | mem 36.2G
+ep 000 [  624/625] loss 0.1288 (avg 0.2015) reg 0.3327 lr 1.67e-04 wd 0.041 ema 0.99601 | z_std 0.0481 h_std 0.870 | ctx 90 tgt 138 tok | 4661 img/s | mem 36.2G
+ep 000 done in 4.6 min | avg loss 0.2015
+ep 001 [    0/625] loss 0.1303 (avg 0.1303) reg 0.1571 lr 1.67e-04 wd 0.041 ema 0.99601 | z_std 0.0477 h_std 0.864 | ctx 100 tgt 144 tok | 386 img/s | mem 36.2G
+ep 001 [  100/625] loss 0.1379 (avg 0.1341) reg 0.1453 lr 1.94e-04 wd 0.041 ema 0.99601 | z_std 0.0484 h_std 0.871 | ctx 92 tgt 138 tok | 4470 img/s | mem 36.2G
+ep 001 [  200/625] loss 0.1420 (avg 0.1363) reg 0.1388 lr 2.20e-04 wd 0.041 ema 0.99601 | z_std 0.0483 h_std 0.874 | ctx 90 tgt 137 tok | 4709 img/s | mem 36.2G
+ep 001 [  300/625] loss 0.1520 (avg 0.1387) reg 0.1345 lr 2.47e-04 wd 0.041 ema 0.99601 | z_std 0.0478 h_std 0.880 | ctx 90 tgt 138 tok | 4801 img/s | mem 36.2G
+ep 001 [  400/625] loss 0.1543 (avg 0.1409) reg 0.1306 lr 2.74e-04 wd 0.041 ema 0.99602 | z_std 0.0485 h_std 0.890 | ctx 90 tgt 137 tok | 4839 img/s | mem 36.2G
+ep 001 [  500/625] loss 0.1658 (avg 0.1434) reg 0.1270 lr 3.00e-04 wd 0.042 ema 0.99602 | z_std 0.0487 h_std 0.897 | ctx 90 tgt 137 tok | 4860 img/s | mem 36.2G
+ep 001 [  600/625] loss 0.1636 (avg 0.1458) reg 0.1237 lr 3.27e-04 wd 0.042 ema 0.99602 | z_std 0.0491 h_std 0.907 | ctx 90 tgt 137 tok | 4877 img/s | mem 36.4G
+ep 001 [  624/625] loss 0.1587 (avg 0.1465) reg 0.1231 lr 3.33e-04 wd 0.042 ema 0.99602 | z_std 0.0490 h_std 0.911 | ctx 90 tgt 137 tok | 4881 img/s | mem 36.4G
+ep 001 done in 4.4 min | avg loss 0.1465
+ep 002 [    0/625] loss 0.1558 (avg 0.1558) reg 0.1109 lr 3.34e-04 wd 0.042 ema 0.99602 | z_std 0.0492 h_std 0.914 | ctx 109 tgt 120 tok | 323 img/s | mem 36.4G
+ep 002 [  100/625] loss 0.1735 (avg 0.1632) reg 0.1027 lr 3.60e-04 wd 0.043 ema 0.99603 | z_std 0.0491 h_std 0.920 | ctx 92 tgt 135 tok | 4342 img/s | mem 36.4G
+ep 002 [  200/625] loss 0.1709 (avg 0.1653) reg 0.1013 lr 3.87e-04 wd 0.043 ema 0.99603 | z_std 0.0493 h_std 0.925 | ctx 92 tgt 135 tok | 4624 img/s | mem 36.4G
+ep 002 [  300/625] loss 0.1764 (avg 0.1675) reg 0.0992 lr 4.14e-04 wd 0.043 ema 0.99604 | z_std 0.0493 h_std 0.930 | ctx 91 tgt 135 tok | 4748 img/s | mem 36.4G
+ep 002 [  400/625] loss 0.1806 (avg 0.1698) reg 0.0978 lr 4.40e-04 wd 0.044 ema 0.99604 | z_std 0.0494 h_std 0.935 | ctx 90 tgt 136 tok | 4803 img/s | mem 36.4G
+W0930 08:52:41.697000 281000 site-packages/torch/distributed/elastic/agent/server/api.py:723] Received 15 death signal, shutting down workers
+W0930 08:52:41.701000 281000 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 281086 closing signal SIGTERM
+W0930 08:52:41.701000 281000 site-packages/torch/distributed/elastic/multiprocessing/api.py:900] Sending process 281087 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/opt/conda/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 357, in wrapper
+    return f(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 143, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/launcher/api.py", line 268, in launch_agent
+    result = agent.run()
+             ^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/elastic/metrics/api.py", line 138, in wrapper
+    result = f(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 715, in run
+    result = self._invoke_run(role)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/elastic/agent/server/api.py", line 879, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/opt/conda/lib/python3.11/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 84, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 281000 got signal: 15

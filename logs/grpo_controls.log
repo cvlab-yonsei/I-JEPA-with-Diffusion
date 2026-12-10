@@ -1,0 +1,108 @@
+[2026-11-15 09:10:34] waiting for the current g4 epoch to finish (done so far: 0)
+[2026-11-15 09:13:04] stopping the running sweep
+[2026-11-15 09:13:21] pretrain g4 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_g4
+[2026-11-15 11:32:07] pretrain g4 done: ep 039 done in 3.5 min | avg loss 0.2527
+[2026-11-15 11:32:07] eval g4/finetune
+[2026-11-15 11:46:06] g4/finetune: top1 86.58 top5 96.48
+[2026-11-15 11:46:06] eval g4/lowdata
+[2026-11-15 11:50:03] g4/lowdata: top1 68.70 top5 88.50
+[2026-11-15 11:50:03] === variant sweep finished ===
+# JEPA method variants (vit_small_patch16_224, 40-epoch pretraining on ImageNet-1k)
+
+Both columns are full fine-tuning on ImageNet-100, top-1 (%) on the 5,000-image val set. `Δ` is the change from the baseline variant at the same pretraining budget.
+
+| variant | change | IN-100 full | Δ | IN-100 10% | Δ |
+|---|---|---|---|---|---|
+| baseline | I-JEPA (baseline): per-image mask sizes, 4 target blocks predicted jointly | 86.1 | – | 66.5 | – |
+| v1 | + official-style masking (per-batch block sizes) + each target block predicted independently | 86.9 | +0.8 | 69.5 | +3.0 |
+| v2 | v1 + isotropic-Gaussian regularization on the context embedding (LeJEPA-style) | 74.2 | -11.9 | 45.4 | -21.1 |
+| v3 | v1 + 4 register tokens + LayerScale | 81.6 | -4.5 | 57.2 | -9.3 |
+| v4 | v1 + data2vec-style targets (mean of the last 4 LayerNormed blocks) | 84.9 | -1.2 | 65.4 | -1.1 |
+| w1 | v1 + MLP projector: the loss is taken in a projected space, not on the representation itself | 79.8 | -6.2 | 53.8 | -12.7 |
+| w2 | v1 + photometrically augmented context view (same crop), so the encoder must be appearance-invariant | 87.0 | +0.9 | 71.0 | +4.5 |
+| w3 | v1 + cross-attention predictor: mask tokens query a read-only context | 86.3 | +0.2 | 68.6 | +2.1 |
+| w4 | v1 + context levelled to the batch mean instead of truncated to the minimum (~60% more context) | 86.6 | +0.5 | 70.4 | +3.9 |
+| w5 | v1 + isotropic-Gaussian regularization at 1/10 the weight that failed in v2 | 87.1 | +1.0 | 71.0 | +4.5 |
+| w2g | w2 with the photometric augmentation moved to the GPU (control for the combinations) | 86.6 | +0.5 | 68.6 | +2.1 |
+| x1 | v1 + photometric context view + gentle isotropy regularization (w2 + w5) | 86.3 | +0.2 | 67.4 | +0.9 |
+| x2 | x1 + context levelled to the batch mean (w2 + w4 + w5) | 86.6 | +0.5 | 68.4 | +1.9 |
+| g1 | w5 + GRPO-style weighting, group = image tokens, linear, alpha 0.5 | 86.6 | +0.5 | 69.5 | +3.0 |
+| g2 | w5 + GRPO-style weighting, group = image tokens, linear, alpha 1.0 | 87.0 | +0.9 | 69.3 | +2.8 |
+| g3 | w5 + GRPO-style weighting, group = the image's 4 target blocks, linear, alpha 1.0 | 86.9 | +0.8 | 69.3 | +2.8 |
+| g4 | w5 + GRPO-style weighting, group = image tokens, exponential, alpha 1.0 | 86.6 | +0.5 | 68.7 | +2.2 |
+[2026-11-15 11:54:00] results/jepa_v2_w5/lowdata_s1: top1 70.68
+[2026-11-15 11:57:57] results/jepa_v2_g1/lowdata_s1: top1 70.28
+[2026-11-15 12:01:54] results/jepa_v2_g2/lowdata_s1: top1 69.24
+[2026-11-15 12:05:54] results/jepa_v2_g3/lowdata_s1: top1 69.30
+[2026-11-15 12:09:50] results/jepa_v2_g4/lowdata_s1: top1 69.64
+[2026-11-15 12:13:48] results/jepa_v2_w5/lowdata_s2: top1 70.68
+[2026-11-15 12:17:47] results/jepa_v2_g1/lowdata_s2: top1 69.70
+[2026-11-15 12:21:46] results/jepa_v2_g2/lowdata_s2: top1 69.04
+[2026-11-15 12:25:42] results/jepa_v2_g3/lowdata_s2: top1 69.62
+[2026-11-15 12:29:40] results/jepa_v2_g4/lowdata_s2: top1 68.74
+[2026-11-15 12:29:40] pretrain w5 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_s1_w5
+[2026-11-15 14:51:29] pretrain w5 done: ep 039 done in 3.5 min | avg loss 0.2096
+[2026-11-15 14:51:29] eval w5/finetune
+[2026-11-15 15:05:38] w5/finetune: top1 86.44 top5 96.44
+[2026-11-15 15:05:38] eval w5/lowdata
+[2026-11-15 15:09:37] w5/lowdata: top1 68.60 top5 88.52
+[2026-11-15 15:09:37] === variant sweep finished ===
+# JEPA method variants (vit_small_patch16_224, 40-epoch pretraining on ImageNet-1k)
+
+Both columns are full fine-tuning on ImageNet-100, top-1 (%) on the 5,000-image val set. `Δ` is the change from the baseline variant at the same pretraining budget.
+
+| variant | change | IN-100 full | Δ | IN-100 10% | Δ |
+|---|---|---|---|---|---|
+| baseline | I-JEPA (baseline): per-image mask sizes, 4 target blocks predicted jointly | 86.1 | – | 66.5 | – |
+| v1 | + official-style masking (per-batch block sizes) + each target block predicted independently | 86.9 | +0.8 | 69.5 | +3.0 |
+| v2 | v1 + isotropic-Gaussian regularization on the context embedding (LeJEPA-style) | 74.2 | -11.9 | 45.4 | -21.1 |
+| v3 | v1 + 4 register tokens + LayerScale | 81.6 | -4.5 | 57.2 | -9.3 |
+| v4 | v1 + data2vec-style targets (mean of the last 4 LayerNormed blocks) | 84.9 | -1.2 | 65.4 | -1.1 |
+| w1 | v1 + MLP projector: the loss is taken in a projected space, not on the representation itself | 79.8 | -6.2 | 53.8 | -12.7 |
+| w2 | v1 + photometrically augmented context view (same crop), so the encoder must be appearance-invariant | 87.0 | +0.9 | 71.0 | +4.5 |
+| w3 | v1 + cross-attention predictor: mask tokens query a read-only context | 86.3 | +0.2 | 68.6 | +2.1 |
+| w4 | v1 + context levelled to the batch mean instead of truncated to the minimum (~60% more context) | 86.6 | +0.5 | 70.4 | +3.9 |
+| w5 | v1 + isotropic-Gaussian regularization at 1/10 the weight that failed in v2 | 87.1 | +1.0 | 71.0 | +4.5 |
+| w2g | w2 with the photometric augmentation moved to the GPU (control for the combinations) | 86.6 | +0.5 | 68.6 | +2.1 |
+| x1 | v1 + photometric context view + gentle isotropy regularization (w2 + w5) | 86.3 | +0.2 | 67.4 | +0.9 |
+| x2 | x1 + context levelled to the batch mean (w2 + w4 + w5) | 86.6 | +0.5 | 68.4 | +1.9 |
+| g1 | w5 + GRPO-style weighting, group = image tokens, linear, alpha 0.5 | 86.6 | +0.5 | 69.5 | +3.0 |
+| g2 | w5 + GRPO-style weighting, group = image tokens, linear, alpha 1.0 | 87.0 | +0.9 | 69.3 | +2.8 |
+| g3 | w5 + GRPO-style weighting, group = the image's 4 target blocks, linear, alpha 1.0 | 86.9 | +0.8 | 69.3 | +2.8 |
+| g4 | w5 + GRPO-style weighting, group = image tokens, exponential, alpha 1.0 | 86.6 | +0.5 | 68.7 | +2.2 |
+| s1_w5 |  | 86.4 | +0.4 | 68.6 | +2.1 |
+[2026-11-15 15:13:34] results/jepa_v2_s1_w5/lowdata_s1: top1 68.46
+[2026-11-15 15:17:30] results/jepa_v2_s1_w5/lowdata_s2: top1 68.44
+[2026-11-15 15:17:30] === GRPO controls finished ===
+# GRPO-style loss weighting: seed-controlled comparison (ViT-S/16, 40-epoch pretraining)
+
+ImageNet-100 val top-1 (%). Full data: one fine-tune. 10% data: fine-tune seeds 0, 1, 2 on the same backbone (same 10% subset), mean ± sample std.
+
+| variant | what | full data | 10% data | 10% runs |
+|---|---|---|---|---|
+| w5 | reference: v1 + gentle isotropy regularization | 87.1 | 70.8 ± 0.2 | 3: 71.0 / 70.7 / 70.7 |
+| w5 (pretrain seed 1) | same recipe, different pretraining seed | 86.4 | 68.5 ± 0.1 | 3: 68.6 / 68.5 / 68.4 |
+| g1 | token group, linear, alpha 0.5 | 86.6 | 69.8 ± 0.4 | 3: 69.5 / 70.3 / 69.7 |
+| g2 | token group, linear, alpha 1.0 | 87.0 | 69.2 ± 0.1 | 3: 69.3 / 69.2 / 69.0 |
+| g3 | 4-block group, linear, alpha 1.0 | 86.9 | 69.4 ± 0.2 | 3: 69.3 / 69.3 / 69.6 |
+| g4 | token group, exponential, alpha 1.0 | 86.6 | 69.0 ± 0.5 | 3: 68.7 / 69.6 / 68.7 |
+[2026-11-15 15:17:30] pretrain n1 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_n1
+[2026-11-15 17:07:36] pretrain n1 done: ep 039 done in 3.5 min | avg loss 0.2120
+[2026-11-15 17:07:36] eval n1/finetune
+[2026-11-15 17:21:48] n1/finetune: top1 86.10 top5 96.66
+[2026-11-15 17:21:48] eval n1/lowdata
+[2026-11-15 17:25:40] n1/lowdata: top1 67.04 top5 87.44
+[2026-11-15 17:25:40] pretrain n2 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_n2
+[2026-11-15 22:29:08] pretrain n2 done: ep 039 done in 7.6 min | avg loss 0.2089
+[2026-11-15 22:29:08] eval n2/finetune
+[2026-11-15 22:43:13] n2/finetune: top1 86.00 top5 96.82
+[2026-11-15 22:43:13] eval n2/lowdata
+[2026-11-15 22:47:08] n2/lowdata: top1 69.32 top5 88.28
+[2026-11-15 22:47:09] pretrain n3 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_n3
+[2026-11-16 01:08:44] pretrain n3 done: ep 039 done in 3.5 min | avg loss 0.2142
+[2026-11-16 01:08:44] eval n3/finetune
+[2026-11-16 01:22:41] n3/finetune: top1 87.16 top5 96.80
+[2026-11-16 01:22:41] eval n3/lowdata
+[2026-11-16 01:26:37] n3/lowdata: top1 69.52 top5 88.60
+[2026-11-16 01:26:38] pretrain n4 (40 ep, vit_small_patch16_224) -> logs/jepa_v2_n4
+[2026-11-16 01:53:24] stopped by user request (n4 at 6 ep; n5, x3 cancelled)
