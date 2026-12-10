@@ -166,6 +166,28 @@ ImageNet-256으로 학습된 클래스 조건 생성기 LightningDiT-XL/1(800 ep
   - 1025 ep 결과(2026-12-02, IN-1k 100 ep와 step 수 동일): FT **87.20** / 10% **72.08** → IN-1k 100 ep(89.18 / 75.82)보다 −2.0 / −3.7. 사전학습 loss는 더 낮음(0.127 vs 0.158), collapse 지표(z_std 0.0475)는 동일 → 같은 연산량이면 IN-1k의 다양한 클래스·이미지가 IN-100 평가에도 이득.
   - 결과(2026-11-23): `d4` 100 ep FT **90.38** / 10% **79.72** (v1 100 ep 90.1 / 78.1, I-JEPA 89.2 / 75.8). `results/final_comparison.md`에 표 추가. `final_variant.sh`는 `AGG=0`이면 `results/final_comparison.md`를 다시 쓰지 않음(수기 설명이 지워지지 않게).
 
+## 재생성 영역·개수·대조 학습 (변형 `d10`–`d20`, 40 ep ViT-S 스크리닝)
+모든 수치는 IN-100 full FT top-1 / 10% FT top-1, seed 1개.
+
+- **`d10`–`d15`: 일부 영역만 재생성** (`synth/sdedit_region.py`, `SDEditRegionPairDataset`, `--region`). 이미지마다 고정된 계획(`region_plan`: 16 px 정렬 224 crop + 6×6 토큰 target block 4개)을 쓰고,
+  `LDiTSampler.branch_region`으로 잠재 토큰 일부만 다시 노이즈를 섞어 적분(나머지 토큰은 실제 잠재의 flow 경로에 고정, replacement 방식 inpainting).
+  같은 계획·같은 방향에서 재생성 영역만 바꾼 3×3 표:
+
+  | 방향 \ 재생성 영역 | target만 | target 외 전부 | 전체 |
+  |---|---|---|---|
+  | context 실제 → target 재생성 | d10 85.94 / 69.18 | d14 86.32 / 71.48 | d10c 87.14 / 71.64 |
+  | context 재생성 → target 실제 | d15 86.38 / 67.62 | d11 86.80 / 69.34 | d11c 86.84 / 69.80 |
+  | 쌍마다 무작위 | d13 86.08 / 69.02 | d12 87.42 / 70.84 | d12c 87.16 / 71.36 |
+
+  같은 행 안에서 부분 재생성은 전체 재생성보다 나은 경우가 없고, target만 재생성하면 모든 방향에서 가장 낮음.
+- **`d16`: 이미지당 재생성 개수 K** (`--sdedit-copies`, 노이즈 seed 0..K−1, 쌍마다 하나를 무작위 선택, 나머지는 d4와 동일; `scripts/regen_count_chain.sh`).
+  K=1(d4) 87.42 / 72.58, K=2 87.66 / 72.96, K=4 87.30 / 72.82 → 일관된 경향 없음.
+- **`d19`, `d19c`, `d20`: 다중 버전 배치 + 대조 학습** (`--mv`, `--mv-nce`). 한 배치에 실제 이미지와 재생성 4개(t*=0.35, seed 0–3)를 함께 넣어 N·(1+4)장.
+  - `d19c`(대조 없음): **88.88 / 76.28** — 40 ep 스크리닝 최고.
+  - `d19`(d19c + 같은 원본의 버전끼리 positive인 전역 InfoNCE, 가중치 0.05, gradient caching): 43.14 / 18.16으로 붕괴. 버전들이 crop·flip·색·배치를 공유해서 1 epoch에 정답률 1.0, JEPA loss가 0으로 떨어지는 지름길 학습.
+  - `d20`(d19 + 대조 입력에만 버전별 독립 random resized crop·flip·color jitter, 토큰 절반, MLP head 256): 89.04 / 76.36 → 붕괴는 막았지만 d19c 대비 이득 없음(+0.16 / +0.08).
+- **d4 fine-tune 가중치 재생성** (2026-12-09): `logs/jepa_v2_d4/backbone_last.pth`를 같은 프로토콜에 `--save-best`로 다시 fine-tune → top-1 87.42 재현, `results/jepa_v2_d4/finetune_savebest/best.pth`(저장소에는 미포함).
+
 ## 저장 공간 정책 (2026-10-13 정리)
 - 완료된 사전학습 실행은 `backbone_last.pth`(EMA target encoder)만 남김. 재평가는 `--ckpt logs/<run>/backbone_last.pth`로 가능(`eval/common.py`가 일반 state dict도 읽음).
 - `last.pth`(optimizer 포함, 재개용)는 미완료 실행(`jepa_v2_n1`, `jepa_v2_x3`)에만 남아 있음. 스윕 스크립트는 평가까지 끝난 실행의 `last.pth`를 자동 삭제.
