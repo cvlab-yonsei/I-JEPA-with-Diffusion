@@ -1,0 +1,224 @@
+W0928 07:27:10.578000 609152 site-packages/torch/distributed/run.py:774] 
+W0928 07:27:10.578000 609152 site-packages/torch/distributed/run.py:774] *****************************************
+W0928 07:27:10.578000 609152 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W0928 07:27:10.578000 609152 site-packages/torch/distributed/run.py:774] *****************************************
+[finetune] arch vit_small_patch16_224 | backbone: logs/jepa_v2_v2/last.pth[target_encoder] (epoch 39) | train 12669 val 5000 | epochs 100 | total bs 512 | adamw peak lr 0.001 wd 0.05 ls 0.1 layer_decay 0.75 drop_path 0.1 | trainable params 21.70M
+ep 000 [   0/24] loss 4.6005 lr 8.33e-06 | 176 img/s
+ep 000 done in 0.1 min | train loss 4.5921
+ep 001 [   0/24] loss 4.5453 lr 0.000208 | 551 img/s
+ep 001 done in 0.0 min | train loss 4.4078
+ep 002 [   0/24] loss 4.1630 lr 0.000408 | 506 img/s
+ep 002 done in 0.0 min | train loss 3.8172
+ep 003 [   0/24] loss 3.4573 lr 0.000608 | 613 img/s
+ep 003 done in 0.0 min | train loss 3.2860
+ep 004 [   0/24] loss 2.9895 lr 0.000808 | 550 img/s
+ep 004 done in 0.0 min | train loss 2.9564
+ep 005 [   0/24] loss 3.0855 lr 0.001 | 580 img/s
+ep 005 done in 0.0 min | train loss 2.7872
+ep 006 [   0/24] loss 2.4991 lr 0.001 | 591 img/s
+ep 006 done in 0.0 min | train loss 2.5818
+ep 007 [   0/24] loss 2.5307 lr 0.000999 | 584 img/s
+ep 007 done in 0.0 min | train loss 2.4538
+ep 008 [   0/24] loss 2.1905 lr 0.000998 | 551 img/s
+ep 008 done in 0.0 min | train loss 2.2992
+ep 009 [   0/24] loss 2.0303 lr 0.000996 | 496 img/s
+ep 009 done in 0.0 min | train loss 2.1987
+[eval] ep 009 | IN-100 val (5000 imgs) top1 43.06 top5 72.08 | best top1 43.06 (ep 9)
+ep 010 [   0/24] loss 2.0021 lr 0.000993 | 594 img/s
+ep 010 done in 0.0 min | train loss 2.1135
+ep 011 [   0/24] loss 1.7869 lr 0.00099 | 500 img/s
+ep 011 done in 0.0 min | train loss 1.9837
+ep 012 [   0/24] loss 2.0031 lr 0.000987 | 595 img/s
+ep 012 done in 0.0 min | train loss 1.9102
+ep 013 [   0/24] loss 1.8212 lr 0.000983 | 518 img/s
+ep 013 done in 0.0 min | train loss 1.8241
+ep 014 [   0/24] loss 1.7072 lr 0.000978 | 511 img/s
+ep 014 done in 0.0 min | train loss 1.7527
+ep 015 [   0/24] loss 1.7048 lr 0.000973 | 617 img/s
+ep 015 done in 0.0 min | train loss 1.6923
+ep 016 [   0/24] loss 1.6072 lr 0.000967 | 569 img/s
+ep 016 done in 0.0 min | train loss 1.6062
+ep 017 [   0/24] loss 1.5592 lr 0.000961 | 480 img/s
+ep 017 done in 0.0 min | train loss 1.5924
+ep 018 [   0/24] loss 1.5087 lr 0.000955 | 545 img/s
+ep 018 done in 0.0 min | train loss 1.5342
+ep 019 [   0/24] loss 1.4174 lr 0.000947 | 488 img/s
+ep 019 done in 0.0 min | train loss 1.4776
+[eval] ep 019 | IN-100 val (5000 imgs) top1 45.28 top5 72.20 | best top1 45.28 (ep 19)
+ep 020 [   0/24] loss 1.3344 lr 0.00094 | 453 img/s
+ep 020 done in 0.0 min | train loss 1.4581
+ep 021 [   0/24] loss 1.2826 lr 0.000932 | 522 img/s
+ep 021 done in 0.0 min | train loss 1.4134
+ep 022 [   0/24] loss 1.3605 lr 0.000923 | 612 img/s
+ep 022 done in 0.0 min | train loss 1.3930
+ep 023 [   0/24] loss 1.3242 lr 0.000914 | 603 img/s
+ep 023 done in 0.0 min | train loss 1.3536
+ep 024 [   0/24] loss 1.3099 lr 0.000905 | 516 img/s
+ep 024 done in 0.0 min | train loss 1.3159
+ep 025 [   0/24] loss 1.3350 lr 0.000895 | 533 img/s
+ep 025 done in 0.0 min | train loss 1.3033
+ep 026 [   0/24] loss 1.2433 lr 0.000884 | 512 img/s
+ep 026 done in 0.0 min | train loss 1.2906
+ep 027 [   0/24] loss 1.2994 lr 0.000873 | 670 img/s
+ep 027 done in 0.0 min | train loss 1.2866
+ep 028 [   0/24] loss 1.2219 lr 0.000862 | 594 img/s
+ep 028 done in 0.0 min | train loss 1.2291
+ep 029 [   0/24] loss 1.2831 lr 0.000851 | 462 img/s
+ep 029 done in 0.0 min | train loss 1.2550
+[eval] ep 029 | IN-100 val (5000 imgs) top1 44.30 top5 70.70 | best top1 45.28 (ep 19)
+ep 030 [   0/24] loss 1.3288 lr 0.000839 | 601 img/s
+ep 030 done in 0.0 min | train loss 1.2385
+ep 031 [   0/24] loss 1.1612 lr 0.000826 | 508 img/s
+ep 031 done in 0.0 min | train loss 1.2170
+ep 032 [   0/24] loss 1.3138 lr 0.000814 | 491 img/s
+ep 032 done in 0.0 min | train loss 1.2348
+ep 033 [   0/24] loss 1.2169 lr 0.000801 | 474 img/s
+ep 033 done in 0.0 min | train loss 1.1742
+ep 034 [   0/24] loss 1.1869 lr 0.000787 | 504 img/s
+ep 034 done in 0.0 min | train loss 1.1650
+ep 035 [   0/24] loss 1.0716 lr 0.000773 | 537 img/s
+ep 035 done in 0.0 min | train loss 1.1587
+ep 036 [   0/24] loss 1.1210 lr 0.000759 | 495 img/s
+ep 036 done in 0.0 min | train loss 1.1545
+ep 037 [   0/24] loss 1.0963 lr 0.000745 | 510 img/s
+ep 037 done in 0.0 min | train loss 1.1302
+ep 038 [   0/24] loss 1.1290 lr 0.000731 | 692 img/s
+ep 038 done in 0.0 min | train loss 1.1332
+ep 039 [   0/24] loss 1.1158 lr 0.000716 | 639 img/s
+ep 039 done in 0.0 min | train loss 1.1284
+[eval] ep 039 | IN-100 val (5000 imgs) top1 44.58 top5 69.68 | best top1 45.28 (ep 19)
+ep 040 [   0/24] loss 1.1224 lr 0.000701 | 537 img/s
+ep 040 done in 0.0 min | train loss 1.1136
+ep 041 [   0/24] loss 1.0761 lr 0.000686 | 462 img/s
+ep 041 done in 0.0 min | train loss 1.1061
+ep 042 [   0/24] loss 1.2096 lr 0.00067 | 506 img/s
+ep 042 done in 0.0 min | train loss 1.1141
+ep 043 [   0/24] loss 1.0705 lr 0.000655 | 509 img/s
+ep 043 done in 0.0 min | train loss 1.1057
+ep 044 [   0/24] loss 1.1047 lr 0.000639 | 549 img/s
+ep 044 done in 0.0 min | train loss 1.1094
+ep 045 [   0/24] loss 1.1143 lr 0.000623 | 554 img/s
+ep 045 done in 0.0 min | train loss 1.0976
+ep 046 [   0/24] loss 1.0137 lr 0.000607 | 478 img/s
+ep 046 done in 0.0 min | train loss 1.0759
+ep 047 [   0/24] loss 1.0292 lr 0.00059 | 489 img/s
+ep 047 done in 0.0 min | train loss 1.0697
+ep 048 [   0/24] loss 1.0251 lr 0.000574 | 467 img/s
+ep 048 done in 0.0 min | train loss 1.0918
+ep 049 [   0/24] loss 1.0235 lr 0.000558 | 595 img/s
+ep 049 done in 0.0 min | train loss 1.0657
+[eval] ep 049 | IN-100 val (5000 imgs) top1 44.46 top5 69.18 | best top1 45.28 (ep 19)
+ep 050 [   0/24] loss 1.0637 lr 0.000541 | 479 img/s
+ep 050 done in 0.0 min | train loss 1.0662
+ep 051 [   0/24] loss 0.9955 lr 0.000525 | 500 img/s
+ep 051 done in 0.0 min | train loss 1.0387
+ep 052 [   0/24] loss 1.0342 lr 0.000508 | 541 img/s
+ep 052 done in 0.0 min | train loss 1.0515
+ep 053 [   0/24] loss 1.1208 lr 0.000492 | 555 img/s
+ep 053 done in 0.0 min | train loss 1.0412
+ep 054 [   0/24] loss 1.1143 lr 0.000475 | 498 img/s
+ep 054 done in 0.0 min | train loss 1.0529
+ep 055 [   0/24] loss 0.9814 lr 0.000459 | 498 img/s
+ep 055 done in 0.0 min | train loss 1.0424
+ep 056 [   0/24] loss 1.0655 lr 0.000442 | 566 img/s
+ep 056 done in 0.0 min | train loss 1.0470
+ep 057 [   0/24] loss 1.0645 lr 0.000426 | 514 img/s
+ep 057 done in 0.0 min | train loss 1.0298
+ep 058 [   0/24] loss 1.0748 lr 0.00041 | 622 img/s
+ep 058 done in 0.0 min | train loss 1.0546
+ep 059 [   0/24] loss 0.9841 lr 0.000393 | 472 img/s
+ep 059 done in 0.0 min | train loss 1.0430
+[eval] ep 059 | IN-100 val (5000 imgs) top1 45.34 top5 70.12 | best top1 45.34 (ep 59)
+ep 060 [   0/24] loss 0.9934 lr 0.000377 | 480 img/s
+ep 060 done in 0.0 min | train loss 1.0418
+ep 061 [   0/24] loss 1.0086 lr 0.000361 | 578 img/s
+ep 061 done in 0.0 min | train loss 1.0199
+ep 062 [   0/24] loss 0.9743 lr 0.000345 | 481 img/s
+ep 062 done in 0.0 min | train loss 1.0281
+ep 063 [   0/24] loss 1.0608 lr 0.00033 | 523 img/s
+ep 063 done in 0.0 min | train loss 1.0196
+ep 064 [   0/24] loss 1.0958 lr 0.000314 | 500 img/s
+ep 064 done in 0.0 min | train loss 1.0178
+ep 065 [   0/24] loss 0.9810 lr 0.000299 | 499 img/s
+ep 065 done in 0.0 min | train loss 1.0058
+ep 066 [   0/24] loss 0.9451 lr 0.000284 | 572 img/s
+ep 066 done in 0.0 min | train loss 1.0007
+ep 067 [   0/24] loss 0.9944 lr 0.000269 | 476 img/s
+ep 067 done in 0.0 min | train loss 0.9953
+ep 068 [   0/24] loss 0.9896 lr 0.000255 | 518 img/s
+ep 068 done in 0.0 min | train loss 0.9971
+ep 069 [   0/24] loss 1.0243 lr 0.000241 | 477 img/s
+ep 069 done in 0.0 min | train loss 0.9984
+[eval] ep 069 | IN-100 val (5000 imgs) top1 44.42 top5 69.34 | best top1 45.34 (ep 59)
+ep 070 [   0/24] loss 0.9907 lr 0.000227 | 503 img/s
+ep 070 done in 0.0 min | train loss 1.0030
+ep 071 [   0/24] loss 0.9705 lr 0.000213 | 562 img/s
+ep 071 done in 0.0 min | train loss 0.9823
+ep 072 [   0/24] loss 1.0185 lr 0.000199 | 510 img/s
+ep 072 done in 0.0 min | train loss 0.9993
+ep 073 [   0/24] loss 0.9410 lr 0.000186 | 550 img/s
+ep 073 done in 0.0 min | train loss 0.9786
+ep 074 [   0/24] loss 0.9106 lr 0.000174 | 503 img/s
+ep 074 done in 0.0 min | train loss 0.9755
+ep 075 [   0/24] loss 0.9196 lr 0.000161 | 520 img/s
+ep 075 done in 0.0 min | train loss 0.9704
+ep 076 [   0/24] loss 0.9666 lr 0.000149 | 625 img/s
+ep 076 done in 0.0 min | train loss 0.9785
+ep 077 [   0/24] loss 0.9374 lr 0.000138 | 540 img/s
+ep 077 done in 0.0 min | train loss 0.9743
+ep 078 [   0/24] loss 0.9548 lr 0.000127 | 608 img/s
+ep 078 done in 0.0 min | train loss 0.9743
+ep 079 [   0/24] loss 0.9732 lr 0.000116 | 493 img/s
+ep 079 done in 0.0 min | train loss 0.9801
+[eval] ep 079 | IN-100 val (5000 imgs) top1 45.22 top5 69.66 | best top1 45.34 (ep 59)
+ep 080 [   0/24] loss 1.0075 lr 0.000105 | 560 img/s
+ep 080 done in 0.0 min | train loss 0.9780
+ep 081 [   0/24] loss 1.0035 lr 9.55e-05 | 521 img/s
+ep 081 done in 0.0 min | train loss 0.9875
+ep 082 [   0/24] loss 1.0761 lr 8.6e-05 | 542 img/s
+ep 082 done in 0.0 min | train loss 0.9893
+ep 083 [   0/24] loss 0.9706 lr 7.7e-05 | 498 img/s
+ep 083 done in 0.0 min | train loss 0.9740
+ep 084 [   0/24] loss 0.9847 lr 6.84e-05 | 670 img/s
+ep 084 done in 0.0 min | train loss 0.9765
+ep 085 [   0/24] loss 0.9438 lr 6.03e-05 | 496 img/s
+ep 085 done in 0.0 min | train loss 0.9729
+ep 086 [   0/24] loss 0.9749 lr 5.26e-05 | 510 img/s
+ep 086 done in 0.0 min | train loss 0.9894
+ep 087 [   0/24] loss 0.9356 lr 4.55e-05 | 534 img/s
+ep 087 done in 0.0 min | train loss 0.9853
+ep 088 [   0/24] loss 0.9658 lr 3.89e-05 | 516 img/s
+ep 088 done in 0.0 min | train loss 0.9670
+ep 089 [   0/24] loss 0.9651 lr 3.27e-05 | 646 img/s
+ep 089 done in 0.0 min | train loss 0.9591
+[eval] ep 089 | IN-100 val (5000 imgs) top1 45.12 top5 69.48 | best top1 45.34 (ep 59)
+ep 090 [   0/24] loss 0.9954 lr 2.71e-05 | 520 img/s
+ep 090 done in 0.0 min | train loss 0.9700
+ep 091 [   0/24] loss 0.9699 lr 2.2e-05 | 504 img/s
+ep 091 done in 0.0 min | train loss 0.9739
+ep 092 [   0/24] loss 0.9674 lr 1.74e-05 | 526 img/s
+ep 092 done in 0.0 min | train loss 0.9742
+ep 093 [   0/24] loss 0.9506 lr 1.33e-05 | 554 img/s
+ep 093 done in 0.0 min | train loss 0.9736
+ep 094 [   0/24] loss 0.9389 lr 9.81e-06 | 494 img/s
+ep 094 done in 0.0 min | train loss 0.9576
+ep 095 [   0/24] loss 1.0094 lr 6.82e-06 | 531 img/s
+ep 095 done in 0.0 min | train loss 0.9873
+ep 096 [   0/24] loss 1.0070 lr 4.37e-06 | 508 img/s
+ep 096 done in 0.0 min | train loss 0.9696
+ep 097 [   0/24] loss 0.9769 lr 2.46e-06 | 476 img/s
+ep 097 done in 0.0 min | train loss 0.9741
+ep 098 [   0/24] loss 0.9419 lr 1.09e-06 | 590 img/s
+ep 098 done in 0.0 min | train loss 0.9652
+ep 099 [   0/24] loss 0.9667 lr 2.73e-07 | 511 img/s
+ep 099 done in 0.0 min | train loss 0.9652
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[eval] ep 099 | IN-100 val (5000 imgs) top1 45.36 top5 69.30 | best top1 45.36 (ep 99)
+[result] {"mode": "finetune", "arch": "vit_small_patch16_224", "ckpt": "logs/jepa_v2_v2/last.pth", "backbone": "logs/jepa_v2_v2/last.pth[target_encoder] (epoch 39)", "epochs": 100, "total_bs": 512, "peak_lr": 0.001, "train_frac": 0.1, "final_top1": 45.36, "final_top5": 69.3, "best_top1": 45.36, "best_top5": 69.3, "best_epoch": 99, "history": [{"epoch": 9, "top1": 43.06, "top5": 72.08}, {"epoch": 19, "top1": 45.28, "top5": 72.2}, {"epoch": 29, "top1": 44.3, "top5": 70.7}, {"epoch": 39, "top1": 44.58, "top5": 69.68}, {"epoch": 49, "top1": 44.46, "top5": 69.18}, {"epoch": 59, "top1": 45.34, "top5": 70.12}, {"epoch": 69, "top1": 44.42, "top5": 69.34}, {"epoch": 79, "top1": 45.22, "top5": 69.66}, {"epoch": 89, "top1": 45.12, "top5": 69.48}, {"epoch": 99, "top1": 45.36, "top5": 69.3}], "n_train": 12669, "n_val": 5000}
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
