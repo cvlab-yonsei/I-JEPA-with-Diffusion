@@ -1,0 +1,69 @@
+{
+ "mode": "finetune",
+ "arch": "vit_base_patch16_224",
+ "ckpt": "logs/ijepa_vitb/ep079.pth",
+ "backbone": "logs/ijepa_vitb/ep079.pth[target_encoder] (epoch 79)",
+ "epochs": 50,
+ "total_bs": 512,
+ "peak_lr": 0.001,
+ "train_frac": 1.0,
+ "final_top1": 91.12,
+ "final_top5": 98.12,
+ "best_top1": 91.16,
+ "best_top5": 98.02,
+ "best_epoch": 44,
+ "history": [
+  {
+   "epoch": 4,
+   "top1": 86.38,
+   "top5": 97.22
+  },
+  {
+   "epoch": 9,
+   "top1": 88.1,
+   "top5": 98.0
+  },
+  {
+   "epoch": 14,
+   "top1": 88.4,
+   "top5": 97.64
+  },
+  {
+   "epoch": 19,
+   "top1": 88.14,
+   "top5": 97.76
+  },
+  {
+   "epoch": 24,
+   "top1": 88.94,
+   "top5": 97.94
+  },
+  {
+   "epoch": 29,
+   "top1": 89.2,
+   "top5": 97.9
+  },
+  {
+   "epoch": 34,
+   "top1": 90.74,
+   "top5": 98.14
+  },
+  {
+   "epoch": 39,
+   "top1": 90.48,
+   "top5": 98.16
+  },
+  {
+   "epoch": 44,
+   "top1": 91.16,
+   "top5": 98.02
+  },
+  {
+   "epoch": 49,
+   "top1": 91.12,
+   "top5": 98.12
+  }
+ ],
+ "n_train": 126689,
+ "n_val": 5000
+}

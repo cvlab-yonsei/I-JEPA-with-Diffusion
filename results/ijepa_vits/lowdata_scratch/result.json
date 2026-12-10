@@ -1,0 +1,69 @@
+{
+ "mode": "scratch",
+ "arch": "vit_small_patch16_224",
+ "ckpt": "scratch",
+ "backbone": "random-init",
+ "epochs": 100,
+ "total_bs": 512,
+ "peak_lr": 0.0005,
+ "train_frac": 0.1,
+ "final_top1": 33.48,
+ "final_top5": 58.8,
+ "best_top1": 33.8,
+ "best_top5": 58.84,
+ "best_epoch": 89,
+ "history": [
+  {
+   "epoch": 9,
+   "top1": 15.48,
+   "top5": 39.0
+  },
+  {
+   "epoch": 19,
+   "top1": 24.44,
+   "top5": 53.34
+  },
+  {
+   "epoch": 29,
+   "top1": 28.12,
+   "top5": 56.54
+  },
+  {
+   "epoch": 39,
+   "top1": 31.42,
+   "top5": 59.52
+  },
+  {
+   "epoch": 49,
+   "top1": 32.28,
+   "top5": 60.14
+  },
+  {
+   "epoch": 59,
+   "top1": 33.16,
+   "top5": 60.44
+  },
+  {
+   "epoch": 69,
+   "top1": 33.0,
+   "top5": 58.9
+  },
+  {
+   "epoch": 79,
+   "top1": 33.24,
+   "top5": 59.1
+  },
+  {
+   "epoch": 89,
+   "top1": 33.8,
+   "top5": 58.84
+  },
+  {
+   "epoch": 99,
+   "top1": 33.48,
+   "top5": 58.8
+  }
+ ],
+ "n_train": 12669,
+ "n_val": 5000
+}

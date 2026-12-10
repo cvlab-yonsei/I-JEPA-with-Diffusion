@@ -1,0 +1,3 @@
+[knn] backbone: logs/ijepa_vitb/ep019.pth[target_encoder] (epoch 19) | train 126689 | val 5000
+[knn] features extracted in 84s | dim 768
+[knn] k= 20  top1 49.38  top5 75.50

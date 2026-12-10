@@ -1,0 +1,12 @@
+[scratch] arch vit_base_patch16_224 | backbone: random-init | train 126689 val 5000 | epochs 50 | total bs 512 | adamw peak lr 0.0005 wd 0.05 ls 0.1 layer_decay 1.0 drop_path 0.1 | trainable params 85.87M
+[eval] ep 004 | IN-100 val (5000 imgs) top1 33.80 top5 64.64 | best top1 33.80 (ep 4)
+[eval] ep 009 | IN-100 val (5000 imgs) top1 46.22 top5 75.28 | best top1 46.22 (ep 9)
+[eval] ep 014 | IN-100 val (5000 imgs) top1 52.36 top5 79.66 | best top1 52.36 (ep 14)
+[eval] ep 019 | IN-100 val (5000 imgs) top1 56.10 top5 81.56 | best top1 56.10 (ep 19)
+[eval] ep 024 | IN-100 val (5000 imgs) top1 59.78 top5 84.56 | best top1 59.78 (ep 24)
+[eval] ep 029 | IN-100 val (5000 imgs) top1 62.64 top5 86.28 | best top1 62.64 (ep 29)
+[eval] ep 034 | IN-100 val (5000 imgs) top1 65.18 top5 87.00 | best top1 65.18 (ep 34)
+[eval] ep 039 | IN-100 val (5000 imgs) top1 67.32 top5 87.30 | best top1 67.32 (ep 39)
+[eval] ep 044 | IN-100 val (5000 imgs) top1 67.08 top5 86.88 | best top1 67.32 (ep 39)
+[eval] ep 049 | IN-100 val (5000 imgs) top1 67.06 top5 87.06 | best top1 67.32 (ep 39)
+[result] {"mode": "scratch", "ckpt": "scratch", "backbone": "random-init", "epochs": 50, "total_bs": 512, "peak_lr": 0.0005, "final_top1": 67.06, "final_top5": 87.06, "best_top1": 67.32, "best_top5": 87.3, "best_epoch": 39, "history": [{"epoch": 4, "top1": 33.8, "top5": 64.64}, {"epoch": 9, "top1": 46.22, "top5": 75.28}, {"epoch": 14, "top1": 52.36, "top5": 79.66}, {"epoch": 19, "top1": 56.1, "top5": 81.56}, {"epoch": 24, "top1": 59.78, "top5": 84.56}, {"epoch": 29, "top1": 62.64, "top5": 86.28}, {"epoch": 34, "top1": 65.18, "top5": 87.0}, {"epoch": 39, "top1": 67.32, "top5": 87.3}, {"epoch": 44, "top1": 67.08, "top5": 86.88}, {"epoch": 49, "top1": 67.06, "top5": 87.06}], "n_train": 126689, "n_val": 5000}
