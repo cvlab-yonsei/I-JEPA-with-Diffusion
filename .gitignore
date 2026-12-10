@@ -1,0 +1,11 @@
+# datasets and generated image pools (hundreds of GB, regenerable with synth/)
+/data/
+# checkpoints: keep them on the server, not in git
+*.pth
+*.pt
+# file-list caches and run markers
+/logs/cache/
+.done
+*.tmp
+__pycache__/
+*.pyc
