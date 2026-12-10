@@ -1,0 +1,22 @@
+[2026-09-28 12:42:38] === final runs: variant=v1 epochs=100 archs=[vits:vit_small_patch16_224 vitb:vit_base_patch16_224] ===
+[2026-09-28 12:42:38] pretrain v1 on vit_small_patch16_224 (100 ep) -> logs/final_v1_vits
+[2026-09-28 18:22:24] pretrain vits done: ep 099 done in 3.4 min | avg loss 0.1793
+[2026-09-28 18:22:24] eval vits/finetune
+[2026-09-28 18:36:34] vits/finetune: top1 90.10 top5 97.98
+[2026-09-28 18:36:34] eval vits/lowdata
+[2026-09-28 18:40:37] vits/lowdata: top1 78.08 top5 92.62
+[2026-09-28 18:40:37] pretrain v1 on vit_base_patch16_224 (100 ep) -> logs/final_v1_vitb
+[2026-09-29 07:07:41] pretrain vitb done: ep 099 done in 7.4 min | avg loss 0.1955
+[2026-09-29 07:07:41] eval vitb/finetune
+[2026-09-29 07:32:03] vitb/finetune: top1 90.72 top5 97.96
+[2026-09-29 07:32:03] eval vitb/lowdata
+[2026-09-29 07:38:41] vitb/lowdata: top1 81.82 top5 94.18
+[2026-09-29 07:38:41] === final runs finished ===
+# Improved JEPA recipe vs. the original I-JEPA implementation
+
+100-epoch pretraining on ImageNet-1k, identical fine-tuning recipes. ImageNet-100 val top-1 (%), 5,000 images. `10%` is the low-data protocol (12.7k training images, 100-epoch fine-tune).
+
+| backbone | I-JEPA | improved | Δ | I-JEPA 10% | improved 10% | Δ |
+|---|---|---|---|---|---|---|
+| ViT-S/16 | 89.2 | 90.1 | +0.9 | 75.8 | 78.1 | +2.3 |
+| ViT-B/16 | 90.4 | 90.7 | +0.3 | 81.3 | 81.8 | +0.6 |

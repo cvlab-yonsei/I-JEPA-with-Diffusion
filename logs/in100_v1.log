@@ -1,0 +1,8 @@
+[2026-12-03 02:27:32] pretrain v1 on IN-100 only, 1025 ep -> logs/in100_v1_vits
+[2026-12-03 04:50:04] pretrain v1 on IN-100 only, 1025 ep -> logs/in100_v1_vits
+[2026-12-03 10:23:55] pretrain done: ep 1024 done in 0.4 min | avg loss 0.1470
+[2026-12-03 10:23:55] eval finetune
+[2026-12-03 10:38:02] finetune: top1 88.40
+[2026-12-03 10:38:02] eval lowdata
+[2026-12-03 10:42:01] lowdata: top1 75.74
+[2026-12-03 10:42:01] === in100 v1 finished ===

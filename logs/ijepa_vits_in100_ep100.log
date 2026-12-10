@@ -1,0 +1,416 @@
+W1202 11:15:09.042000 1790978 site-packages/torch/distributed/run.py:774] 
+W1202 11:15:09.042000 1790978 site-packages/torch/distributed/run.py:774] *****************************************
+W1202 11:15:09.042000 1790978 site-packages/torch/distributed/run.py:774] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1202 11:15:09.042000 1790978 site-packages/torch/distributed/run.py:774] *****************************************
+[model] vit_small_patch16_224 encoder 21.6M params (dim 384, grid 14x14) | predictor 10.9M params (dim 384, depth 6, heads 6)
+[data] 126689 images, 100 classes | steps/epoch 61 | total bs 2048 | peak lr 1.00e-03 | wd 0.04->0.4
+[train] epochs 0..99 | warmup 915 steps | ema (0.996, 1.0)
+ep 000 [    0/61] loss 0.4714 (avg 0.4714) lr 1.09e-06 wd 0.040 ema 0.99600 | z_std 0.0404 h_std 0.778 p_std 0.201 | ctx 37 tgt 53 tok | 159 img/s | mem 8.1G
+ep 000 [   50/61] loss 0.2817 (avg 0.3582) lr 5.57e-05 wd 0.040 ema 0.99600 | z_std 0.0429 h_std 0.779 p_std 0.189 | ctx 43 tgt 52 tok | 4144 img/s | mem 10.1G
+ep 000 [   60/61] loss 0.2608 (avg 0.3438) lr 6.67e-05 wd 0.040 ema 0.99600 | z_std 0.0395 h_std 0.783 p_std 0.254 | ctx 43 tgt 53 tok | 4668 img/s | mem 10.1G
+ep 000 done in 0.4 min | avg loss 0.3438
+ep 001 [    0/61] loss 0.2631 (avg 0.2631) lr 6.78e-05 wd 0.040 ema 0.99600 | z_std 0.0393 h_std 0.788 p_std 0.264 | ctx 45 tgt 48 tok | 494 img/s | mem 10.1G
+ep 001 [   50/61] loss 0.1891 (avg 0.2245) lr 1.22e-04 wd 0.040 ema 0.99600 | z_std 0.0292 h_std 0.770 p_std 0.416 | ctx 43 tgt 53 tok | 6216 img/s | mem 10.1G
+ep 001 [   60/61] loss 0.1690 (avg 0.2175) lr 1.33e-04 wd 0.040 ema 0.99600 | z_std 0.0296 h_std 0.755 p_std 0.436 | ctx 43 tgt 52 tok | 6804 img/s | mem 10.1G
+ep 001 done in 0.3 min | avg loss 0.2175
+ep 002 [    0/61] loss 0.1729 (avg 0.1729) lr 1.34e-04 wd 0.040 ema 0.99600 | z_std 0.0302 h_std 0.760 p_std 0.443 | ctx 43 tgt 57 tok | 449 img/s | mem 10.1G
+ep 002 [   50/61] loss 0.1302 (avg 0.1460) lr 1.89e-04 wd 0.041 ema 0.99601 | z_std 0.0296 h_std 0.695 p_std 0.467 | ctx 44 tgt 52 tok | 6280 img/s | mem 10.3G
+ep 002 [   60/61] loss 0.1182 (avg 0.1420) lr 2.00e-04 wd 0.041 ema 0.99601 | z_std 0.0303 h_std 0.680 p_std 0.457 | ctx 44 tgt 52 tok | 6855 img/s | mem 10.3G
+ep 002 done in 0.3 min | avg loss 0.1420
+ep 003 [    0/61] loss 0.1173 (avg 0.1173) lr 2.01e-04 wd 0.041 ema 0.99601 | z_std 0.0300 h_std 0.677 p_std 0.457 | ctx 50 tgt 48 tok | 488 img/s | mem 10.3G
+ep 003 [   50/61] loss 0.0929 (avg 0.1028) lr 2.56e-04 wd 0.041 ema 0.99601 | z_std 0.0302 h_std 0.618 p_std 0.456 | ctx 43 tgt 52 tok | 6389 img/s | mem 10.3G
+ep 003 [   60/61] loss 0.0883 (avg 0.1004) lr 2.67e-04 wd 0.041 ema 0.99602 | z_std 0.0292 h_std 0.607 p_std 0.434 | ctx 43 tgt 52 tok | 6975 img/s | mem 10.3G
+ep 003 done in 0.3 min | avg loss 0.1004
+ep 004 [    0/61] loss 0.0855 (avg 0.0855) lr 2.68e-04 wd 0.041 ema 0.99602 | z_std 0.0290 h_std 0.603 p_std 0.438 | ctx 47 tgt 53 tok | 483 img/s | mem 10.3G
+ep 004 [   50/61] loss 0.0742 (avg 0.0800) lr 3.22e-04 wd 0.042 ema 0.99602 | z_std 0.0300 h_std 0.566 p_std 0.408 | ctx 42 tgt 53 tok | 6432 img/s | mem 10.3G
+ep 004 [   60/61] loss 0.0712 (avg 0.0787) lr 3.33e-04 wd 0.042 ema 0.99602 | z_std 0.0318 h_std 0.562 p_std 0.419 | ctx 42 tgt 53 tok | 7015 img/s | mem 10.3G
+ep 004 done in 0.3 min | avg loss 0.0787
+ep 005 [    0/61] loss 0.0741 (avg 0.0741) lr 3.34e-04 wd 0.042 ema 0.99602 | z_std 0.0319 h_std 0.563 p_std 0.416 | ctx 37 tgt 52 tok | 318 img/s | mem 10.3G
+ep 005 [   50/61] loss 0.0668 (avg 0.0673) lr 3.89e-04 wd 0.043 ema 0.99603 | z_std 0.0331 h_std 0.546 p_std 0.398 | ctx 43 tgt 52 tok | 6295 img/s | mem 10.3G
+ep 005 [   60/61] loss 0.0670 (avg 0.0668) lr 4.00e-04 wd 0.043 ema 0.99604 | z_std 0.0336 h_std 0.543 p_std 0.412 | ctx 43 tgt 52 tok | 6879 img/s | mem 10.3G
+ep 005 done in 0.3 min | avg loss 0.0668
+ep 006 [    0/61] loss 0.0625 (avg 0.0625) lr 4.01e-04 wd 0.043 ema 0.99604 | z_std 0.0332 h_std 0.541 p_std 0.397 | ctx 50 tgt 59 tok | 338 img/s | mem 10.3G
+ep 006 [   50/61] loss 0.0628 (avg 0.0631) lr 4.56e-04 wd 0.044 ema 0.99605 | z_std 0.0349 h_std 0.548 p_std 0.419 | ctx 42 tgt 52 tok | 6252 img/s | mem 10.3G
+ep 006 [   60/61] loss 0.0637 (avg 0.0629) lr 4.67e-04 wd 0.044 ema 0.99605 | z_std 0.0349 h_std 0.550 p_std 0.424 | ctx 42 tgt 52 tok | 6837 img/s | mem 10.3G
+ep 006 done in 0.3 min | avg loss 0.0629
+ep 007 [    0/61] loss 0.0625 (avg 0.0625) lr 4.68e-04 wd 0.044 ema 0.99605 | z_std 0.0345 h_std 0.544 p_std 0.406 | ctx 41 tgt 49 tok | 446 img/s | mem 10.3G
+ep 007 [   50/61] loss 0.0634 (avg 0.0630) lr 5.22e-04 wd 0.045 ema 0.99606 | z_std 0.0354 h_std 0.561 p_std 0.428 | ctx 43 tgt 53 tok | 6300 img/s | mem 10.3G
+ep 007 [   60/61] loss 0.0629 (avg 0.0629) lr 5.33e-04 wd 0.046 ema 0.99606 | z_std 0.0354 h_std 0.554 p_std 0.418 | ctx 43 tgt 52 tok | 6884 img/s | mem 10.3G
+ep 007 done in 0.3 min | avg loss 0.0629
+ep 008 [    0/61] loss 0.0657 (avg 0.0657) lr 5.34e-04 wd 0.046 ema 0.99606 | z_std 0.0359 h_std 0.559 p_std 0.434 | ctx 32 tgt 54 tok | 437 img/s | mem 10.3G
+ep 008 [   50/61] loss 0.0660 (avg 0.0648) lr 5.89e-04 wd 0.047 ema 0.99608 | z_std 0.0376 h_std 0.571 p_std 0.442 | ctx 43 tgt 52 tok | 6327 img/s | mem 10.3G
+ep 008 [   60/61] loss 0.0688 (avg 0.0652) lr 6.00e-04 wd 0.047 ema 0.99608 | z_std 0.0382 h_std 0.576 p_std 0.445 | ctx 43 tgt 52 tok | 6905 img/s | mem 10.3G
+ep 008 done in 0.3 min | avg loss 0.0652
+ep 009 [    0/61] loss 0.0709 (avg 0.0709) lr 6.01e-04 wd 0.047 ema 0.99608 | z_std 0.0379 h_std 0.578 p_std 0.436 | ctx 25 tgt 51 tok | 349 img/s | mem 10.3G
+ep 009 [   50/61] loss 0.0757 (avg 0.0696) lr 6.56e-04 wd 0.048 ema 0.99609 | z_std 0.0397 h_std 0.596 p_std 0.458 | ctx 43 tgt 53 tok | 6234 img/s | mem 10.6G
+ep 009 [   60/61] loss 0.0739 (avg 0.0701) lr 6.67e-04 wd 0.049 ema 0.99610 | z_std 0.0397 h_std 0.602 p_std 0.470 | ctx 43 tgt 53 tok | 6812 img/s | mem 10.6G
+ep 009 done in 0.3 min | avg loss 0.0701
+ep 010 [    0/61] loss 0.0737 (avg 0.0737) lr 6.68e-04 wd 0.049 ema 0.99610 | z_std 0.0391 h_std 0.604 p_std 0.455 | ctx 44 tgt 57 tok | 505 img/s | mem 10.6G
+ep 010 [   50/61] loss 0.0778 (avg 0.0765) lr 7.22e-04 wd 0.050 ema 0.99611 | z_std 0.0405 h_std 0.627 p_std 0.490 | ctx 43 tgt 52 tok | 6547 img/s | mem 10.6G
+ep 010 [   60/61] loss 0.0799 (avg 0.0771) lr 7.33e-04 wd 0.051 ema 0.99612 | z_std 0.0400 h_std 0.634 p_std 0.489 | ctx 43 tgt 52 tok | 7131 img/s | mem 10.6G
+ep 010 done in 0.3 min | avg loss 0.0771
+ep 011 [    0/61] loss 0.0797 (avg 0.0797) lr 7.34e-04 wd 0.051 ema 0.99612 | z_std 0.0398 h_std 0.631 p_std 0.482 | ctx 46 tgt 51 tok | 406 img/s | mem 10.6G
+ep 011 [   50/61] loss 0.0902 (avg 0.0868) lr 7.89e-04 wd 0.052 ema 0.99614 | z_std 0.0421 h_std 0.665 p_std 0.509 | ctx 42 tgt 53 tok | 6235 img/s | mem 10.6G
+ep 011 [   60/61] loss 0.0912 (avg 0.0875) lr 8.00e-04 wd 0.053 ema 0.99614 | z_std 0.0411 h_std 0.668 p_std 0.505 | ctx 42 tgt 52 tok | 6817 img/s | mem 10.6G
+ep 011 done in 0.3 min | avg loss 0.0875
+ep 012 [    0/61] loss 0.0924 (avg 0.0924) lr 8.01e-04 wd 0.053 ema 0.99614 | z_std 0.0412 h_std 0.669 p_std 0.513 | ctx 47 tgt 56 tok | 383 img/s | mem 10.6G
+ep 012 [   50/61] loss 0.0983 (avg 0.0955) lr 8.56e-04 wd 0.054 ema 0.99616 | z_std 0.0417 h_std 0.694 p_std 0.530 | ctx 44 tgt 52 tok | 6372 img/s | mem 10.6G
+ep 012 [   60/61] loss 0.1035 (avg 0.0965) lr 8.67e-04 wd 0.055 ema 0.99616 | z_std 0.0421 h_std 0.698 p_std 0.514 | ctx 43 tgt 52 tok | 6954 img/s | mem 10.6G
+ep 012 done in 0.3 min | avg loss 0.0965
+ep 013 [    0/61] loss 0.0984 (avg 0.0984) lr 8.68e-04 wd 0.055 ema 0.99616 | z_std 0.0427 h_std 0.701 p_std 0.542 | ctx 47 tgt 53 tok | 350 img/s | mem 10.6G
+ep 013 [   50/61] loss 0.1177 (avg 0.1083) lr 9.22e-04 wd 0.057 ema 0.99619 | z_std 0.0431 h_std 0.729 p_std 0.538 | ctx 43 tgt 53 tok | 6309 img/s | mem 10.6G
+ep 013 [   60/61] loss 0.1277 (avg 0.1103) lr 9.33e-04 wd 0.057 ema 0.99619 | z_std 0.0416 h_std 0.732 p_std 0.525 | ctx 43 tgt 53 tok | 6891 img/s | mem 10.6G
+ep 013 done in 0.3 min | avg loss 0.1103
+ep 014 [    0/61] loss 0.1211 (avg 0.1211) lr 9.34e-04 wd 0.057 ema 0.99619 | z_std 0.0422 h_std 0.733 p_std 0.538 | ctx 40 tgt 55 tok | 366 img/s | mem 10.6G
+ep 014 [   50/61] loss 0.1221 (avg 0.1201) lr 9.89e-04 wd 0.059 ema 0.99621 | z_std 0.0418 h_std 0.746 p_std 0.557 | ctx 43 tgt 54 tok | 6473 img/s | mem 10.6G
+ep 014 [   60/61] loss 0.1276 (avg 0.1206) lr 1.00e-03 wd 0.060 ema 0.99622 | z_std 0.0417 h_std 0.753 p_std 0.556 | ctx 43 tgt 53 tok | 7046 img/s | mem 10.6G
+ep 014 done in 0.3 min | avg loss 0.1206
+ep 015 [    0/61] loss 0.1233 (avg 0.1233) lr 1.00e-03 wd 0.060 ema 0.99622 | z_std 0.0421 h_std 0.751 p_std 0.564 | ctx 43 tgt 55 tok | 392 img/s | mem 10.6G
+ep 015 [   50/61] loss 0.1314 (avg 0.1280) lr 1.00e-03 wd 0.062 ema 0.99624 | z_std 0.0417 h_std 0.764 p_std 0.563 | ctx 44 tgt 53 tok | 6126 img/s | mem 10.6G
+ep 015 [   60/61] loss 0.1349 (avg 0.1286) lr 1.00e-03 wd 0.062 ema 0.99625 | z_std 0.0422 h_std 0.768 p_std 0.572 | ctx 43 tgt 53 tok | 6700 img/s | mem 10.6G
+ep 015 done in 0.3 min | avg loss 0.1286
+ep 016 [    0/61] loss 0.1336 (avg 0.1336) lr 1.00e-03 wd 0.062 ema 0.99625 | z_std 0.0425 h_std 0.767 p_std 0.568 | ctx 41 tgt 61 tok | 394 img/s | mem 10.6G
+ep 016 [   50/61] loss 0.1362 (avg 0.1344) lr 9.99e-04 wd 0.065 ema 0.99627 | z_std 0.0429 h_std 0.776 p_std 0.567 | ctx 44 tgt 53 tok | 6368 img/s | mem 10.6G
+ep 016 [   60/61] loss 0.1407 (avg 0.1351) lr 9.99e-04 wd 0.065 ema 0.99628 | z_std 0.0431 h_std 0.780 p_std 0.575 | ctx 44 tgt 53 tok | 6947 img/s | mem 10.6G
+ep 016 done in 0.3 min | avg loss 0.1351
+ep 017 [    0/61] loss 0.1400 (avg 0.1400) lr 9.99e-04 wd 0.065 ema 0.99628 | z_std 0.0428 h_std 0.778 p_std 0.562 | ctx 45 tgt 51 tok | 369 img/s | mem 10.6G
+ep 017 [   50/61] loss 0.1428 (avg 0.1413) lr 9.97e-04 wd 0.067 ema 0.99631 | z_std 0.0432 h_std 0.788 p_std 0.578 | ctx 42 tgt 52 tok | 6335 img/s | mem 10.6G
+ep 017 [   60/61] loss 0.1436 (avg 0.1416) lr 9.97e-04 wd 0.068 ema 0.99631 | z_std 0.0427 h_std 0.788 p_std 0.578 | ctx 42 tgt 52 tok | 6914 img/s | mem 10.6G
+ep 017 done in 0.3 min | avg loss 0.1416
+ep 018 [    0/61] loss 0.1435 (avg 0.1435) lr 9.97e-04 wd 0.068 ema 0.99631 | z_std 0.0427 h_std 0.788 p_std 0.582 | ctx 43 tgt 54 tok | 474 img/s | mem 10.6G
+ep 018 [   50/61] loss 0.1546 (avg 0.1519) lr 9.95e-04 wd 0.071 ema 0.99634 | z_std 0.0426 h_std 0.796 p_std 0.558 | ctx 44 tgt 51 tok | 6526 img/s | mem 10.6G
+ep 018 [   60/61] loss 0.1516 (avg 0.1522) lr 9.95e-04 wd 0.071 ema 0.99635 | z_std 0.0426 h_std 0.793 p_std 0.563 | ctx 43 tgt 52 tok | 7102 img/s | mem 10.6G
+ep 018 done in 0.3 min | avg loss 0.1522
+ep 019 [    0/61] loss 0.1504 (avg 0.1504) lr 9.95e-04 wd 0.071 ema 0.99635 | z_std 0.0428 h_std 0.796 p_std 0.575 | ctx 49 tgt 54 tok | 436 img/s | mem 10.6G
+ep 019 [   50/61] loss 0.1504 (avg 0.1511) lr 9.92e-04 wd 0.074 ema 0.99638 | z_std 0.0422 h_std 0.798 p_std 0.574 | ctx 43 tgt 53 tok | 6555 img/s | mem 10.6G
+ep 019 [   60/61] loss 0.1550 (avg 0.1512) lr 9.92e-04 wd 0.074 ema 0.99638 | z_std 0.0421 h_std 0.799 p_std 0.573 | ctx 43 tgt 53 tok | 7140 img/s | mem 10.6G
+ep 019 done in 0.3 min | avg loss 0.1512
+ep 020 [    0/61] loss 0.1499 (avg 0.1499) lr 9.91e-04 wd 0.074 ema 0.99638 | z_std 0.0423 h_std 0.801 p_std 0.574 | ctx 39 tgt 52 tok | 441 img/s | mem 10.6G
+ep 020 [   50/61] loss 0.1523 (avg 0.1538) lr 9.88e-04 wd 0.077 ema 0.99641 | z_std 0.0425 h_std 0.798 p_std 0.567 | ctx 42 tgt 52 tok | 6362 img/s | mem 10.6G
+ep 020 [   60/61] loss 0.1522 (avg 0.1537) lr 9.88e-04 wd 0.078 ema 0.99642 | z_std 0.0425 h_std 0.803 p_std 0.584 | ctx 42 tgt 52 tok | 6941 img/s | mem 10.6G
+ep 020 done in 0.3 min | avg loss 0.1537
+ep 021 [    0/61] loss 0.1607 (avg 0.1607) lr 9.88e-04 wd 0.078 ema 0.99642 | z_std 0.0423 h_std 0.801 p_std 0.563 | ctx 35 tgt 51 tok | 460 img/s | mem 10.6G
+ep 021 [   50/61] loss 0.1553 (avg 0.1566) lr 9.84e-04 wd 0.081 ema 0.99645 | z_std 0.0427 h_std 0.803 p_std 0.568 | ctx 44 tgt 52 tok | 6316 img/s | mem 10.6G
+ep 021 [   60/61] loss 0.1618 (avg 0.1570) lr 9.83e-04 wd 0.081 ema 0.99646 | z_std 0.0430 h_std 0.805 p_std 0.567 | ctx 44 tgt 52 tok | 6902 img/s | mem 10.6G
+ep 021 done in 0.3 min | avg loss 0.1570
+ep 022 [    0/61] loss 0.1607 (avg 0.1607) lr 9.83e-04 wd 0.081 ema 0.99646 | z_std 0.0430 h_std 0.803 p_std 0.572 | ctx 34 tgt 52 tok | 386 img/s | mem 10.6G
+ep 022 [   50/61] loss 0.1671 (avg 0.1605) lr 9.79e-04 wd 0.084 ema 0.99649 | z_std 0.0430 h_std 0.803 p_std 0.561 | ctx 43 tgt 52 tok | 6405 img/s | mem 10.6G
+ep 022 [   60/61] loss 0.1629 (avg 0.1609) lr 9.78e-04 wd 0.085 ema 0.99650 | z_std 0.0426 h_std 0.807 p_std 0.551 | ctx 42 tgt 52 tok | 6974 img/s | mem 10.6G
+ep 022 done in 0.3 min | avg loss 0.1609
+ep 023 [    0/61] loss 0.1624 (avg 0.1624) lr 9.78e-04 wd 0.085 ema 0.99650 | z_std 0.0428 h_std 0.806 p_std 0.573 | ctx 44 tgt 60 tok | 372 img/s | mem 10.6G
+ep 023 [   50/61] loss 0.1667 (avg 0.1629) lr 9.74e-04 wd 0.088 ema 0.99653 | z_std 0.0424 h_std 0.809 p_std 0.555 | ctx 45 tgt 53 tok | 6213 img/s | mem 10.6G
+ep 023 [   60/61] loss 0.1626 (avg 0.1634) lr 9.73e-04 wd 0.089 ema 0.99654 | z_std 0.0428 h_std 0.807 p_std 0.562 | ctx 45 tgt 53 tok | 6799 img/s | mem 10.6G
+ep 023 done in 0.3 min | avg loss 0.1634
+ep 024 [    0/61] loss 0.1619 (avg 0.1619) lr 9.73e-04 wd 0.089 ema 0.99654 | z_std 0.0429 h_std 0.810 p_std 0.565 | ctx 45 tgt 55 tok | 392 img/s | mem 10.6G
+ep 024 [   50/61] loss 0.1705 (avg 0.1662) lr 9.67e-04 wd 0.092 ema 0.99658 | z_std 0.0432 h_std 0.811 p_std 0.559 | ctx 43 tgt 53 tok | 6353 img/s | mem 10.6G
+ep 024 [   60/61] loss 0.1644 (avg 0.1664) lr 9.66e-04 wd 0.093 ema 0.99659 | z_std 0.0429 h_std 0.814 p_std 0.567 | ctx 43 tgt 53 tok | 6931 img/s | mem 10.6G
+ep 024 done in 0.3 min | avg loss 0.1664
+ep 025 [    0/61] loss 0.1694 (avg 0.1694) lr 9.66e-04 wd 0.093 ema 0.99659 | z_std 0.0431 h_std 0.818 p_std 0.579 | ctx 38 tgt 55 tok | 382 img/s | mem 10.6G
+ep 025 [   50/61] loss 0.1823 (avg 0.1689) lr 9.61e-04 wd 0.096 ema 0.99662 | z_std 0.0436 h_std 0.818 p_std 0.546 | ctx 44 tgt 51 tok | 6403 img/s | mem 10.6G
+ep 025 [   60/61] loss 0.1797 (avg 0.1702) lr 9.59e-04 wd 0.097 ema 0.99663 | z_std 0.0435 h_std 0.815 p_std 0.540 | ctx 43 tgt 51 tok | 6986 img/s | mem 10.6G
+ep 025 done in 0.3 min | avg loss 0.1702
+ep 026 [    0/61] loss 0.1718 (avg 0.1718) lr 9.59e-04 wd 0.097 ema 0.99663 | z_std 0.0436 h_std 0.813 p_std 0.550 | ctx 48 tgt 53 tok | 396 img/s | mem 10.6G
+ep 026 [   50/61] loss 0.1701 (avg 0.1726) lr 9.53e-04 wd 0.100 ema 0.99667 | z_std 0.0430 h_std 0.820 p_std 0.563 | ctx 43 tgt 52 tok | 6408 img/s | mem 10.6G
+ep 026 [   60/61] loss 0.1691 (avg 0.1726) lr 9.52e-04 wd 0.101 ema 0.99668 | z_std 0.0429 h_std 0.822 p_std 0.570 | ctx 43 tgt 52 tok | 6980 img/s | mem 10.6G
+ep 026 done in 0.3 min | avg loss 0.1726
+ep 027 [    0/61] loss 0.1680 (avg 0.1680) lr 9.52e-04 wd 0.101 ema 0.99668 | z_std 0.0429 h_std 0.821 p_std 0.574 | ctx 51 tgt 54 tok | 413 img/s | mem 10.6G
+ep 027 [   50/61] loss 0.1792 (avg 0.1752) lr 9.45e-04 wd 0.104 ema 0.99672 | z_std 0.0434 h_std 0.819 p_std 0.554 | ctx 43 tgt 52 tok | 6386 img/s | mem 10.6G
+ep 027 [   60/61] loss 0.1779 (avg 0.1755) lr 9.44e-04 wd 0.105 ema 0.99672 | z_std 0.0434 h_std 0.822 p_std 0.559 | ctx 43 tgt 53 tok | 6969 img/s | mem 10.6G
+ep 027 done in 0.3 min | avg loss 0.1755
+ep 028 [    0/61] loss 0.1727 (avg 0.1727) lr 9.43e-04 wd 0.105 ema 0.99673 | z_std 0.0431 h_std 0.820 p_std 0.561 | ctx 46 tgt 58 tok | 343 img/s | mem 10.6G
+ep 028 [   50/61] loss 0.1736 (avg 0.1751) lr 9.36e-04 wd 0.109 ema 0.99677 | z_std 0.0426 h_std 0.822 p_std 0.570 | ctx 44 tgt 53 tok | 6227 img/s | mem 10.6G
+ep 028 [   60/61] loss 0.1785 (avg 0.1753) lr 9.35e-04 wd 0.110 ema 0.99677 | z_std 0.0428 h_std 0.821 p_std 0.554 | ctx 44 tgt 53 tok | 6800 img/s | mem 10.6G
+ep 028 done in 0.3 min | avg loss 0.1753
+ep 029 [    0/61] loss 0.1783 (avg 0.1783) lr 9.35e-04 wd 0.110 ema 0.99677 | z_std 0.0427 h_std 0.818 p_std 0.554 | ctx 38 tgt 47 tok | 376 img/s | mem 10.6G
+ep 029 [   50/61] loss 0.1777 (avg 0.1760) lr 9.27e-04 wd 0.113 ema 0.99682 | z_std 0.0427 h_std 0.821 p_std 0.561 | ctx 43 tgt 51 tok | 6406 img/s | mem 10.6G
+ep 029 [   60/61] loss 0.1756 (avg 0.1761) lr 9.25e-04 wd 0.114 ema 0.99682 | z_std 0.0429 h_std 0.823 p_std 0.570 | ctx 43 tgt 52 tok | 6987 img/s | mem 10.6G
+ep 029 done in 0.3 min | avg loss 0.1761
+ep 030 [    0/61] loss 0.1779 (avg 0.1779) lr 9.25e-04 wd 0.114 ema 0.99682 | z_std 0.0430 h_std 0.822 p_std 0.559 | ctx 42 tgt 54 tok | 441 img/s | mem 10.6G
+ep 030 [   50/61] loss 0.1774 (avg 0.1769) lr 9.17e-04 wd 0.118 ema 0.99687 | z_std 0.0430 h_std 0.823 p_std 0.562 | ctx 44 tgt 53 tok | 6250 img/s | mem 10.6G
+ep 030 [   60/61] loss 0.1835 (avg 0.1773) lr 9.15e-04 wd 0.119 ema 0.99687 | z_std 0.0430 h_std 0.825 p_std 0.550 | ctx 44 tgt 52 tok | 6839 img/s | mem 10.6G
+ep 030 done in 0.3 min | avg loss 0.1773
+ep 031 [    0/61] loss 0.1797 (avg 0.1797) lr 9.15e-04 wd 0.119 ema 0.99688 | z_std 0.0428 h_std 0.820 p_std 0.552 | ctx 44 tgt 49 tok | 330 img/s | mem 10.6G
+ep 031 [   50/61] loss 0.1984 (avg 0.2030) lr 9.07e-04 wd 0.123 ema 0.99692 | z_std 0.0442 h_std 0.821 p_std 0.518 | ctx 44 tgt 52 tok | 6195 img/s | mem 10.6G
+ep 031 [   60/61] loss 0.1901 (avg 0.2016) lr 9.05e-04 wd 0.123 ema 0.99693 | z_std 0.0435 h_std 0.821 p_std 0.539 | ctx 43 tgt 53 tok | 6774 img/s | mem 10.6G
+ep 031 done in 0.3 min | avg loss 0.2016
+ep 032 [    0/61] loss 0.1929 (avg 0.1929) lr 9.05e-04 wd 0.124 ema 0.99693 | z_std 0.0434 h_std 0.822 p_std 0.519 | ctx 41 tgt 53 tok | 387 img/s | mem 10.6G
+ep 032 [   50/61] loss 0.1791 (avg 0.1831) lr 8.96e-04 wd 0.127 ema 0.99697 | z_std 0.0427 h_std 0.819 p_std 0.554 | ctx 43 tgt 52 tok | 6211 img/s | mem 10.6G
+ep 032 [   60/61] loss 0.1774 (avg 0.1822) lr 8.94e-04 wd 0.128 ema 0.99698 | z_std 0.0425 h_std 0.816 p_std 0.546 | ctx 43 tgt 53 tok | 6792 img/s | mem 10.6G
+ep 032 done in 0.3 min | avg loss 0.1822
+ep 033 [    0/61] loss 0.1776 (avg 0.1776) lr 8.93e-04 wd 0.128 ema 0.99698 | z_std 0.0427 h_std 0.821 p_std 0.560 | ctx 46 tgt 47 tok | 544 img/s | mem 10.6G
+ep 033 [   50/61] loss 0.1741 (avg 0.1783) lr 8.84e-04 wd 0.132 ema 0.99703 | z_std 0.0427 h_std 0.819 p_std 0.558 | ctx 44 tgt 52 tok | 6439 img/s | mem 10.6G
+ep 033 [   60/61] loss 0.1804 (avg 0.1781) lr 8.82e-04 wd 0.133 ema 0.99704 | z_std 0.0428 h_std 0.818 p_std 0.547 | ctx 44 tgt 52 tok | 7020 img/s | mem 10.6G
+ep 033 done in 0.3 min | avg loss 0.1781
+ep 034 [    0/61] loss 0.1858 (avg 0.1858) lr 8.82e-04 wd 0.133 ema 0.99704 | z_std 0.0428 h_std 0.821 p_std 0.545 | ctx 35 tgt 53 tok | 406 img/s | mem 10.6G
+ep 034 [   50/61] loss 0.1712 (avg 0.1782) lr 8.72e-04 wd 0.137 ema 0.99708 | z_std 0.0427 h_std 0.818 p_std 0.560 | ctx 42 tgt 53 tok | 6177 img/s | mem 10.6G
+ep 034 [   60/61] loss 0.1750 (avg 0.1783) lr 8.70e-04 wd 0.138 ema 0.99709 | z_std 0.0428 h_std 0.822 p_std 0.570 | ctx 42 tgt 53 tok | 6754 img/s | mem 10.6G
+ep 034 done in 0.3 min | avg loss 0.1783
+ep 035 [    0/61] loss 0.1823 (avg 0.1823) lr 8.70e-04 wd 0.138 ema 0.99709 | z_std 0.0428 h_std 0.822 p_std 0.550 | ctx 42 tgt 50 tok | 311 img/s | mem 10.6G
+ep 035 [   50/61] loss 0.1770 (avg 0.1771) lr 8.59e-04 wd 0.142 ema 0.99714 | z_std 0.0428 h_std 0.822 p_std 0.567 | ctx 44 tgt 52 tok | 6193 img/s | mem 10.6G
+ep 035 [   60/61] loss 0.1786 (avg 0.1774) lr 8.57e-04 wd 0.143 ema 0.99715 | z_std 0.0431 h_std 0.822 p_std 0.562 | ctx 44 tgt 52 tok | 6770 img/s | mem 10.6G
+ep 035 done in 0.3 min | avg loss 0.1774
+ep 036 [    0/61] loss 0.1751 (avg 0.1751) lr 8.57e-04 wd 0.143 ema 0.99715 | z_std 0.0430 h_std 0.820 p_std 0.563 | ctx 46 tgt 56 tok | 452 img/s | mem 10.6G
+ep 036 [   50/61] loss 0.1773 (avg 0.1782) lr 8.46e-04 wd 0.148 ema 0.99720 | z_std 0.0427 h_std 0.820 p_std 0.556 | ctx 43 tgt 53 tok | 6403 img/s | mem 10.6G
+ep 036 [   60/61] loss 0.1841 (avg 0.1783) lr 8.44e-04 wd 0.148 ema 0.99720 | z_std 0.0430 h_std 0.820 p_std 0.552 | ctx 43 tgt 52 tok | 6982 img/s | mem 10.6G
+ep 036 done in 0.3 min | avg loss 0.1783
+ep 037 [    0/61] loss 0.1775 (avg 0.1775) lr 8.44e-04 wd 0.149 ema 0.99721 | z_std 0.0429 h_std 0.820 p_std 0.556 | ctx 41 tgt 55 tok | 365 img/s | mem 10.6G
+ep 037 [   50/61] loss 0.1800 (avg 0.1779) lr 8.33e-04 wd 0.153 ema 0.99725 | z_std 0.0427 h_std 0.824 p_std 0.556 | ctx 44 tgt 52 tok | 6357 img/s | mem 10.6G
+ep 037 [   60/61] loss 0.1837 (avg 0.1782) lr 8.30e-04 wd 0.154 ema 0.99726 | z_std 0.0428 h_std 0.823 p_std 0.555 | ctx 44 tgt 52 tok | 6939 img/s | mem 10.6G
+ep 037 done in 0.3 min | avg loss 0.1782
+ep 038 [    0/61] loss 0.1813 (avg 0.1813) lr 8.30e-04 wd 0.154 ema 0.99726 | z_std 0.0427 h_std 0.824 p_std 0.552 | ctx 46 tgt 56 tok | 348 img/s | mem 10.6G
+ep 038 [   50/61] loss 0.1804 (avg 0.1801) lr 8.19e-04 wd 0.158 ema 0.99731 | z_std 0.0428 h_std 0.824 p_std 0.556 | ctx 42 tgt 53 tok | 6332 img/s | mem 10.6G
+ep 038 [   60/61] loss 0.1785 (avg 0.1800) lr 8.16e-04 wd 0.159 ema 0.99732 | z_std 0.0428 h_std 0.826 p_std 0.557 | ctx 42 tgt 53 tok | 6913 img/s | mem 10.6G
+ep 038 done in 0.3 min | avg loss 0.1800
+ep 039 [    0/61] loss 0.1785 (avg 0.1785) lr 8.16e-04 wd 0.159 ema 0.99732 | z_std 0.0428 h_std 0.822 p_std 0.556 | ctx 43 tgt 56 tok | 355 img/s | mem 10.6G
+ep 039 [   50/61] loss 0.1865 (avg 0.1813) lr 8.04e-04 wd 0.163 ema 0.99737 | z_std 0.0435 h_std 0.825 p_std 0.547 | ctx 43 tgt 52 tok | 6374 img/s | mem 10.6G
+ep 039 [   60/61] loss 0.1839 (avg 0.1819) lr 8.02e-04 wd 0.164 ema 0.99738 | z_std 0.0435 h_std 0.822 p_std 0.548 | ctx 43 tgt 52 tok | 6949 img/s | mem 10.6G
+ep 039 done in 0.3 min | avg loss 0.1819
+ep 040 [    0/61] loss 0.1819 (avg 0.1819) lr 8.02e-04 wd 0.164 ema 0.99738 | z_std 0.0435 h_std 0.826 p_std 0.550 | ctx 51 tgt 59 tok | 414 img/s | mem 10.6G
+ep 040 [   50/61] loss 0.1847 (avg 0.1821) lr 7.89e-04 wd 0.169 ema 0.99743 | z_std 0.0430 h_std 0.826 p_std 0.551 | ctx 43 tgt 54 tok | 6127 img/s | mem 10.6G
+ep 040 [   60/61] loss 0.1823 (avg 0.1823) lr 7.87e-04 wd 0.170 ema 0.99744 | z_std 0.0430 h_std 0.827 p_std 0.563 | ctx 43 tgt 53 tok | 6700 img/s | mem 10.6G
+ep 040 done in 0.3 min | avg loss 0.1823
+ep 041 [    0/61] loss 0.1784 (avg 0.1784) lr 7.87e-04 wd 0.170 ema 0.99744 | z_std 0.0429 h_std 0.825 p_std 0.566 | ctx 51 tgt 55 tok | 403 img/s | mem 10.6G
+ep 041 [   50/61] loss 0.1770 (avg 0.1810) lr 7.74e-04 wd 0.174 ema 0.99749 | z_std 0.0431 h_std 0.825 p_std 0.566 | ctx 45 tgt 53 tok | 6363 img/s | mem 10.6G
+ep 041 [   60/61] loss 0.1822 (avg 0.1812) lr 7.72e-04 wd 0.175 ema 0.99750 | z_std 0.0429 h_std 0.825 p_std 0.552 | ctx 45 tgt 53 tok | 6936 img/s | mem 10.6G
+ep 041 done in 0.3 min | avg loss 0.1812
+ep 042 [    0/61] loss 0.1766 (avg 0.1766) lr 7.71e-04 wd 0.175 ema 0.99750 | z_std 0.0430 h_std 0.826 p_std 0.563 | ctx 48 tgt 52 tok | 362 img/s | mem 10.6G
+ep 042 [   50/61] loss 0.1846 (avg 0.1823) lr 7.58e-04 wd 0.180 ema 0.99755 | z_std 0.0431 h_std 0.826 p_std 0.562 | ctx 43 tgt 52 tok | 6454 img/s | mem 10.6G
+ep 042 [   60/61] loss 0.1842 (avg 0.1824) lr 7.56e-04 wd 0.181 ema 0.99756 | z_std 0.0430 h_std 0.828 p_std 0.551 | ctx 43 tgt 53 tok | 7032 img/s | mem 10.6G
+ep 042 done in 0.3 min | avg loss 0.1824
+ep 043 [    0/61] loss 0.1861 (avg 0.1861) lr 7.56e-04 wd 0.181 ema 0.99756 | z_std 0.0432 h_std 0.828 p_std 0.559 | ctx 45 tgt 52 tok | 491 img/s | mem 10.6G
+ep 043 [   50/61] loss 0.1922 (avg 0.1842) lr 7.42e-04 wd 0.185 ema 0.99761 | z_std 0.0432 h_std 0.830 p_std 0.558 | ctx 42 tgt 53 tok | 6383 img/s | mem 10.6G
+ep 043 [   60/61] loss 0.1844 (avg 0.1840) lr 7.40e-04 wd 0.186 ema 0.99762 | z_std 0.0431 h_std 0.830 p_std 0.557 | ctx 42 tgt 53 tok | 6968 img/s | mem 10.6G
+ep 043 done in 0.3 min | avg loss 0.1840
+ep 044 [    0/61] loss 0.1834 (avg 0.1834) lr 7.40e-04 wd 0.186 ema 0.99763 | z_std 0.0430 h_std 0.827 p_std 0.555 | ctx 44 tgt 53 tok | 508 img/s | mem 10.6G
+ep 044 [   50/61] loss 0.1814 (avg 0.1836) lr 7.26e-04 wd 0.191 ema 0.99768 | z_std 0.0430 h_std 0.827 p_std 0.553 | ctx 43 tgt 53 tok | 6391 img/s | mem 10.6G
+ep 044 [   60/61] loss 0.1866 (avg 0.1837) lr 7.23e-04 wd 0.192 ema 0.99769 | z_std 0.0431 h_std 0.829 p_std 0.555 | ctx 43 tgt 53 tok | 6973 img/s | mem 10.6G
+ep 044 done in 0.3 min | avg loss 0.1837
+ep 045 [    0/61] loss 0.1893 (avg 0.1893) lr 7.23e-04 wd 0.192 ema 0.99769 | z_std 0.0431 h_std 0.830 p_std 0.549 | ctx 31 tgt 56 tok | 383 img/s | mem 10.6G
+ep 045 [   50/61] loss 0.1836 (avg 0.1855) lr 7.10e-04 wd 0.196 ema 0.99774 | z_std 0.0432 h_std 0.831 p_std 0.556 | ctx 42 tgt 52 tok | 6430 img/s | mem 10.6G
+ep 045 [   60/61] loss 0.1823 (avg 0.1855) lr 7.07e-04 wd 0.197 ema 0.99775 | z_std 0.0434 h_std 0.831 p_std 0.570 | ctx 42 tgt 53 tok | 7010 img/s | mem 10.6G
+ep 045 done in 0.3 min | avg loss 0.1855
+ep 046 [    0/61] loss 0.1820 (avg 0.1820) lr 7.06e-04 wd 0.197 ema 0.99775 | z_std 0.0431 h_std 0.827 p_std 0.549 | ctx 46 tgt 53 tok | 319 img/s | mem 10.6G
+ep 046 [   50/61] loss 0.1831 (avg 0.1849) lr 6.93e-04 wd 0.202 ema 0.99780 | z_std 0.0434 h_std 0.831 p_std 0.557 | ctx 43 tgt 51 tok | 6350 img/s | mem 10.6G
+ep 046 [   60/61] loss 0.1829 (avg 0.1849) lr 6.90e-04 wd 0.203 ema 0.99781 | z_std 0.0432 h_std 0.829 p_std 0.555 | ctx 43 tgt 51 tok | 6930 img/s | mem 10.6G
+ep 046 done in 0.3 min | avg loss 0.1849
+ep 047 [    0/61] loss 0.1833 (avg 0.1833) lr 6.90e-04 wd 0.203 ema 0.99781 | z_std 0.0434 h_std 0.832 p_std 0.567 | ctx 44 tgt 47 tok | 325 img/s | mem 10.6G
+ep 047 [   50/61] loss 0.1890 (avg 0.1859) lr 6.75e-04 wd 0.208 ema 0.99786 | z_std 0.0432 h_std 0.833 p_std 0.554 | ctx 42 tgt 52 tok | 6464 img/s | mem 10.6G
+ep 047 [   60/61] loss 0.1829 (avg 0.1859) lr 6.73e-04 wd 0.209 ema 0.99787 | z_std 0.0434 h_std 0.833 p_std 0.560 | ctx 43 tgt 52 tok | 7040 img/s | mem 10.6G
+ep 047 done in 0.3 min | avg loss 0.1859
+ep 048 [    0/61] loss 0.1958 (avg 0.1958) lr 6.72e-04 wd 0.209 ema 0.99787 | z_std 0.0435 h_std 0.835 p_std 0.555 | ctx 30 tgt 51 tok | 471 img/s | mem 10.6G
+ep 048 [   50/61] loss 0.1923 (avg 0.1885) lr 6.58e-04 wd 0.213 ema 0.99793 | z_std 0.0440 h_std 0.832 p_std 0.550 | ctx 43 tgt 52 tok | 6496 img/s | mem 10.6G
+ep 048 [   60/61] loss 0.1929 (avg 0.1888) lr 6.55e-04 wd 0.214 ema 0.99794 | z_std 0.0440 h_std 0.833 p_std 0.547 | ctx 43 tgt 52 tok | 7074 img/s | mem 10.6G
+ep 048 done in 0.3 min | avg loss 0.1888
+ep 049 [    0/61] loss 0.1879 (avg 0.1879) lr 6.55e-04 wd 0.214 ema 0.99794 | z_std 0.0440 h_std 0.832 p_std 0.554 | ctx 42 tgt 48 tok | 540 img/s | mem 10.6G
+ep 049 [   50/61] loss 0.1859 (avg 0.1879) lr 6.40e-04 wd 0.219 ema 0.99799 | z_std 0.0434 h_std 0.832 p_std 0.553 | ctx 44 tgt 52 tok | 6539 img/s | mem 10.6G
+ep 049 [   60/61] loss 0.1863 (avg 0.1879) lr 6.37e-04 wd 0.220 ema 0.99800 | z_std 0.0435 h_std 0.832 p_std 0.561 | ctx 44 tgt 52 tok | 7113 img/s | mem 10.6G
+ep 049 done in 0.3 min | avg loss 0.1879
+ep 050 [    0/61] loss 0.1899 (avg 0.1899) lr 6.37e-04 wd 0.220 ema 0.99800 | z_std 0.0433 h_std 0.831 p_std 0.547 | ctx 43 tgt 59 tok | 534 img/s | mem 10.6G
+ep 050 [   50/61] loss 0.1849 (avg 0.1876) lr 6.23e-04 wd 0.225 ema 0.99805 | z_std 0.0435 h_std 0.836 p_std 0.562 | ctx 44 tgt 53 tok | 6340 img/s | mem 10.6G
+ep 050 [   60/61] loss 0.1849 (avg 0.1875) lr 6.20e-04 wd 0.226 ema 0.99806 | z_std 0.0434 h_std 0.837 p_std 0.571 | ctx 44 tgt 53 tok | 6915 img/s | mem 10.6G
+ep 050 done in 0.3 min | avg loss 0.1875
+ep 051 [    0/61] loss 0.1931 (avg 0.1931) lr 6.19e-04 wd 0.226 ema 0.99806 | z_std 0.0434 h_std 0.836 p_std 0.552 | ctx 40 tgt 58 tok | 395 img/s | mem 10.6G
+ep 051 [   50/61] loss 0.1892 (avg 0.1884) lr 6.05e-04 wd 0.230 ema 0.99811 | z_std 0.0433 h_std 0.834 p_std 0.558 | ctx 43 tgt 53 tok | 6565 img/s | mem 10.6G
+ep 051 [   60/61] loss 0.1876 (avg 0.1885) lr 6.02e-04 wd 0.231 ema 0.99812 | z_std 0.0435 h_std 0.837 p_std 0.561 | ctx 42 tgt 53 tok | 7146 img/s | mem 10.6G
+ep 051 done in 0.3 min | avg loss 0.1885
+ep 052 [    0/61] loss 0.1871 (avg 0.1871) lr 6.01e-04 wd 0.231 ema 0.99813 | z_std 0.0433 h_std 0.835 p_std 0.555 | ctx 44 tgt 53 tok | 476 img/s | mem 10.6G
+ep 052 [   50/61] loss 0.1948 (avg 0.1891) lr 5.86e-04 wd 0.236 ema 0.99818 | z_std 0.0437 h_std 0.836 p_std 0.549 | ctx 44 tgt 52 tok | 6500 img/s | mem 10.6G
+ep 052 [   60/61] loss 0.1875 (avg 0.1890) lr 5.83e-04 wd 0.237 ema 0.99819 | z_std 0.0438 h_std 0.838 p_std 0.567 | ctx 44 tgt 52 tok | 7072 img/s | mem 10.6G
+ep 052 done in 0.3 min | avg loss 0.1890
+ep 053 [    0/61] loss 0.1885 (avg 0.1885) lr 5.83e-04 wd 0.237 ema 0.99819 | z_std 0.0437 h_std 0.837 p_std 0.564 | ctx 42 tgt 52 tok | 371 img/s | mem 10.6G
+ep 053 [   50/61] loss 0.1839 (avg 0.1890) lr 5.68e-04 wd 0.242 ema 0.99824 | z_std 0.0436 h_std 0.840 p_std 0.569 | ctx 43 tgt 52 tok | 6472 img/s | mem 10.6G
+ep 053 [   60/61] loss 0.1868 (avg 0.1889) lr 5.65e-04 wd 0.242 ema 0.99825 | z_std 0.0434 h_std 0.835 p_std 0.561 | ctx 43 tgt 52 tok | 7044 img/s | mem 10.6G
+ep 053 done in 0.3 min | avg loss 0.1889
+ep 054 [    0/61] loss 0.1913 (avg 0.1913) lr 5.65e-04 wd 0.243 ema 0.99825 | z_std 0.0435 h_std 0.838 p_std 0.561 | ctx 38 tgt 51 tok | 408 img/s | mem 10.6G
+ep 054 [   50/61] loss 0.1858 (avg 0.1885) lr 5.50e-04 wd 0.247 ema 0.99830 | z_std 0.0435 h_std 0.839 p_std 0.562 | ctx 43 tgt 53 tok | 6514 img/s | mem 10.6G
+ep 054 [   60/61] loss 0.1893 (avg 0.1889) lr 5.47e-04 wd 0.248 ema 0.99831 | z_std 0.0434 h_std 0.838 p_std 0.561 | ctx 43 tgt 53 tok | 7093 img/s | mem 10.6G
+ep 054 done in 0.3 min | avg loss 0.1889
+ep 055 [    0/61] loss 0.1878 (avg 0.1878) lr 5.47e-04 wd 0.248 ema 0.99831 | z_std 0.0434 h_std 0.839 p_std 0.554 | ctx 43 tgt 61 tok | 531 img/s | mem 10.6G
+ep 055 [   50/61] loss 0.1878 (avg 0.1899) lr 5.32e-04 wd 0.253 ema 0.99836 | z_std 0.0434 h_std 0.837 p_std 0.558 | ctx 43 tgt 53 tok | 6627 img/s | mem 10.6G
+ep 055 [   60/61] loss 0.1893 (avg 0.1898) lr 5.28e-04 wd 0.254 ema 0.99837 | z_std 0.0436 h_std 0.837 p_std 0.559 | ctx 43 tgt 53 tok | 7206 img/s | mem 10.6G
+ep 055 done in 0.3 min | avg loss 0.1898
+ep 056 [    0/61] loss 0.1936 (avg 0.1936) lr 5.28e-04 wd 0.254 ema 0.99837 | z_std 0.0436 h_std 0.839 p_std 0.551 | ctx 37 tgt 57 tok | 444 img/s | mem 10.6G
+ep 056 [   50/61] loss 0.1925 (avg 0.1887) lr 5.13e-04 wd 0.258 ema 0.99843 | z_std 0.0435 h_std 0.840 p_std 0.559 | ctx 45 tgt 52 tok | 6316 img/s | mem 10.6G
+ep 056 [   60/61] loss 0.1878 (avg 0.1885) lr 5.10e-04 wd 0.259 ema 0.99844 | z_std 0.0436 h_std 0.838 p_std 0.560 | ctx 45 tgt 52 tok | 6893 img/s | mem 10.6G
+ep 056 done in 0.3 min | avg loss 0.1885
+ep 057 [    0/61] loss 0.1873 (avg 0.1873) lr 5.10e-04 wd 0.259 ema 0.99844 | z_std 0.0436 h_std 0.836 p_std 0.560 | ctx 48 tgt 54 tok | 568 img/s | mem 10.6G
+ep 057 [   50/61] loss 0.1928 (avg 0.1900) lr 4.95e-04 wd 0.264 ema 0.99849 | z_std 0.0436 h_std 0.839 p_std 0.555 | ctx 43 tgt 53 tok | 6407 img/s | mem 10.6G
+ep 057 [   60/61] loss 0.1928 (avg 0.1899) lr 4.92e-04 wd 0.265 ema 0.99850 | z_std 0.0438 h_std 0.840 p_std 0.555 | ctx 43 tgt 53 tok | 6982 img/s | mem 10.6G
+ep 057 done in 0.3 min | avg loss 0.1899
+ep 058 [    0/61] loss 0.1859 (avg 0.1859) lr 4.91e-04 wd 0.265 ema 0.99850 | z_std 0.0439 h_std 0.842 p_std 0.566 | ctx 49 tgt 58 tok | 338 img/s | mem 10.6G
+ep 058 [   50/61] loss 0.1977 (avg 0.1945) lr 4.76e-04 wd 0.269 ema 0.99855 | z_std 0.0443 h_std 0.840 p_std 0.545 | ctx 43 tgt 52 tok | 6234 img/s | mem 10.6G
+ep 058 [   60/61] loss 0.1919 (avg 0.1946) lr 4.73e-04 wd 0.270 ema 0.99856 | z_std 0.0440 h_std 0.837 p_std 0.551 | ctx 43 tgt 52 tok | 6814 img/s | mem 10.6G
+ep 058 done in 0.3 min | avg loss 0.1946
+ep 059 [    0/61] loss 0.1912 (avg 0.1912) lr 4.73e-04 wd 0.270 ema 0.99856 | z_std 0.0440 h_std 0.838 p_std 0.557 | ctx 45 tgt 57 tok | 360 img/s | mem 10.6G
+ep 059 [   50/61] loss 0.1900 (avg 0.1933) lr 4.58e-04 wd 0.275 ema 0.99861 | z_std 0.0438 h_std 0.838 p_std 0.555 | ctx 42 tgt 52 tok | 6548 img/s | mem 10.6G
+ep 059 [   60/61] loss 0.1924 (avg 0.1930) lr 4.55e-04 wd 0.276 ema 0.99862 | z_std 0.0438 h_std 0.840 p_std 0.558 | ctx 43 tgt 52 tok | 7123 img/s | mem 10.6G
+ep 059 done in 0.3 min | avg loss 0.1930
+ep 060 [    0/61] loss 0.1886 (avg 0.1886) lr 4.54e-04 wd 0.276 ema 0.99862 | z_std 0.0438 h_std 0.838 p_std 0.562 | ctx 46 tgt 55 tok | 336 img/s | mem 10.6G
+ep 060 [   50/61] loss 0.1932 (avg 0.1929) lr 4.39e-04 wd 0.280 ema 0.99867 | z_std 0.0439 h_std 0.842 p_std 0.561 | ctx 43 tgt 52 tok | 6219 img/s | mem 10.6G
+ep 060 [   60/61] loss 0.1980 (avg 0.1932) lr 4.36e-04 wd 0.281 ema 0.99868 | z_std 0.0439 h_std 0.841 p_std 0.549 | ctx 42 tgt 52 tok | 6807 img/s | mem 10.6G
+ep 060 done in 0.3 min | avg loss 0.1932
+ep 061 [    0/61] loss 0.1928 (avg 0.1928) lr 4.36e-04 wd 0.281 ema 0.99868 | z_std 0.0439 h_std 0.845 p_std 0.557 | ctx 41 tgt 55 tok | 331 img/s | mem 10.6G
+ep 061 [   50/61] loss 0.1906 (avg 0.1934) lr 4.21e-04 wd 0.285 ema 0.99873 | z_std 0.0437 h_std 0.839 p_std 0.554 | ctx 42 tgt 52 tok | 6335 img/s | mem 10.6G
+ep 061 [   60/61] loss 0.1976 (avg 0.1937) lr 4.18e-04 wd 0.286 ema 0.99874 | z_std 0.0438 h_std 0.842 p_std 0.550 | ctx 42 tgt 52 tok | 6926 img/s | mem 10.6G
+ep 061 done in 0.3 min | avg loss 0.1937
+ep 062 [    0/61] loss 0.1921 (avg 0.1921) lr 4.18e-04 wd 0.286 ema 0.99874 | z_std 0.0438 h_std 0.844 p_std 0.558 | ctx 42 tgt 55 tok | 553 img/s | mem 10.6G
+ep 062 [   50/61] loss 0.1957 (avg 0.1918) lr 4.03e-04 wd 0.291 ema 0.99878 | z_std 0.0436 h_std 0.839 p_std 0.545 | ctx 44 tgt 52 tok | 6444 img/s | mem 10.6G
+ep 062 [   60/61] loss 0.1923 (avg 0.1917) lr 4.00e-04 wd 0.291 ema 0.99879 | z_std 0.0439 h_std 0.843 p_std 0.557 | ctx 44 tgt 52 tok | 7024 img/s | mem 10.6G
+ep 062 done in 0.3 min | avg loss 0.1917
+ep 063 [    0/61] loss 0.1926 (avg 0.1926) lr 4.00e-04 wd 0.291 ema 0.99879 | z_std 0.0435 h_std 0.839 p_std 0.551 | ctx 42 tgt 53 tok | 348 img/s | mem 10.6G
+ep 063 [   50/61] loss 0.1907 (avg 0.1920) lr 3.85e-04 wd 0.296 ema 0.99884 | z_std 0.0437 h_std 0.838 p_std 0.551 | ctx 44 tgt 53 tok | 6424 img/s | mem 10.6G
+ep 063 [   60/61] loss 0.1937 (avg 0.1920) lr 3.82e-04 wd 0.297 ema 0.99885 | z_std 0.0437 h_std 0.840 p_std 0.549 | ctx 44 tgt 53 tok | 7007 img/s | mem 10.6G
+ep 063 done in 0.3 min | avg loss 0.1920
+ep 064 [    0/61] loss 0.1993 (avg 0.1993) lr 3.82e-04 wd 0.297 ema 0.99885 | z_std 0.0436 h_std 0.840 p_std 0.547 | ctx 40 tgt 52 tok | 351 img/s | mem 10.6G
+ep 064 [   50/61] loss 0.1992 (avg 0.1928) lr 3.67e-04 wd 0.301 ema 0.99890 | z_std 0.0437 h_std 0.839 p_std 0.535 | ctx 43 tgt 52 tok | 6231 img/s | mem 10.6G
+ep 064 [   60/61] loss 0.1940 (avg 0.1924) lr 3.64e-04 wd 0.302 ema 0.99891 | z_std 0.0438 h_std 0.844 p_std 0.559 | ctx 43 tgt 52 tok | 6808 img/s | mem 10.6G
+ep 064 done in 0.3 min | avg loss 0.1924
+ep 065 [    0/61] loss 0.1905 (avg 0.1905) lr 3.64e-04 wd 0.302 ema 0.99891 | z_std 0.0437 h_std 0.841 p_std 0.556 | ctx 46 tgt 52 tok | 401 img/s | mem 10.6G
+ep 065 [   50/61] loss 0.1920 (avg 0.1922) lr 3.49e-04 wd 0.306 ema 0.99895 | z_std 0.0437 h_std 0.841 p_std 0.558 | ctx 44 tgt 53 tok | 6322 img/s | mem 10.6G
+ep 065 [   60/61] loss 0.1896 (avg 0.1923) lr 3.46e-04 wd 0.307 ema 0.99896 | z_std 0.0437 h_std 0.841 p_std 0.560 | ctx 44 tgt 53 tok | 6905 img/s | mem 10.6G
+ep 065 done in 0.3 min | avg loss 0.1923
+ep 066 [    0/61] loss 0.1913 (avg 0.1913) lr 3.46e-04 wd 0.307 ema 0.99896 | z_std 0.0436 h_std 0.839 p_std 0.551 | ctx 42 tgt 51 tok | 326 img/s | mem 10.6G
+ep 066 [   50/61] loss 0.1902 (avg 0.1921) lr 3.32e-04 wd 0.311 ema 0.99901 | z_std 0.0437 h_std 0.843 p_std 0.566 | ctx 43 tgt 53 tok | 6237 img/s | mem 10.6G
+ep 066 [   60/61] loss 0.1980 (avg 0.1921) lr 3.29e-04 wd 0.312 ema 0.99902 | z_std 0.0437 h_std 0.841 p_std 0.549 | ctx 43 tgt 53 tok | 6810 img/s | mem 10.6G
+ep 066 done in 0.3 min | avg loss 0.1921
+ep 067 [    0/61] loss 0.1922 (avg 0.1922) lr 3.29e-04 wd 0.312 ema 0.99902 | z_std 0.0436 h_std 0.841 p_std 0.554 | ctx 41 tgt 55 tok | 320 img/s | mem 10.6G
+ep 067 [   50/61] loss 0.1924 (avg 0.1931) lr 3.15e-04 wd 0.316 ema 0.99906 | z_std 0.0437 h_std 0.840 p_std 0.554 | ctx 42 tgt 53 tok | 6273 img/s | mem 10.6G
+ep 067 [   60/61] loss 0.1926 (avg 0.1929) lr 3.12e-04 wd 0.316 ema 0.99907 | z_std 0.0439 h_std 0.846 p_std 0.567 | ctx 42 tgt 53 tok | 6868 img/s | mem 10.6G
+ep 067 done in 0.3 min | avg loss 0.1929
+ep 068 [    0/61] loss 0.1918 (avg 0.1918) lr 3.11e-04 wd 0.316 ema 0.99907 | z_std 0.0437 h_std 0.842 p_std 0.557 | ctx 44 tgt 49 tok | 330 img/s | mem 10.6G
+ep 068 [   50/61] loss 0.1941 (avg 0.1923) lr 2.98e-04 wd 0.320 ema 0.99911 | z_std 0.0437 h_std 0.842 p_std 0.557 | ctx 43 tgt 52 tok | 6188 img/s | mem 10.6G
+ep 068 [   60/61] loss 0.1902 (avg 0.1924) lr 2.95e-04 wd 0.321 ema 0.99912 | z_std 0.0436 h_std 0.842 p_std 0.552 | ctx 43 tgt 52 tok | 6770 img/s | mem 10.6G
+ep 068 done in 0.3 min | avg loss 0.1924
+ep 069 [    0/61] loss 0.1914 (avg 0.1914) lr 2.95e-04 wd 0.321 ema 0.99912 | z_std 0.0438 h_std 0.843 p_std 0.566 | ctx 45 tgt 52 tok | 371 img/s | mem 10.6G
+ep 069 [   50/61] loss 0.1877 (avg 0.1918) lr 2.81e-04 wd 0.325 ema 0.99917 | z_std 0.0438 h_std 0.842 p_std 0.563 | ctx 44 tgt 53 tok | 6233 img/s | mem 10.6G
+ep 069 [   60/61] loss 0.1938 (avg 0.1919) lr 2.78e-04 wd 0.326 ema 0.99917 | z_std 0.0436 h_std 0.842 p_std 0.556 | ctx 43 tgt 53 tok | 6811 img/s | mem 10.6G
+ep 069 done in 0.3 min | avg loss 0.1919
+ep 070 [    0/61] loss 0.1921 (avg 0.1921) lr 2.78e-04 wd 0.326 ema 0.99918 | z_std 0.0438 h_std 0.843 p_std 0.559 | ctx 42 tgt 56 tok | 377 img/s | mem 10.6G
+ep 070 [   50/61] loss 0.1892 (avg 0.1926) lr 2.64e-04 wd 0.330 ema 0.99922 | z_std 0.0438 h_std 0.841 p_std 0.560 | ctx 42 tgt 53 tok | 6268 img/s | mem 10.6G
+ep 070 [   60/61] loss 0.1915 (avg 0.1922) lr 2.62e-04 wd 0.330 ema 0.99923 | z_std 0.0438 h_std 0.843 p_std 0.563 | ctx 43 tgt 53 tok | 6847 img/s | mem 10.6G
+ep 070 done in 0.3 min | avg loss 0.1922
+ep 071 [    0/61] loss 0.1894 (avg 0.1894) lr 2.61e-04 wd 0.330 ema 0.99923 | z_std 0.0439 h_std 0.844 p_std 0.570 | ctx 45 tgt 53 tok | 341 img/s | mem 10.6G
+ep 071 [   50/61] loss 0.1907 (avg 0.1918) lr 2.48e-04 wd 0.334 ema 0.99927 | z_std 0.0439 h_std 0.844 p_std 0.566 | ctx 44 tgt 52 tok | 6291 img/s | mem 10.6G
+ep 071 [   60/61] loss 0.1891 (avg 0.1920) lr 2.46e-04 wd 0.335 ema 0.99927 | z_std 0.0438 h_std 0.843 p_std 0.558 | ctx 43 tgt 52 tok | 6874 img/s | mem 10.6G
+ep 071 done in 0.3 min | avg loss 0.1920
+ep 072 [    0/61] loss 0.1921 (avg 0.1921) lr 2.45e-04 wd 0.335 ema 0.99927 | z_std 0.0438 h_std 0.843 p_std 0.557 | ctx 44 tgt 53 tok | 476 img/s | mem 10.6G
+ep 072 [   50/61] loss 0.1954 (avg 0.1928) lr 2.33e-04 wd 0.338 ema 0.99931 | z_std 0.0439 h_std 0.845 p_std 0.558 | ctx 42 tgt 52 tok | 6561 img/s | mem 10.6G
+ep 072 [   60/61] loss 0.1903 (avg 0.1925) lr 2.30e-04 wd 0.339 ema 0.99932 | z_std 0.0438 h_std 0.844 p_std 0.570 | ctx 43 tgt 52 tok | 7146 img/s | mem 10.6G
+ep 072 done in 0.3 min | avg loss 0.1925
+ep 073 [    0/61] loss 0.1898 (avg 0.1898) lr 2.30e-04 wd 0.339 ema 0.99932 | z_std 0.0437 h_std 0.842 p_std 0.559 | ctx 44 tgt 51 tok | 344 img/s | mem 10.6G
+ep 073 [   50/61] loss 0.1882 (avg 0.1921) lr 2.17e-04 wd 0.342 ema 0.99936 | z_std 0.0438 h_std 0.843 p_std 0.564 | ctx 43 tgt 52 tok | 6269 img/s | mem 10.6G
+ep 073 [   60/61] loss 0.1923 (avg 0.1919) lr 2.15e-04 wd 0.343 ema 0.99937 | z_std 0.0437 h_std 0.843 p_std 0.558 | ctx 43 tgt 52 tok | 6850 img/s | mem 10.6G
+ep 073 done in 0.3 min | avg loss 0.1919
+ep 074 [    0/61] loss 0.1956 (avg 0.1956) lr 2.14e-04 wd 0.343 ema 0.99937 | z_std 0.0437 h_std 0.843 p_std 0.557 | ctx 38 tgt 48 tok | 313 img/s | mem 10.6G
+ep 074 [   50/61] loss 0.1957 (avg 0.1913) lr 2.02e-04 wd 0.347 ema 0.99941 | z_std 0.0438 h_std 0.842 p_std 0.556 | ctx 43 tgt 52 tok | 6307 img/s | mem 10.6G
+ep 074 [   60/61] loss 0.1898 (avg 0.1915) lr 2.00e-04 wd 0.347 ema 0.99941 | z_std 0.0440 h_std 0.845 p_std 0.566 | ctx 43 tgt 52 tok | 6884 img/s | mem 10.6G
+ep 074 done in 0.3 min | avg loss 0.1915
+ep 075 [    0/61] loss 0.1900 (avg 0.1900) lr 1.99e-04 wd 0.347 ema 0.99941 | z_std 0.0439 h_std 0.844 p_std 0.568 | ctx 48 tgt 49 tok | 333 img/s | mem 10.6G
+ep 075 [   50/61] loss 0.2017 (avg 0.1916) lr 1.88e-04 wd 0.351 ema 0.99945 | z_std 0.0439 h_std 0.843 p_std 0.544 | ctx 43 tgt 51 tok | 6208 img/s | mem 10.6G
+ep 075 [   60/61] loss 0.1924 (avg 0.1914) lr 1.85e-04 wd 0.351 ema 0.99946 | z_std 0.0436 h_std 0.841 p_std 0.563 | ctx 44 tgt 51 tok | 6780 img/s | mem 10.6G
+ep 075 done in 0.3 min | avg loss 0.1914
+ep 076 [    0/61] loss 0.1881 (avg 0.1881) lr 1.85e-04 wd 0.351 ema 0.99946 | z_std 0.0436 h_std 0.844 p_std 0.564 | ctx 43 tgt 47 tok | 548 img/s | mem 10.6G
+ep 076 [   50/61] loss 0.1878 (avg 0.1917) lr 1.73e-04 wd 0.354 ema 0.99949 | z_std 0.0437 h_std 0.844 p_std 0.565 | ctx 43 tgt 53 tok | 6411 img/s | mem 10.6G
+ep 076 [   60/61] loss 0.1894 (avg 0.1915) lr 1.71e-04 wd 0.355 ema 0.99950 | z_std 0.0438 h_std 0.845 p_std 0.572 | ctx 43 tgt 53 tok | 6993 img/s | mem 10.6G
+ep 076 done in 0.3 min | avg loss 0.1915
+ep 077 [    0/61] loss 0.1928 (avg 0.1928) lr 1.71e-04 wd 0.355 ema 0.99950 | z_std 0.0437 h_std 0.843 p_std 0.556 | ctx 43 tgt 60 tok | 369 img/s | mem 10.6G
+ep 077 [   50/61] loss 0.1921 (avg 0.1917) lr 1.60e-04 wd 0.358 ema 0.99953 | z_std 0.0437 h_std 0.844 p_std 0.556 | ctx 43 tgt 52 tok | 6296 img/s | mem 10.6G
+ep 077 [   60/61] loss 0.1905 (avg 0.1921) lr 1.57e-04 wd 0.359 ema 0.99954 | z_std 0.0437 h_std 0.842 p_std 0.559 | ctx 42 tgt 52 tok | 6881 img/s | mem 10.6G
+ep 077 done in 0.3 min | avg loss 0.1921
+ep 078 [    0/61] loss 0.1900 (avg 0.1900) lr 1.57e-04 wd 0.359 ema 0.99954 | z_std 0.0438 h_std 0.844 p_std 0.561 | ctx 42 tgt 51 tok | 364 img/s | mem 10.6G
+ep 078 [   50/61] loss 0.1994 (avg 0.1912) lr 1.46e-04 wd 0.362 ema 0.99957 | z_std 0.0437 h_std 0.842 p_std 0.554 | ctx 43 tgt 52 tok | 6286 img/s | mem 10.6G
+ep 078 [   60/61] loss 0.1885 (avg 0.1912) lr 1.44e-04 wd 0.362 ema 0.99958 | z_std 0.0437 h_std 0.844 p_std 0.566 | ctx 43 tgt 52 tok | 6862 img/s | mem 10.6G
+ep 078 done in 0.3 min | avg loss 0.1912
+ep 079 [    0/61] loss 0.1885 (avg 0.1885) lr 1.44e-04 wd 0.362 ema 0.99958 | z_std 0.0435 h_std 0.840 p_std 0.561 | ctx 49 tgt 57 tok | 308 img/s | mem 10.6G
+ep 079 [   50/61] loss 0.1913 (avg 0.1917) lr 1.34e-04 wd 0.365 ema 0.99961 | z_std 0.0436 h_std 0.843 p_std 0.561 | ctx 42 tgt 53 tok | 6130 img/s | mem 10.6G
+ep 079 [   60/61] loss 0.1880 (avg 0.1917) lr 1.32e-04 wd 0.366 ema 0.99962 | z_std 0.0437 h_std 0.845 p_std 0.572 | ctx 42 tgt 53 tok | 6710 img/s | mem 10.6G
+ep 079 done in 0.3 min | avg loss 0.1917
+ep 080 [    0/61] loss 0.1897 (avg 0.1897) lr 1.31e-04 wd 0.366 ema 0.99962 | z_std 0.0437 h_std 0.845 p_std 0.562 | ctx 39 tgt 56 tok | 397 img/s | mem 10.6G
+ep 080 [   50/61] loss 0.1857 (avg 0.1910) lr 1.21e-04 wd 0.368 ema 0.99965 | z_std 0.0436 h_std 0.842 p_std 0.570 | ctx 43 tgt 51 tok | 6354 img/s | mem 10.6G
+ep 080 [   60/61] loss 0.1956 (avg 0.1910) lr 1.19e-04 wd 0.369 ema 0.99965 | z_std 0.0438 h_std 0.846 p_std 0.559 | ctx 43 tgt 51 tok | 6935 img/s | mem 10.6G
+ep 080 done in 0.3 min | avg loss 0.1910
+ep 081 [    0/61] loss 0.1915 (avg 0.1915) lr 1.19e-04 wd 0.369 ema 0.99965 | z_std 0.0437 h_std 0.844 p_std 0.567 | ctx 43 tgt 51 tok | 471 img/s | mem 10.6G
+ep 081 [   50/61] loss 0.1906 (avg 0.1916) lr 1.10e-04 wd 0.371 ema 0.99968 | z_std 0.0438 h_std 0.845 p_std 0.571 | ctx 42 tgt 53 tok | 6336 img/s | mem 10.6G
+ep 081 [   60/61] loss 0.1887 (avg 0.1917) lr 1.08e-04 wd 0.372 ema 0.99969 | z_std 0.0438 h_std 0.845 p_std 0.569 | ctx 42 tgt 53 tok | 6919 img/s | mem 10.6G
+ep 081 done in 0.3 min | avg loss 0.1917
+ep 082 [    0/61] loss 0.1849 (avg 0.1849) lr 1.08e-04 wd 0.372 ema 0.99969 | z_std 0.0437 h_std 0.845 p_std 0.571 | ctx 50 tgt 47 tok | 339 img/s | mem 10.6G
+ep 082 [   50/61] loss 0.1916 (avg 0.1903) lr 9.84e-05 wd 0.374 ema 0.99972 | z_std 0.0435 h_std 0.839 p_std 0.560 | ctx 44 tgt 53 tok | 6320 img/s | mem 10.6G
+ep 082 [   60/61] loss 0.1896 (avg 0.1902) lr 9.66e-05 wd 0.375 ema 0.99972 | z_std 0.0436 h_std 0.843 p_std 0.565 | ctx 44 tgt 52 tok | 6897 img/s | mem 10.6G
+ep 082 done in 0.3 min | avg loss 0.1902
+ep 083 [    0/61] loss 0.1892 (avg 0.1892) lr 9.64e-05 wd 0.375 ema 0.99972 | z_std 0.0437 h_std 0.844 p_std 0.564 | ctx 52 tgt 54 tok | 344 img/s | mem 10.6G
+ep 083 [   50/61] loss 0.1880 (avg 0.1910) lr 8.77e-05 wd 0.377 ema 0.99975 | z_std 0.0437 h_std 0.846 p_std 0.572 | ctx 43 tgt 51 tok | 6363 img/s | mem 10.6G
+ep 083 [   60/61] loss 0.1925 (avg 0.1909) lr 8.60e-05 wd 0.378 ema 0.99975 | z_std 0.0438 h_std 0.847 p_std 0.566 | ctx 43 tgt 52 tok | 6941 img/s | mem 10.6G
+ep 083 done in 0.3 min | avg loss 0.1909
+ep 084 [    0/61] loss 0.1929 (avg 0.1929) lr 8.58e-05 wd 0.378 ema 0.99975 | z_std 0.0438 h_std 0.845 p_std 0.567 | ctx 39 tgt 53 tok | 482 img/s | mem 10.6G
+ep 084 [   50/61] loss 0.1859 (avg 0.1904) lr 7.76e-05 wd 0.380 ema 0.99978 | z_std 0.0437 h_std 0.845 p_std 0.572 | ctx 44 tgt 52 tok | 6458 img/s | mem 10.6G
+ep 084 [   60/61] loss 0.1901 (avg 0.1908) lr 7.60e-05 wd 0.380 ema 0.99978 | z_std 0.0434 h_std 0.842 p_std 0.559 | ctx 43 tgt 52 tok | 7040 img/s | mem 10.6G
+ep 084 done in 0.3 min | avg loss 0.1908
+ep 085 [    0/61] loss 0.1910 (avg 0.1910) lr 7.58e-05 wd 0.380 ema 0.99978 | z_std 0.0436 h_std 0.845 p_std 0.564 | ctx 41 tgt 57 tok | 506 img/s | mem 10.6G
+ep 085 [   50/61] loss 0.1883 (avg 0.1906) lr 6.80e-05 wd 0.382 ema 0.99980 | z_std 0.0436 h_std 0.844 p_std 0.568 | ctx 43 tgt 53 tok | 6387 img/s | mem 10.6G
+ep 085 [   60/61] loss 0.1900 (avg 0.1907) lr 6.65e-05 wd 0.383 ema 0.99981 | z_std 0.0435 h_std 0.843 p_std 0.560 | ctx 43 tgt 53 tok | 6964 img/s | mem 10.6G
+ep 085 done in 0.3 min | avg loss 0.1907
+ep 086 [    0/61] loss 0.1951 (avg 0.1951) lr 6.64e-05 wd 0.383 ema 0.99981 | z_std 0.0437 h_std 0.845 p_std 0.558 | ctx 35 tgt 53 tok | 392 img/s | mem 10.6G
+ep 086 [   50/61] loss 0.1869 (avg 0.1913) lr 5.91e-05 wd 0.385 ema 0.99983 | z_std 0.0436 h_std 0.845 p_std 0.569 | ctx 42 tgt 52 tok | 6245 img/s | mem 10.6G
+ep 086 [   60/61] loss 0.1904 (avg 0.1910) lr 5.77e-05 wd 0.385 ema 0.99984 | z_std 0.0437 h_std 0.846 p_std 0.572 | ctx 42 tgt 52 tok | 6822 img/s | mem 10.6G
+ep 086 done in 0.3 min | avg loss 0.1910
+ep 087 [    0/61] loss 0.1880 (avg 0.1880) lr 5.76e-05 wd 0.385 ema 0.99984 | z_std 0.0435 h_std 0.841 p_std 0.567 | ctx 46 tgt 53 tok | 346 img/s | mem 10.6G
+ep 087 [   50/61] loss 0.1889 (avg 0.1900) lr 5.08e-05 wd 0.387 ema 0.99986 | z_std 0.0436 h_std 0.845 p_std 0.575 | ctx 43 tgt 53 tok | 6346 img/s | mem 10.6G
+ep 087 [   60/61] loss 0.1915 (avg 0.1899) lr 4.95e-05 wd 0.387 ema 0.99986 | z_std 0.0435 h_std 0.844 p_std 0.563 | ctx 43 tgt 53 tok | 6931 img/s | mem 10.6G
+ep 087 done in 0.3 min | avg loss 0.1899
+ep 088 [    0/61] loss 0.1871 (avg 0.1871) lr 4.93e-05 wd 0.387 ema 0.99986 | z_std 0.0435 h_std 0.842 p_std 0.567 | ctx 44 tgt 56 tok | 467 img/s | mem 10.6G
+ep 088 [   50/61] loss 0.1909 (avg 0.1912) lr 4.30e-05 wd 0.389 ema 0.99988 | z_std 0.0435 h_std 0.843 p_std 0.562 | ctx 42 tgt 53 tok | 6474 img/s | mem 10.6G
+ep 088 [   60/61] loss 0.1858 (avg 0.1906) lr 4.18e-05 wd 0.389 ema 0.99988 | z_std 0.0434 h_std 0.842 p_std 0.569 | ctx 42 tgt 53 tok | 7056 img/s | mem 10.6G
+ep 088 done in 0.3 min | avg loss 0.1906
+ep 089 [    0/61] loss 0.1992 (avg 0.1992) lr 4.17e-05 wd 0.389 ema 0.99988 | z_std 0.0435 h_std 0.841 p_std 0.555 | ctx 31 tgt 48 tok | 390 img/s | mem 10.6G
+ep 089 [   50/61] loss 0.1892 (avg 0.1905) lr 3.59e-05 wd 0.391 ema 0.99990 | z_std 0.0435 h_std 0.843 p_std 0.563 | ctx 43 tgt 54 tok | 6306 img/s | mem 10.6G
+ep 089 [   60/61] loss 0.1871 (avg 0.1902) lr 3.48e-05 wd 0.391 ema 0.99990 | z_std 0.0435 h_std 0.845 p_std 0.572 | ctx 43 tgt 53 tok | 6887 img/s | mem 10.6G
+ep 089 done in 0.3 min | avg loss 0.1902
+ep 090 [    0/61] loss 0.1933 (avg 0.1933) lr 3.47e-05 wd 0.391 ema 0.99990 | z_std 0.0435 h_std 0.844 p_std 0.559 | ctx 36 tgt 59 tok | 481 img/s | mem 10.6G
+ep 090 [   50/61] loss 0.1891 (avg 0.1896) lr 2.95e-05 wd 0.393 ema 0.99992 | z_std 0.0435 h_std 0.844 p_std 0.565 | ctx 43 tgt 53 tok | 6260 img/s | mem 10.6G
+ep 090 [   60/61] loss 0.1914 (avg 0.1898) lr 2.85e-05 wd 0.393 ema 0.99992 | z_std 0.0435 h_std 0.845 p_std 0.566 | ctx 43 tgt 52 tok | 6853 img/s | mem 10.6G
+ep 090 done in 0.3 min | avg loss 0.1898
+ep 091 [    0/61] loss 0.1910 (avg 0.1910) lr 2.84e-05 wd 0.393 ema 0.99992 | z_std 0.0434 h_std 0.846 p_std 0.563 | ctx 40 tgt 55 tok | 339 img/s | mem 10.6G
+ep 091 [   50/61] loss 0.1867 (avg 0.1894) lr 2.37e-05 wd 0.394 ema 0.99993 | z_std 0.0434 h_std 0.844 p_std 0.570 | ctx 44 tgt 53 tok | 6110 img/s | mem 10.6G
+ep 091 [   60/61] loss 0.1895 (avg 0.1895) lr 2.28e-05 wd 0.394 ema 0.99994 | z_std 0.0434 h_std 0.842 p_std 0.563 | ctx 44 tgt 52 tok | 6691 img/s | mem 10.6G
+ep 091 done in 0.3 min | avg loss 0.1895
+ep 092 [    0/61] loss 0.1886 (avg 0.1886) lr 2.27e-05 wd 0.394 ema 0.99994 | z_std 0.0435 h_std 0.843 p_std 0.565 | ctx 44 tgt 58 tok | 324 img/s | mem 10.6G
+ep 092 [   50/61] loss 0.1924 (avg 0.1900) lr 1.85e-05 wd 0.395 ema 0.99995 | z_std 0.0434 h_std 0.843 p_std 0.560 | ctx 43 tgt 51 tok | 6199 img/s | mem 10.6G
+ep 092 [   60/61] loss 0.1848 (avg 0.1898) lr 1.77e-05 wd 0.396 ema 0.99995 | z_std 0.0436 h_std 0.846 p_std 0.578 | ctx 43 tgt 52 tok | 6776 img/s | mem 10.6G
+ep 092 done in 0.3 min | avg loss 0.1898
+ep 093 [    0/61] loss 0.1889 (avg 0.1889) lr 1.76e-05 wd 0.396 ema 0.99995 | z_std 0.0434 h_std 0.844 p_std 0.568 | ctx 48 tgt 52 tok | 310 img/s | mem 10.6G
+ep 093 [   50/61] loss 0.1872 (avg 0.1902) lr 1.40e-05 wd 0.397 ema 0.99996 | z_std 0.0432 h_std 0.840 p_std 0.563 | ctx 43 tgt 53 tok | 6177 img/s | mem 10.6G
+ep 093 [   60/61] loss 0.1976 (avg 0.1903) lr 1.33e-05 wd 0.397 ema 0.99996 | z_std 0.0434 h_std 0.844 p_std 0.554 | ctx 43 tgt 53 tok | 6755 img/s | mem 10.6G
+ep 093 done in 0.3 min | avg loss 0.1903
+ep 094 [    0/61] loss 0.1941 (avg 0.1941) lr 1.32e-05 wd 0.397 ema 0.99996 | z_std 0.0433 h_std 0.842 p_std 0.556 | ctx 35 tgt 53 tok | 304 img/s | mem 10.6G
+ep 094 [   50/61] loss 0.1919 (avg 0.1896) lr 1.01e-05 wd 0.398 ema 0.99997 | z_std 0.0434 h_std 0.845 p_std 0.566 | ctx 43 tgt 53 tok | 6202 img/s | mem 10.6G
+ep 094 [   60/61] loss 0.1895 (avg 0.1896) lr 9.56e-06 wd 0.398 ema 0.99998 | z_std 0.0434 h_std 0.845 p_std 0.568 | ctx 43 tgt 53 tok | 6777 img/s | mem 10.6G
+ep 094 done in 0.3 min | avg loss 0.1896
+ep 095 [    0/61] loss 0.1909 (avg 0.1909) lr 9.50e-06 wd 0.398 ema 0.99998 | z_std 0.0432 h_std 0.842 p_std 0.562 | ctx 43 tgt 52 tok | 326 img/s | mem 10.6G
+ep 095 [   50/61] loss 0.1871 (avg 0.1899) lr 6.95e-06 wd 0.398 ema 0.99998 | z_std 0.0434 h_std 0.845 p_std 0.573 | ctx 43 tgt 53 tok | 6186 img/s | mem 10.6G
+ep 095 [   60/61] loss 0.1897 (avg 0.1896) lr 6.49e-06 wd 0.399 ema 0.99998 | z_std 0.0433 h_std 0.843 p_std 0.565 | ctx 43 tgt 53 tok | 6768 img/s | mem 10.6G
+ep 095 done in 0.3 min | avg loss 0.1896
+ep 096 [    0/61] loss 0.1884 (avg 0.1884) lr 6.45e-06 wd 0.399 ema 0.99998 | z_std 0.0434 h_std 0.846 p_std 0.572 | ctx 46 tgt 57 tok | 472 img/s | mem 10.6G
+ep 096 [   50/61] loss 0.1935 (avg 0.1893) lr 4.45e-06 wd 0.399 ema 0.99999 | z_std 0.0434 h_std 0.845 p_std 0.563 | ctx 43 tgt 52 tok | 6352 img/s | mem 10.6G
+ep 096 [   60/61] loss 0.1876 (avg 0.1895) lr 4.10e-06 wd 0.399 ema 0.99999 | z_std 0.0434 h_std 0.844 p_std 0.568 | ctx 43 tgt 52 tok | 6934 img/s | mem 10.6G
+ep 096 done in 0.3 min | avg loss 0.1895
+ep 097 [    0/61] loss 0.1903 (avg 0.1903) lr 4.07e-06 wd 0.399 ema 0.99999 | z_std 0.0434 h_std 0.844 p_std 0.565 | ctx 39 tgt 48 tok | 334 img/s | mem 10.6G
+ep 097 [   50/61] loss 0.1919 (avg 0.1894) lr 2.62e-06 wd 0.400 ema 1.00000 | z_std 0.0433 h_std 0.843 p_std 0.561 | ctx 43 tgt 53 tok | 6373 img/s | mem 10.6G
+ep 097 [   60/61] loss 0.1861 (avg 0.1898) lr 2.39e-06 wd 0.400 ema 1.00000 | z_std 0.0435 h_std 0.846 p_std 0.574 | ctx 43 tgt 53 tok | 6955 img/s | mem 10.6G
+ep 097 done in 0.3 min | avg loss 0.1898
+ep 098 [    0/61] loss 0.1866 (avg 0.1866) lr 2.36e-06 wd 0.400 ema 1.00000 | z_std 0.0433 h_std 0.843 p_std 0.570 | ctx 47 tgt 53 tok | 447 img/s | mem 10.6G
+ep 098 [   50/61] loss 0.1914 (avg 0.1893) lr 1.48e-06 wd 0.400 ema 1.00000 | z_std 0.0435 h_std 0.846 p_std 0.566 | ctx 43 tgt 53 tok | 6326 img/s | mem 10.6G
+ep 098 [   60/61] loss 0.1889 (avg 0.1895) lr 1.35e-06 wd 0.400 ema 1.00000 | z_std 0.0433 h_std 0.844 p_std 0.569 | ctx 43 tgt 52 tok | 6911 img/s | mem 10.6G
+ep 098 done in 0.3 min | avg loss 0.1895
+ep 099 [    0/61] loss 0.1901 (avg 0.1901) lr 1.34e-06 wd 0.400 ema 1.00000 | z_std 0.0433 h_std 0.842 p_std 0.563 | ctx 42 tgt 53 tok | 333 img/s | mem 10.6G
+ep 099 [   50/61] loss 0.1903 (avg 0.1902) lr 1.01e-06 wd 0.400 ema 1.00000 | z_std 0.0433 h_std 0.842 p_std 0.559 | ctx 42 tgt 52 tok | 6320 img/s | mem 10.6G
+ep 099 [   60/61] loss 0.1895 (avg 0.1898) lr 1.00e-06 wd 0.400 ema 1.00000 | z_std 0.0432 h_std 0.841 p_std 0.562 | ctx 43 tgt 52 tok | 6907 img/s | mem 10.6G
+ep 099 done in 0.3 min | avg loss 0.1898
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+[train] finished
+/opt/conda/lib/python3.11/site-packages/torch/distributed/distributed_c10d.py:4807: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once

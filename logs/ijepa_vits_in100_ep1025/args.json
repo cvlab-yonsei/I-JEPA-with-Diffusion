@@ -1,0 +1,48 @@
+{
+ "data": "/dataset/imagenet/train",
+ "out": "logs/ijepa_vits_in100_ep1025",
+ "arch": "vit_small_patch16_224",
+ "epochs": 1025,
+ "bs": 512,
+ "lr": 0.001,
+ "min_lr": 1e-06,
+ "warmup": 153.75,
+ "wd": [
+  0.04,
+  0.4
+ ],
+ "ema": [
+  0.996,
+  1.0
+ ],
+ "clip": 0.0,
+ "pred_dim": 384,
+ "pred_depth": 6,
+ "pred_heads": 6,
+ "size": 224,
+ "crop_scale": [
+  0.3,
+  1.0
+ ],
+ "num_targets": 4,
+ "target_scale": [
+  0.15,
+  0.2
+ ],
+ "context_scale": [
+  0.85,
+  1.0
+ ],
+ "min_keep": 10,
+ "workers": 14,
+ "compile": false,
+ "resume": "auto",
+ "keep_full_ckpts": false,
+ "save_every": 100000,
+ "print_freq": 50,
+ "seed": 0,
+ "cache_dir": "logs/cache",
+ "max_steps": 0,
+ "limit_samples": 0,
+ "classes": "imagenet100_classes.json"
+}
