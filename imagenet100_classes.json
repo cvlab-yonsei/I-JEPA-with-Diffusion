@@ -1,0 +1,886 @@
+{
+ "name": "ImageNet-100",
+ "source": "CMC (Tian, Krishnan, Isola. Contrastive Multiview Coding, 2019) — https://github.com/HobbitLong/CMC/blob/master/imagenet100.txt",
+ "num_classes": 100,
+ "index_order": "wnid 오름차순 (torchvision ImageFolder 규약과 동일)",
+ "paths": {
+  "train": "/dataset/imagenet/train/<wnid>",
+  "val": "/dataset/imagenet/val/<wnid>"
+ },
+ "classes": [
+  {
+   "index": 0,
+   "wnid": "n01558993",
+   "names": [
+    "robin",
+    "American robin",
+    "Turdus migratorius"
+   ],
+   "imagenet1k_index": 15
+  },
+  {
+   "index": 1,
+   "wnid": "n01692333",
+   "names": [
+    "Gila monster",
+    "Heloderma suspectum"
+   ],
+   "imagenet1k_index": 45
+  },
+  {
+   "index": 2,
+   "wnid": "n01729322",
+   "names": [
+    "hognose snake",
+    "puff adder",
+    "sand viper"
+   ],
+   "imagenet1k_index": 54
+  },
+  {
+   "index": 3,
+   "wnid": "n01735189",
+   "names": [
+    "garter snake",
+    "grass snake"
+   ],
+   "imagenet1k_index": 57
+  },
+  {
+   "index": 4,
+   "wnid": "n01749939",
+   "names": [
+    "green mamba"
+   ],
+   "imagenet1k_index": 64
+  },
+  {
+   "index": 5,
+   "wnid": "n01773797",
+   "names": [
+    "garden spider",
+    "Aranea diademata"
+   ],
+   "imagenet1k_index": 74
+  },
+  {
+   "index": 6,
+   "wnid": "n01820546",
+   "names": [
+    "lorikeet"
+   ],
+   "imagenet1k_index": 90
+  },
+  {
+   "index": 7,
+   "wnid": "n01855672",
+   "names": [
+    "goose"
+   ],
+   "imagenet1k_index": 99
+  },
+  {
+   "index": 8,
+   "wnid": "n01978455",
+   "names": [
+    "rock crab",
+    "Cancer irroratus"
+   ],
+   "imagenet1k_index": 119
+  },
+  {
+   "index": 9,
+   "wnid": "n01980166",
+   "names": [
+    "fiddler crab"
+   ],
+   "imagenet1k_index": 120
+  },
+  {
+   "index": 10,
+   "wnid": "n01983481",
+   "names": [
+    "American lobster",
+    "Northern lobster",
+    "Maine lobster",
+    "Homarus americanus"
+   ],
+   "imagenet1k_index": 122
+  },
+  {
+   "index": 11,
+   "wnid": "n02009229",
+   "names": [
+    "little blue heron",
+    "Egretta caerulea"
+   ],
+   "imagenet1k_index": 131
+  },
+  {
+   "index": 12,
+   "wnid": "n02018207",
+   "names": [
+    "American coot",
+    "marsh hen",
+    "mud hen",
+    "water hen",
+    "Fulica americana"
+   ],
+   "imagenet1k_index": 137
+  },
+  {
+   "index": 13,
+   "wnid": "n02085620",
+   "names": [
+    "Chihuahua"
+   ],
+   "imagenet1k_index": 151
+  },
+  {
+   "index": 14,
+   "wnid": "n02086240",
+   "names": [
+    "Shih-Tzu"
+   ],
+   "imagenet1k_index": 155
+  },
+  {
+   "index": 15,
+   "wnid": "n02086910",
+   "names": [
+    "papillon"
+   ],
+   "imagenet1k_index": 157
+  },
+  {
+   "index": 16,
+   "wnid": "n02087046",
+   "names": [
+    "toy terrier"
+   ],
+   "imagenet1k_index": 158
+  },
+  {
+   "index": 17,
+   "wnid": "n02089867",
+   "names": [
+    "Walker hound",
+    "Walker foxhound"
+   ],
+   "imagenet1k_index": 166
+  },
+  {
+   "index": 18,
+   "wnid": "n02089973",
+   "names": [
+    "English foxhound"
+   ],
+   "imagenet1k_index": 167
+  },
+  {
+   "index": 19,
+   "wnid": "n02090622",
+   "names": [
+    "borzoi",
+    "Russian wolfhound"
+   ],
+   "imagenet1k_index": 169
+  },
+  {
+   "index": 20,
+   "wnid": "n02091831",
+   "names": [
+    "Saluki",
+    "gazelle hound"
+   ],
+   "imagenet1k_index": 176
+  },
+  {
+   "index": 21,
+   "wnid": "n02093428",
+   "names": [
+    "American Staffordshire terrier",
+    "Staffordshire terrier",
+    "American pit bull terrier",
+    "pit bull terrier"
+   ],
+   "imagenet1k_index": 180
+  },
+  {
+   "index": 22,
+   "wnid": "n02099849",
+   "names": [
+    "Chesapeake Bay retriever"
+   ],
+   "imagenet1k_index": 209
+  },
+  {
+   "index": 23,
+   "wnid": "n02100583",
+   "names": [
+    "vizsla",
+    "Hungarian pointer"
+   ],
+   "imagenet1k_index": 211
+  },
+  {
+   "index": 24,
+   "wnid": "n02104029",
+   "names": [
+    "kuvasz"
+   ],
+   "imagenet1k_index": 222
+  },
+  {
+   "index": 25,
+   "wnid": "n02105505",
+   "names": [
+    "komondor"
+   ],
+   "imagenet1k_index": 228
+  },
+  {
+   "index": 26,
+   "wnid": "n02106550",
+   "names": [
+    "Rottweiler"
+   ],
+   "imagenet1k_index": 234
+  },
+  {
+   "index": 27,
+   "wnid": "n02107142",
+   "names": [
+    "Doberman",
+    "Doberman pinscher"
+   ],
+   "imagenet1k_index": 236
+  },
+  {
+   "index": 28,
+   "wnid": "n02108089",
+   "names": [
+    "boxer"
+   ],
+   "imagenet1k_index": 242
+  },
+  {
+   "index": 29,
+   "wnid": "n02109047",
+   "names": [
+    "Great Dane"
+   ],
+   "imagenet1k_index": 246
+  },
+  {
+   "index": 30,
+   "wnid": "n02113799",
+   "names": [
+    "standard poodle"
+   ],
+   "imagenet1k_index": 267
+  },
+  {
+   "index": 31,
+   "wnid": "n02113978",
+   "names": [
+    "Mexican hairless"
+   ],
+   "imagenet1k_index": 268
+  },
+  {
+   "index": 32,
+   "wnid": "n02114855",
+   "names": [
+    "coyote",
+    "prairie wolf",
+    "brush wolf",
+    "Canis latrans"
+   ],
+   "imagenet1k_index": 272
+  },
+  {
+   "index": 33,
+   "wnid": "n02116738",
+   "names": [
+    "African hunting dog",
+    "hyena dog",
+    "Cape hunting dog",
+    "Lycaon pictus"
+   ],
+   "imagenet1k_index": 275
+  },
+  {
+   "index": 34,
+   "wnid": "n02119022",
+   "names": [
+    "red fox",
+    "Vulpes vulpes"
+   ],
+   "imagenet1k_index": 277
+  },
+  {
+   "index": 35,
+   "wnid": "n02123045",
+   "names": [
+    "tabby",
+    "tabby cat"
+   ],
+   "imagenet1k_index": 281
+  },
+  {
+   "index": 36,
+   "wnid": "n02138441",
+   "names": [
+    "meerkat",
+    "mierkat"
+   ],
+   "imagenet1k_index": 299
+  },
+  {
+   "index": 37,
+   "wnid": "n02172182",
+   "names": [
+    "dung beetle"
+   ],
+   "imagenet1k_index": 305
+  },
+  {
+   "index": 38,
+   "wnid": "n02231487",
+   "names": [
+    "walking stick",
+    "walkingstick",
+    "stick insect"
+   ],
+   "imagenet1k_index": 313
+  },
+  {
+   "index": 39,
+   "wnid": "n02259212",
+   "names": [
+    "leafhopper"
+   ],
+   "imagenet1k_index": 317
+  },
+  {
+   "index": 40,
+   "wnid": "n02326432",
+   "names": [
+    "hare"
+   ],
+   "imagenet1k_index": 331
+  },
+  {
+   "index": 41,
+   "wnid": "n02396427",
+   "names": [
+    "wild boar",
+    "boar",
+    "Sus scrofa"
+   ],
+   "imagenet1k_index": 342
+  },
+  {
+   "index": 42,
+   "wnid": "n02483362",
+   "names": [
+    "gibbon",
+    "Hylobates lar"
+   ],
+   "imagenet1k_index": 368
+  },
+  {
+   "index": 43,
+   "wnid": "n02488291",
+   "names": [
+    "langur"
+   ],
+   "imagenet1k_index": 374
+  },
+  {
+   "index": 44,
+   "wnid": "n02701002",
+   "names": [
+    "ambulance"
+   ],
+   "imagenet1k_index": 407
+  },
+  {
+   "index": 45,
+   "wnid": "n02788148",
+   "names": [
+    "bannister",
+    "banister",
+    "balustrade",
+    "balusters",
+    "handrail"
+   ],
+   "imagenet1k_index": 421
+  },
+  {
+   "index": 46,
+   "wnid": "n02804414",
+   "names": [
+    "bassinet"
+   ],
+   "imagenet1k_index": 431
+  },
+  {
+   "index": 47,
+   "wnid": "n02859443",
+   "names": [
+    "boathouse"
+   ],
+   "imagenet1k_index": 449
+  },
+  {
+   "index": 48,
+   "wnid": "n02869837",
+   "names": [
+    "bonnet",
+    "poke bonnet"
+   ],
+   "imagenet1k_index": 452
+  },
+  {
+   "index": 49,
+   "wnid": "n02877765",
+   "names": [
+    "bottlecap"
+   ],
+   "imagenet1k_index": 455
+  },
+  {
+   "index": 50,
+   "wnid": "n02974003",
+   "names": [
+    "car wheel"
+   ],
+   "imagenet1k_index": 479
+  },
+  {
+   "index": 51,
+   "wnid": "n03017168",
+   "names": [
+    "chime",
+    "bell",
+    "gong"
+   ],
+   "imagenet1k_index": 494
+  },
+  {
+   "index": 52,
+   "wnid": "n03032252",
+   "names": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "movie house",
+    "picture palace"
+   ],
+   "imagenet1k_index": 498
+  },
+  {
+   "index": 53,
+   "wnid": "n03062245",
+   "names": [
+    "cocktail shaker"
+   ],
+   "imagenet1k_index": 503
+  },
+  {
+   "index": 54,
+   "wnid": "n03085013",
+   "names": [
+    "computer keyboard",
+    "keypad"
+   ],
+   "imagenet1k_index": 508
+  },
+  {
+   "index": 55,
+   "wnid": "n03259280",
+   "names": [
+    "Dutch oven"
+   ],
+   "imagenet1k_index": 544
+  },
+  {
+   "index": 56,
+   "wnid": "n03379051",
+   "names": [
+    "football helmet"
+   ],
+   "imagenet1k_index": 560
+  },
+  {
+   "index": 57,
+   "wnid": "n03424325",
+   "names": [
+    "gasmask",
+    "respirator",
+    "gas helmet"
+   ],
+   "imagenet1k_index": 570
+  },
+  {
+   "index": 58,
+   "wnid": "n03492542",
+   "names": [
+    "hard disc",
+    "hard disk",
+    "fixed disk"
+   ],
+   "imagenet1k_index": 592
+  },
+  {
+   "index": 59,
+   "wnid": "n03494278",
+   "names": [
+    "harmonica",
+    "mouth organ",
+    "harp",
+    "mouth harp"
+   ],
+   "imagenet1k_index": 593
+  },
+  {
+   "index": 60,
+   "wnid": "n03530642",
+   "names": [
+    "honeycomb"
+   ],
+   "imagenet1k_index": 599
+  },
+  {
+   "index": 61,
+   "wnid": "n03584829",
+   "names": [
+    "iron",
+    "smoothing iron"
+   ],
+   "imagenet1k_index": 606
+  },
+  {
+   "index": 62,
+   "wnid": "n03594734",
+   "names": [
+    "jean",
+    "blue jean",
+    "denim"
+   ],
+   "imagenet1k_index": 608
+  },
+  {
+   "index": 63,
+   "wnid": "n03637318",
+   "names": [
+    "lampshade",
+    "lamp shade"
+   ],
+   "imagenet1k_index": 619
+  },
+  {
+   "index": 64,
+   "wnid": "n03642806",
+   "names": [
+    "laptop",
+    "laptop computer"
+   ],
+   "imagenet1k_index": 620
+  },
+  {
+   "index": 65,
+   "wnid": "n03764736",
+   "names": [
+    "milk can"
+   ],
+   "imagenet1k_index": 653
+  },
+  {
+   "index": 66,
+   "wnid": "n03775546",
+   "names": [
+    "mixing bowl"
+   ],
+   "imagenet1k_index": 659
+  },
+  {
+   "index": 67,
+   "wnid": "n03777754",
+   "names": [
+    "modem"
+   ],
+   "imagenet1k_index": 662
+  },
+  {
+   "index": 68,
+   "wnid": "n03785016",
+   "names": [
+    "moped"
+   ],
+   "imagenet1k_index": 665
+  },
+  {
+   "index": 69,
+   "wnid": "n03787032",
+   "names": [
+    "mortarboard"
+   ],
+   "imagenet1k_index": 667
+  },
+  {
+   "index": 70,
+   "wnid": "n03794056",
+   "names": [
+    "mousetrap"
+   ],
+   "imagenet1k_index": 674
+  },
+  {
+   "index": 71,
+   "wnid": "n03837869",
+   "names": [
+    "obelisk"
+   ],
+   "imagenet1k_index": 682
+  },
+  {
+   "index": 72,
+   "wnid": "n03891251",
+   "names": [
+    "park bench"
+   ],
+   "imagenet1k_index": 703
+  },
+  {
+   "index": 73,
+   "wnid": "n03903868",
+   "names": [
+    "pedestal",
+    "plinth",
+    "footstall"
+   ],
+   "imagenet1k_index": 708
+  },
+  {
+   "index": 74,
+   "wnid": "n03930630",
+   "names": [
+    "pickup",
+    "pickup truck"
+   ],
+   "imagenet1k_index": 717
+  },
+  {
+   "index": 75,
+   "wnid": "n03947888",
+   "names": [
+    "pirate",
+    "pirate ship"
+   ],
+   "imagenet1k_index": 724
+  },
+  {
+   "index": 76,
+   "wnid": "n04026417",
+   "names": [
+    "purse"
+   ],
+   "imagenet1k_index": 748
+  },
+  {
+   "index": 77,
+   "wnid": "n04067472",
+   "names": [
+    "reel"
+   ],
+   "imagenet1k_index": 758
+  },
+  {
+   "index": 78,
+   "wnid": "n04099969",
+   "names": [
+    "rocking chair",
+    "rocker"
+   ],
+   "imagenet1k_index": 765
+  },
+  {
+   "index": 79,
+   "wnid": "n04111531",
+   "names": [
+    "rotisserie"
+   ],
+   "imagenet1k_index": 766
+  },
+  {
+   "index": 80,
+   "wnid": "n04127249",
+   "names": [
+    "safety pin"
+   ],
+   "imagenet1k_index": 772
+  },
+  {
+   "index": 81,
+   "wnid": "n04136333",
+   "names": [
+    "sarong"
+   ],
+   "imagenet1k_index": 775
+  },
+  {
+   "index": 82,
+   "wnid": "n04229816",
+   "names": [
+    "ski mask"
+   ],
+   "imagenet1k_index": 796
+  },
+  {
+   "index": 83,
+   "wnid": "n04238763",
+   "names": [
+    "slide rule",
+    "slipstick"
+   ],
+   "imagenet1k_index": 798
+  },
+  {
+   "index": 84,
+   "wnid": "n04336792",
+   "names": [
+    "stretcher"
+   ],
+   "imagenet1k_index": 830
+  },
+  {
+   "index": 85,
+   "wnid": "n04418357",
+   "names": [
+    "theater curtain",
+    "theatre curtain"
+   ],
+   "imagenet1k_index": 854
+  },
+  {
+   "index": 86,
+   "wnid": "n04429376",
+   "names": [
+    "throne"
+   ],
+   "imagenet1k_index": 857
+  },
+  {
+   "index": 87,
+   "wnid": "n04435653",
+   "names": [
+    "tile roof"
+   ],
+   "imagenet1k_index": 858
+  },
+  {
+   "index": 88,
+   "wnid": "n04485082",
+   "names": [
+    "tripod"
+   ],
+   "imagenet1k_index": 872
+  },
+  {
+   "index": 89,
+   "wnid": "n04493381",
+   "names": [
+    "tub",
+    "vat"
+   ],
+   "imagenet1k_index": 876
+  },
+  {
+   "index": 90,
+   "wnid": "n04517823",
+   "names": [
+    "vacuum",
+    "vacuum cleaner"
+   ],
+   "imagenet1k_index": 882
+  },
+  {
+   "index": 91,
+   "wnid": "n04589890",
+   "names": [
+    "window screen"
+   ],
+   "imagenet1k_index": 904
+  },
+  {
+   "index": 92,
+   "wnid": "n04592741",
+   "names": [
+    "wing"
+   ],
+   "imagenet1k_index": 908
+  },
+  {
+   "index": 93,
+   "wnid": "n07714571",
+   "names": [
+    "head cabbage"
+   ],
+   "imagenet1k_index": 936
+  },
+  {
+   "index": 94,
+   "wnid": "n07715103",
+   "names": [
+    "cauliflower"
+   ],
+   "imagenet1k_index": 938
+  },
+  {
+   "index": 95,
+   "wnid": "n07753275",
+   "names": [
+    "pineapple",
+    "ananas"
+   ],
+   "imagenet1k_index": 953
+  },
+  {
+   "index": 96,
+   "wnid": "n07831146",
+   "names": [
+    "carbonara"
+   ],
+   "imagenet1k_index": 959
+  },
+  {
+   "index": 97,
+   "wnid": "n07836838",
+   "names": [
+    "chocolate sauce",
+    "chocolate syrup"
+   ],
+   "imagenet1k_index": 960
+  },
+  {
+   "index": 98,
+   "wnid": "n13037406",
+   "names": [
+    "gyromitra"
+   ],
+   "imagenet1k_index": 993
+  },
+  {
+   "index": 99,
+   "wnid": "n13040303",
+   "names": [
+    "stinkhorn",
+    "carrion fungus"
+   ],
+   "imagenet1k_index": 994
+  }
+ ]
+}
