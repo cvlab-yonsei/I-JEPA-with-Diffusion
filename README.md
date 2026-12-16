@@ -64,3 +64,7 @@ LightningDiT code comes from the official repository, and its weights are read f
 | `d8` | 88.58 | 74.42 |
 | `d19c` (real image + 4 regenerations in one batch) | 88.88 | 76.28 |
 | `d20` (`d19c` + InfoNCE across versions) | **89.04** | **76.36** |
+
+## License
+This project is released under the [GNU General Public License v3.0](LICENSE).
+`synth/` builds on [LightningDiT](https://github.com/hustvl/LightningDiT), which is MIT-licensed.
