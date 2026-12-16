@@ -22,7 +22,7 @@ from synth.ldit import LDiTSampler
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--out", default="/home/data_sb/starlab-selfsupervised/data/synth_ldit")
+    p.add_argument("--out", default="data/synth_ldit")
     p.add_argument("--num", type=int, default=640_000)
     p.add_argument("--chunk", type=int, default=250)
     p.add_argument("--steps", type=int, default=250)
