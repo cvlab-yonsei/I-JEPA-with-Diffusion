@@ -41,7 +41,9 @@ torchrun --standalone --nproc_per_node=4 eval/classify.py --arch vit_small_patch
 torchrun --standalone --nproc_per_node=4 eval/classify.py --arch vit_small_patch16_224 --mode finetune \
   --ckpt $CKPT --out results/jepa_v2_d4/lowdata --train-frac 0.1 --epochs 100
 ```
-LightningDiT code comes from the official repository, and its weights are read from `/dataset/pretrained_weight/LightningDiT/`.
+`synth/` needs a checkout of the official [LightningDiT](https://github.com/hustvl/LightningDiT) repository and its released weights
+(`lightningdit-xl-imagenet256-800ep.pt`, `vavae-imagenet256-f16d32-dinov2.pt`, `latents_stats.pt`).
+Point to them with `LDIT_ROOT` and `LDIT_WEIGHTS`; the defaults are the paths on our server.
 
 ## Evaluation
 - Top-1 accuracy on the ImageNet-100 val set (5,000 images).

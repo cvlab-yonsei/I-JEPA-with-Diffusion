@@ -1,6 +1,6 @@
 """LightningDiT-XL/1 (800 ep) + VA-VAE f16d32 sampler for synthetic ImageNet-256 images.
 
-Wraps the official code in /home/data_sb/third_party/LightningDiT (hustvl, MIT) and reproduces its sampling setup
+Wraps the official code (hustvl/LightningDiT, MIT; checkout at $LDIT_ROOT) and reproduces its sampling setup
 (configs/reproductions/lightningdit_xl_vavae_f16d32_800ep_cfg.yaml): linear flow path x_t = t*x_data + (1-t)*noise,
 velocity prediction, Euler ODE on the shifted grid t' = s*t / (1 + (s-1)*t) with s = 0.3, CFG scale 6.7 applied only
 for t >= 0.125 (CFG interval) and only to the first 3 latent channels (as in the official forward_with_cfg).
@@ -16,8 +16,10 @@ import sys
 
 import torch
 
-LDIT_ROOT = "/home/data_sb/third_party/LightningDiT"
-WEIGHTS = "/dataset/pretrained_weight/LightningDiT"
+# official code checkout and the directory holding lightningdit-xl-imagenet256-800ep.pt,
+# vavae-imagenet256-f16d32-dinov2.pt and latents_stats.pt
+LDIT_ROOT = os.environ.get("LDIT_ROOT", "/home/data_sb/third_party/LightningDiT")
+WEIGHTS = os.environ.get("LDIT_WEIGHTS", "/dataset/pretrained_weight/LightningDiT")
 sys.path.insert(0, LDIT_ROOT)
 from models.lightningdit import LightningDiT_models  # noqa: E402
 from tokenizer.autoencoder import AutoencoderKL  # noqa: E402
