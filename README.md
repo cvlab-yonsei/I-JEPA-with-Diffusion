@@ -18,6 +18,11 @@ Representations are evaluated by ImageNet-100 classification.
 
 Checkpoints (`logs/`), evaluation outputs (`results/`) and generated images (`data/`) are not tracked.
 
+## Setup
+```bash
+pip install -r requirements.txt
+```
+
 ## Usage
 ```bash
 # 1. Regenerate every real training image at t*=0.35 (one process per GPU) -> data/sdedit_ldit
