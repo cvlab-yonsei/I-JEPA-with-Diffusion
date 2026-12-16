@@ -15,22 +15,26 @@ Representations are evaluated by ImageNet-100 classification.
 | `ijepa/` | Pretraining: `train_jepa_v2.py` (variant trainer), `synth_data.py` (regeneration data loaders), `vit.py`, `models.py` |
 | `synth/` | LightningDiT sampling (`ldit.py`), regeneration of real images (`sdedit_real.py`, `sdedit_region.py`) |
 | `eval/` | ImageNet-100 evaluation (kNN, linear probe, fine-tuning) |
-| `scripts/` | Run, sweep and aggregation scripts |
 
-Runs write logs and checkpoints to `logs/` and evaluation results to `results/`; neither is tracked, nor are the generated images (`data/`).
+Checkpoints (`logs/`), evaluation outputs (`results/`) and generated images (`data/`) are not tracked.
 
 ## Usage
 ```bash
-mkdir -p logs
+# 1. Regenerate every real training image at t*=0.35 (one process per GPU) -> data/sdedit_ldit
+for r in 0 1 2 3; do
+  CUDA_VISIBLE_DEVICES=$r python -m synth.sdedit_real --out data/sdedit_ldit --t-star 0.35 --seed 0 --rank $r --world 4 &
+done; wait
 
-# 1. Regenerate the real training images (t*=0.35), then pretrain and evaluate d4
-setsid nohup scripts/sdedit_chain.sh >> logs/sdedit_chain.log 2>&1 < /dev/null &
+# 2. Pretrain a variant (ViT-S/16, 40 epochs)
+torchrun --standalone --nproc_per_node=4 ijepa/train_jepa_v2.py --variant d4 --arch vit_small_patch16_224 \
+  --epochs 40 --out logs/jepa_v2_d4
 
-# 2. Variant screening: ViT-S/16, 40-epoch pretraining -> ImageNet-100 fine-tuning (full and 10%)
-VARIANTS="d4 d8" setsid nohup scripts/sweep_variants.sh >> logs/sweep_variants.log 2>&1 &
-
-# 3. 100-epoch pretraining + evaluation
-VARIANT=d4 ARCHS="vits:vit_small_patch16_224" setsid nohup scripts/final_variant.sh > logs/final_variant.log 2>&1 &
+# 3. Fine-tune on ImageNet-100: full training set (FT) and the 10% subset
+CKPT=logs/jepa_v2_d4/backbone_last.pth
+torchrun --standalone --nproc_per_node=4 eval/classify.py --arch vit_small_patch16_224 --mode finetune \
+  --ckpt $CKPT --out results/jepa_v2_d4/finetune
+torchrun --standalone --nproc_per_node=4 eval/classify.py --arch vit_small_patch16_224 --mode finetune \
+  --ckpt $CKPT --out results/jepa_v2_d4/lowdata --train-frac 0.1 --epochs 100
 ```
 LightningDiT code comes from the official repository, and its weights are read from `/dataset/pretrained_weight/LightningDiT/`.
 
