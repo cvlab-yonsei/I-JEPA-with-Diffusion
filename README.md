@@ -7,7 +7,7 @@ Representations are evaluated by ImageNet-100 classification.
 - **Regeneration pairs (`d4`)**: each real training image is noised to t\*=0.35 and regenerated without labels (unconditional) by LightningDiT-XL/1 + VA-VAE.
   One side of each JEPA context/target pair is the regeneration, so the encoder learns features that are invariant to the details the generator changes (textures, text, etc.). No extra images and no labels are used.
 - **Multiple versions (`d8`, `d19c`)**: the real image and several regenerations each serve as a context for the same targets taken from the real image.
-- Descriptions and results of all variants are in `results/variants.md`.
+- Every variant is defined in the `VARIANTS` table of `ijepa/train_jepa_v2.py`.
 
 ## Layout
 | Path | Contents |
@@ -16,12 +16,13 @@ Representations are evaluated by ImageNet-100 classification.
 | `synth/` | LightningDiT sampling (`ldit.py`), regeneration of real images (`sdedit_real.py`, `sdedit_region.py`) |
 | `eval/` | ImageNet-100 evaluation (kNN, linear probe, fine-tuning) |
 | `scripts/` | Run, sweep and aggregation scripts |
-| `results/` | Per-run `result.json` and evaluation logs, summary tables |
-| `logs/` | Pretraining logs (checkpoints and generated data are not in the repository) |
-| `docs/` | Presentation slides, research journal |
+
+Runs write logs and checkpoints to `logs/` and evaluation results to `results/`; neither is tracked, nor are the generated images (`data/`).
 
 ## Usage
 ```bash
+mkdir -p logs
+
 # 1. Regenerate the real training images (t*=0.35), then pretrain and evaluate d4
 setsid nohup scripts/sdedit_chain.sh >> logs/sdedit_chain.log 2>&1 < /dev/null &
 
@@ -49,7 +50,7 @@ LightningDiT code comes from the official repository, and its weights are read f
 | + regeneration pairs, t\*=0.5 (`d6`) | 90.02 | 79.20 |
 | Multi-version contexts (`d8`) | **90.56** | 79.14 |
 
-**40-epoch screening** (full list in `results/variants.md`)
+**40-epoch screening** (selected variants)
 | Method | FT | 10% |
 |---|---|---|
 | I-JEPA | 86.08 | 66.50 |
@@ -59,5 +60,3 @@ LightningDiT code comes from the official repository, and its weights are read f
 | `d8` | 88.58 | 74.42 |
 | `d19c` (real image + 4 regenerations in one batch) | 88.88 | 76.28 |
 | `d20` (`d19c` + InfoNCE across versions) | **89.04** | **76.36** |
-
-Results for other backbones (ViT-B/16, ResNet-50) are in `results/summary_all.md` and `results/final_comparison.md`.

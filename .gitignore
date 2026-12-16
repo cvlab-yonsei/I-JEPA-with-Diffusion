@@ -9,3 +9,7 @@
 *.tmp
 __pycache__/
 *.pyc
+# experiment outputs and internal documents stay on the server
+/docs/
+/logs/
+/results/
