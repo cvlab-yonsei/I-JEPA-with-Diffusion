@@ -45,33 +45,6 @@ torchrun --standalone --nproc_per_node=4 eval/classify.py --arch vit_small_patch
 (`lightningdit-xl-imagenet256-800ep.pt`, `vavae-imagenet256-f16d32-dinov2.pt`, `latents_stats.pt`).
 Point to them with `LDIT_ROOT` and `LDIT_WEIGHTS`; the defaults are the paths on our server.
 
-## Evaluation
-- Top-1 accuracy on the ImageNet-100 val set (5,000 images).
-- **FT**: 50-epoch fine-tuning on the full ImageNet-100 training set.
-- **10%**: 100-epoch fine-tuning on a class-stratified 10% subset (about 12.7k images).
-- Each configuration is a single run with one seed.
-
-## Results (ViT-S/16)
-**100-epoch pretraining**
-| Method | FT | 10% |
-|---|---|---|
-| I-JEPA | 89.18 | 75.82 |
-| Improved recipe (`v1`) | 90.10 | 78.08 |
-| + regeneration pairs, t\*=0.35 (`d4`) | 90.38 | **79.72** |
-| + regeneration pairs, t\*=0.5 (`d6`) | 90.02 | 79.20 |
-| Multi-version contexts (`d8`) | **90.56** | 79.14 |
-
-**40-epoch screening** (selected variants)
-| Method | FT | 10% |
-|---|---|---|
-| I-JEPA | 86.08 | 66.50 |
-| `v1` | 86.86 | 69.54 |
-| `w5` (`v1` + mild isotropic regularization) | 87.12 | 71.00 |
-| `d4` | 87.42 | 72.58 |
-| `d8` | 88.58 | 74.42 |
-| `d19c` (real image + 4 regenerations in one batch) | 88.88 | 76.28 |
-| `d20` (`d19c` + InfoNCE across versions) | **89.04** | **76.36** |
-
 ## License
 This project is released under the [GNU General Public License v3.0](LICENSE).
 `synth/` builds on [LightningDiT](https://github.com/hustvl/LightningDiT), which is MIT-licensed.
